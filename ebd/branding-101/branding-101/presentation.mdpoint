@@ -1,0 +1,716 @@
+{
+  "markdownpoint": "1.1",
+  "type": "presentation",
+  "id": "9561e619-3bd4-42e7-974a-78cc6fc8b3fc",
+  "theme": "super-slides",
+  "transition": {
+    "type": "none"
+  },
+  "swatches": ["#00F82E","#106320"],
+  "date": "2026-12-12",
+  "slides": {
+    "project-3-brand-identity": {
+      "layout": "blank-copy",
+      "overrides": {
+        "title-2": {
+          "frame": {
+            "height": 165
+          }
+        },
+        "title-2-copy-id-rc85nd": null
+      }
+    },
+    "name-the-brand": {
+      "layout": "big-text-copy",
+      "scheme": "light",
+      "overrides": {
+        "title": {
+          "placeholder-layout": "blank-copy-2",
+          "frame": {
+            "y": 469.8
+          }
+        }
+      }
+    },
+    "slide-004": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "img-1",
+          "type": "image",
+          "frame": {
+            "x": 0,
+            "y": 0,
+            "width": 1920,
+            "height": 1080
+          },
+          "file": "media/img-001-crop1.jpg",
+          "alt": "Brand identity example (slide 4)"
+        }
+      ]
+    },
+    "slide-005": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "img-1",
+          "type": "image",
+          "frame": {
+            "x": 0,
+            "y": 0,
+            "width": 1920,
+            "height": 1080
+          },
+          "file": "media/img-001-crop2.jpg",
+          "alt": "Brand identity example (slide 5)"
+        },
+        {
+          "id": "img-2",
+          "type": "image",
+          "frame": {
+            "x": 0,
+            "y": 0,
+            "width": 1920,
+            "height": 1080
+          },
+          "file": "media/img-002.jpg",
+          "alt": "Brand identity example (slide 5)"
+        }
+      ]
+    },
+    "slide-006": {
+      "layout": "blank",
+      "overrides": {
+        "text-copy-id-sh2w8s": null
+      },
+      "objects": [
+        {
+          "id": "img-1",
+          "type": "image",
+          "frame": {
+            "x": 192.797102,
+            "y": 120,
+            "width": 1498.405797,
+            "height": 840
+          },
+          "file": "media/img-003.jpg",
+          "alt": "Brand identity example (slide 6)"
+        },
+
+        {
+          "id": "shape-id-ruslok",
+          "type": "shape",
+          "shape-type": "rectangle",
+          "frame": {
+            "x": 981,
+            "y": 414,
+            "width": 332,
+            "height": 102
+          },
+          "fill": "text",
+          "align": "center",
+          "vertical-align": "center"
+        }
+      ]
+    },
+    "slide-006-copy-id-gleuu7": {
+      "layout": "blank",
+      "overrides": {
+        "text-copy-id-sh2w8s": null
+      },
+      "objects": [
+        {
+          "id": "image-id-rdc5jz",
+          "type": "image",
+          "file": "media/Pasted image 20261212135212.png",
+          "frame": {
+            "x": 406,
+            "y": 0,
+            "width": 1108,
+            "height": 1083.75
+          }
+        }
+      ]
+    },
+    "what-is-a-brand": {
+      "layout": "big-text-copy",
+      "overrides": {
+        "body": null,
+
+        "title": {
+          "placeholder-layout": "blank-copy-2",
+          "frame": {
+            "x": 243,
+            "y": 445.5,
+            "width": 1434
+          },
+          "font-size": 70,
+          "auto-size": "height"
+        }
+      }
+    },
+    "branding-is-everything-that": {
+      "layout": "blank-copy-2",
+      "overrides": {
+        "body": {
+          "frame": {
+            "x": 537,
+            "y": 468,
+            "width": 846
+          },
+          "font-size": 40
+        },
+        "title": null
+      }
+    },
+    "id-l7jx2f": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "shape-id-ox37by",
+          "type": "shape",
+          "shape-type": "ellipse",
+          "frame": {
+            "x": 259,
+            "y": 96,
+            "width": 1402,
+            "height": 1402
+          },
+          "fill": "#106320",
+          "align": "center",
+          "vertical-align": "center"
+        },
+
+        {
+          "id": "shape-copy-id-bd3bzv",
+          "type": "shape",
+          "shape-type": "ellipse",
+          "frame": {
+            "x": 259.5,
+            "y": 96,
+            "width": 1401,
+            "height": 1402
+          },
+          "scale": {"x":0.66,"y":0.66},
+          "fill": "#3E3E3E",
+          "align": "center",
+          "vertical-align": "center"
+        },
+
+        {
+          "id": "shape-copy-id-waqcmv",
+          "type": "shape",
+          "shape-type": "ellipse",
+          "frame": {
+            "x": 259.5,
+            "y": 96,
+            "width": 1401,
+            "height": 1402
+          },
+          "scale": {"x":0.33,"y":0.33},
+          "align": "center",
+          "vertical-align": "center"
+        },
+
+        {
+          "id": "text-id-j726fz",
+          "type": "text",
+          "frame": {
+            "x": 860.5,
+            "y": 166
+          },
+          "text-style": "body",
+          "font-size": 70,
+          "auto-size": "both"
+        },
+
+        {
+          "id": "text-copy-id-snejvd",
+          "type": "text",
+          "frame": {
+            "x": 827.5,
+            "y": 398
+          },
+          "text-style": "body",
+          "font-size": 70,
+          "auto-size": "both"
+        },
+
+        {
+          "id": "text-copy-id-wyf9nc",
+          "type": "text",
+          "frame": {
+            "x": 883,
+            "y": 726
+          },
+          "text-style": "body",
+          "font-size": 70,
+          "color": "background",
+          "auto-size": "both"
+        }
+      ]
+    },
+    "a-brand-is-how": {
+      "layout": "blank-copy-2",
+      "overrides": {
+        "body": {
+          "frame": {
+            "y": 456
+          }
+        },
+        "title": null
+      }
+    },
+    "brand-identity-includes-the": {
+      "layout": "blank-copy-2",
+      "overrides": {
+        "body": {
+          "frame": {
+            "y": 446
+          },
+          "vertical-align": "center"
+        }
+      }
+    },
+    "what-common-themes-tie": {
+      "layout": "big-text-copy",
+      "overrides": {
+        "body": {
+          "frame": {
+            "y": 446,
+            "width": 1431.7
+          },
+          "font-size": 64
+        }
+      }
+    },
+    "slide-012": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "img-1",
+          "type": "image",
+          "frame": {
+            "x": 0,
+            "y": 0,
+            "width": 1920,
+            "height": 1080
+          },
+          "file": "media/img-004.jpg",
+          "alt": "Brand identity example (slide 12)",
+          "link": "https://www.pentagram.com/work/banco-itau"
+        }
+      ]
+    },
+    "slide-013": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "img-1",
+          "type": "image",
+          "frame": {
+            "x": 0,
+            "y": 0,
+            "width": 1912.52439,
+            "height": 1076
+          },
+          "file": "media/img-005.jpg",
+          "alt": "Brand identity example (slide 13)",
+          "link": "https://buck.co/work/eventbrite"
+        }
+      ]
+    },
+    "slide-014": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "img-1",
+          "type": "image",
+          "frame": {
+            "x": 0,
+            "y": 6,
+            "width": 1920,
+            "height": 1099
+          },
+          "file": "media/img-006-crop3.jpg",
+          "alt": "Brand identity example (slide 14)",
+          "link": "https://heystudio.es/project/wilda/"
+        }
+      ]
+    },
+    "slide-015": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "img-1",
+          "type": "image",
+          "frame": {
+            "x": 0,
+            "y": 0,
+            "width": 1920,
+            "height": 1080
+          },
+          "file": "media/img-007-crop4.jpg",
+          "alt": "Brand identity example (slide 15)",
+          "link": "https://wearecollins.com/case-studies/girl-scouts/"
+        }
+      ]
+    },
+    "slide-016": {
+      "layout": "blank",
+      "overrides": {
+        "text-copy-id-sh2w8s": null
+      },
+      "objects": [
+        {
+          "id": "img-1",
+          "type": "image",
+          "frame": {
+            "x": 1171,
+            "y": 32,
+            "width": 677,
+            "height": 1016
+          },
+          "file": "media/img-008.jpg",
+          "alt": "Brand identity example (slide 16)"
+        },
+        {
+          "id": "img-2",
+          "type": "image",
+          "frame": {
+            "x": 463,
+            "y": 32,
+            "width": 677,
+            "height": 1016
+          },
+          "file": "media/img-009.jpg",
+          "alt": "Brand identity example (slide 16)"
+        }
+      ]
+    },
+    "while-brand-identity-is": {
+      "layout": "blank-copy-2",
+      "overrides": {
+        "text-id-csny5v": null,
+        "title": {
+          "frame": {
+            "y": 138.8
+          }
+        }
+      }
+    },
+    "while-brand-identity-is-copy-id-nr8dgj": {
+      "layout": "blank-copy-2",
+      "overrides": {
+        "text-id-csny5v": null,
+        "title": {
+          "frame": {
+            "y": 138.8
+          }
+        }
+      }
+    },
+    "while-brand-identity-is-copy-id-rvj2ek": {
+      "layout": "blank-copy-2",
+      "overrides": {
+        "body": null,
+        "title": null
+      },
+      "objects": [
+        {
+          "id": "web-video-id-bvcu45",
+          "type": "web-video",
+          "url": "https://www.youtube.com/watch?v=RBTiTcHm_ac",
+          "frame": {
+            "x": 0,
+            "y": 0,
+            "width": 1920,
+            "height": 1080
+          },
+          "alt": "What makes a truly great logo"
+        }
+      ],
+      "steps": [
+        {
+          "id": "web-video-id-bvcu45-id-cnm2fz",
+          "min-duration": 0.5,
+          "cues": {
+            "cue-id-cwrudr": {"time":0,"type":"play","object":"web-video-id-bvcu45"}
+          }
+        }
+      ]
+    },
+    "alina-wheeler-2-copy-id-j6c5lo": {
+      "layout": "blank",
+      "overrides": {
+        "text-copy-id-sh2w8s": null
+      },
+      "objects": [
+        {
+          "id": "img-1",
+          "type": "image",
+          "file": "media/img-010.jpg",
+          "frame": {
+            "x": 669.5,
+            "y": 80,
+            "width": 1133,
+            "height": 942
+          },
+          "alt": "Brand identity example (slide 19)"
+        },
+
+        {
+          "id": "attribution",
+          "type": "text",
+          "frame": {
+            "x": 1622,
+            "y": 1041,
+            "width": 202
+          },
+          "text-style": "meta",
+          "font-size": 29,
+          "auto-size": "height"
+        },
+
+        {
+          "id": "label-2",
+          "type": "text",
+          "frame": {
+            "x": 96,
+            "y": 516,
+            "width": 211
+          },
+          "text-style": "body",
+          "font-size": 48,
+          "auto-size": "height"
+        },
+
+        {
+          "id": "label-3",
+          "type": "text",
+          "frame": {
+            "x": 96,
+            "y": 774,
+            "width": 301
+          },
+          "text-style": "body",
+          "font-size": 48,
+          "auto-size": "height"
+        },
+
+        {
+          "id": "label-4",
+          "type": "text",
+          "frame": {
+            "x": 96,
+            "y": 904,
+            "width": 301
+          },
+          "text-style": "body",
+          "font-size": 48,
+          "auto-size": "height"
+        },
+
+        {
+          "id": "label-5",
+          "type": "text",
+          "frame": {
+            "x": 390,
+            "y": 287,
+            "width": 301
+          },
+          "text-style": "body",
+          "font-size": 48,
+          "auto-size": "height"
+        },
+
+        {
+          "id": "label-6",
+          "type": "text",
+          "frame": {
+            "x": 96,
+            "y": 182,
+            "width": 301
+          },
+          "text-style": "body",
+          "font-size": 48,
+          "auto-size": "height"
+        },
+
+        {
+          "id": "label-7",
+          "type": "text",
+          "frame": {
+            "x": 390,
+            "y": 182,
+            "width": 301
+          },
+          "text-style": "body",
+          "font-size": 48,
+          "auto-size": "height"
+        },
+
+        {
+          "id": "label-8",
+          "type": "text",
+          "frame": {
+            "x": 96,
+            "y": 287,
+            "width": 301
+          },
+          "text-style": "body",
+          "font-size": 48,
+          "auto-size": "height"
+        },
+
+        {
+          "id": "label-9",
+          "type": "text",
+          "frame": {
+            "x": 390,
+            "y": 389,
+            "width": 301
+          },
+          "text-style": "body",
+          "font-size": 48,
+          "auto-size": "height"
+        },
+
+        {
+          "id": "label-10",
+          "type": "text",
+          "frame": {
+            "x": 96,
+            "y": 389,
+            "width": 301
+          },
+          "text-style": "body",
+          "font-size": 48,
+          "auto-size": "height"
+        },
+
+        {
+          "id": "label-11",
+          "type": "text",
+          "frame": {
+            "x": 96,
+            "y": 643,
+            "width": 301
+          },
+          "text-style": "body",
+          "font-size": 48,
+          "auto-size": "height"
+        },
+
+        {
+          "id": "path-id-a3z1jm",
+          "type": "path",
+          "frame": {
+            "x": 96,
+            "y": 504,
+            "width": 926,
+            "height": 1
+          },
+          "geometry": "M1 1 L0 0",
+          "stroke": "accent",
+          "stroke-weight": 8,
+          "stroke-style": "dotted"
+        }
+      ]
+    },
+    "alina-wheeler-2-copy-id-jy39wq": {
+      "layout": "blank",
+      "overrides": {
+        "text-copy-id-sh2w8s": null
+      },
+      "objects": [
+        {
+          "id": "img-1",
+          "type": "image",
+          "file": "media/img-010.jpg",
+          "frame": {
+            "x": 669.5,
+            "y": 80,
+            "width": 1133,
+            "height": 942
+          },
+          "alt": "Brand identity example (slide 19)"
+        },
+
+        {
+          "id": "attribution",
+          "type": "text",
+          "frame": {
+            "x": 1622,
+            "y": 1041,
+            "width": 202
+          },
+          "text-style": "meta",
+          "font-size": 29,
+          "auto-size": "height"
+        },
+
+        {
+          "id": "label-2",
+          "type": "text",
+          "frame": {
+            "x": 96,
+            "y": 796
+          },
+          "text-style": "body",
+          "font-size": 48,
+          "color": "accent",
+          "auto-size": "both"
+        },
+
+        {
+          "id": "path-id-a3z1jm",
+          "type": "path",
+          "frame": {
+            "x": 96,
+            "y": 884,
+            "width": 675,
+            "height": 1
+          },
+          "geometry": "M1 1 L0 0",
+          "cap-start": "arrow",
+          "stroke": "accent",
+          "stroke-weight": 8
+        }
+      ]
+    },
+    "alina-wheeler-2-copy-id-xmj83u": {
+      "layout": "blank",
+      "overrides": {
+        "text-copy-id-sh2w8s": null
+      },
+      "objects": [
+        {
+          "id": "img-1",
+          "type": "image",
+          "file": "media/img-010.jpg",
+          "frame": {
+            "x": 669.5,
+            "y": 80,
+            "width": 1133,
+            "height": 942
+          },
+          "alt": "Brand identity example (slide 19)"
+        },
+
+        {
+          "id": "attribution",
+          "type": "text",
+          "frame": {
+            "x": 1622,
+            "y": 1041,
+            "width": 202
+          },
+          "text-style": "meta",
+          "font-size": 29,
+          "auto-size": "height"
+        }
+      ]
+    }
+  }
+}

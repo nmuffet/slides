@@ -1,0 +1,102 @@
+{
+  "markdownpoint": "1.0",
+  "type": "layout",
+  "name": "Text-img",
+  "objects": [
+    {
+      "id": "title",
+      "type": "text",
+      "placeholder": true,
+      "frame": {
+        "x": 96,
+        "y": 84,
+        "width": 846,
+        "height": 140.4
+      },
+      "text-style": "title",
+      "font-size": 96
+    },
+
+    {
+      "id": "image-copy-id-ixln6g",
+      "type": "image",
+      "file": "media/layout-preview.jpg",
+      "placeholder": true,
+      "frame": {
+        "x": 978,
+        "y": 0,
+        "width": 942,
+        "height": 1080
+      }
+    },
+
+    {
+      "id": "body-copy-id-zj5jc9",
+      "type": "text",
+      "frame": {
+        "x": 96,
+        "y": 365,
+        "width": 846
+      },
+      "text-style": "body",
+      "font-size": 70,
+      "auto-size": "height",
+      "padding-top": 0
+    },
+
+    {
+      "id": "body-copy-id-ir3t5d",
+      "type": "text",
+      "frame": {
+        "x": 96,
+        "y": 565,
+        "width": 846
+      },
+      "text-style": "body",
+      "auto-size": "height"
+    },
+
+    {
+      "id": "body-copy-id-ec6eoc",
+      "type": "text",
+      "placeholder": true,
+      "frame": {
+        "x": 167.96875,
+        "y": 1048,
+        "width": 774.03125
+      },
+      "text-style": "meta",
+      "font-size": 18,
+      "color": "muted",
+      "align": "right",
+      "auto-size": "height",
+      "padding-top": 0,
+      "padding-bottom": 10
+    },
+
+    {
+      "id": "text-copy-id-oa4rhi",
+      "type": "text",
+      "placeholder": true,
+      "frame": {
+        "x": 96,
+        "y": 0,
+        "width": 496
+      },
+      "text-style": "body",
+      "font-size": 24,
+      "color": "accent",
+      "tracking": -0.02,
+      "case": "capitalize",
+      "auto-size": "height",
+      "padding-top": 24
+    }
+  ],
+  "text": {
+    "title": "Title",
+    "body-copy-id-zj5jc9": "Content",
+    "body-copy-id-ir3t5d": "Smaller text",
+    "body-copy-id-ec6eoc": "*Attribution*",
+    "text-copy-id-oa4rhi": "**eyebrow**"
+  }
+}

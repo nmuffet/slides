@@ -1,0 +1,24 @@
+{
+  "markdownpoint": "1.0",
+  "type": "layout",
+  "name": "Big text",
+  "objects": [
+    {
+      "id": "body",
+      "type": "text",
+      "placeholder": true,
+      "frame": {
+        "x": 241.62,
+        "y": 376,
+        "width": 1436.76
+      },
+      "text-style": "body",
+      "font-size": 70,
+      "auto-size": "height",
+      "padding-top": 0
+    }
+  ],
+  "text": {
+    "body": "**Content**"
+  }
+}
