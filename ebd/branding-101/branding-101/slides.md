@@ -182,7 +182,11 @@ Message
 <!-- slide: while-brand-identity-is-copy-id-nr8dgj -->
 
 <!-- text: body -->
-We will start with a creative brief, 
+Brand identity design is a little bit like world building. 
+
+In **Project 1**, we will start with the creative brief and the mark.
+
+In **Project 2** we will move on to other elements of the brand identity applied through package design.
 
 <!-- slide: while-brand-identity-is-copy-id-qpy5io -->
 
