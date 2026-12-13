@@ -25,11 +25,11 @@
       "frame": {
         "x": 96,
         "y": 95.6,
-        "width": 1536,
-        "height": 140.4
+        "width": 1536
       },
       "text-style": "title",
-      "font-size": 70
+      "font-size": 56,
+      "auto-size": "height"
     }
   ],
   "text": {
