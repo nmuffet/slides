@@ -186,6 +186,17 @@ In **Project 1**, we will start with the creative brief and the mark.
 
 In **Project 2** we will move on to other elements of the brand identity applied through package design.
 
+<!-- slide: id-wg9ua7 -->
+
+<!-- text: body-3 -->
+Elements of Brand Design
+
+<!-- text: title-2 -->
+Project 1
+
+<!-- text: title-2-copy-id-rc85nd -->
+[*Creative Brief & Brand Mark*]{font-weight=400}
+
 <!-- slide: while-brand-identity-is-copy-id-qpy5io -->
 
 <!-- text: body -->

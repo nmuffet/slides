@@ -250,6 +250,17 @@
         }
       ]
     },
+    "id-wg9ua7": {
+      "layout": "blank-copy",
+      "overrides": {
+        "title-2-copy-id-rc85nd": {
+          "frame": {
+            "y": 645,
+            "height": 81
+          }
+        }
+      }
+    },
     "a-brand-is-how": {
       "layout": "blank-copy-2",
       "overrides": {
@@ -372,7 +383,8 @@
             "height": 1016
           },
           "file": "media/img-008.jpg",
-          "alt": "Brand identity example (slide 16)"
+          "alt": "Brand identity example (slide 16)",
+          "link": "https://wearecollins.com/case-studies/nike-run-club?gallery=true"
         },
         {
           "id": "img-2",
@@ -384,7 +396,8 @@
             "height": 1016
           },
           "file": "media/img-009.jpg",
-          "alt": "Brand identity example (slide 16)"
+          "alt": "Brand identity example (slide 16)",
+          "link": "https://wearecollins.com/case-studies/nike-run-club?gallery=true"
         }
       ]
     },
