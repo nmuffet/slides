@@ -182,6 +182,11 @@ Message
 <!-- slide: while-brand-identity-is-copy-id-nr8dgj -->
 
 <!-- text: body -->
+We will start with a creative brief, 
+
+<!-- slide: while-brand-identity-is-copy-id-qpy5io -->
+
+<!-- text: body -->
 A ==creative brief== helps guide the process of brand development. 
 
 Your client should be able to provide some information you need, but you'll likely need to do some research and exploration on your own on the competition and target audience.

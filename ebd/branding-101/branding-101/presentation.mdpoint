@@ -403,6 +403,14 @@
       "layout": "blank-copy-2",
       "overrides": {
         "text-id-csny5v": null,
+        "title": null
+      }
+    },
+    "while-brand-identity-is-copy-id-qpy5io": {
+      "layout": "blank-copy-2",
+      "overrides": {
+        "text-id-csny5v": null,
+
         "title": {
           "frame": {
             "y": 138.8
