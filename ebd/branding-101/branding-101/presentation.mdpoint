@@ -149,24 +149,6 @@
         }
       }
     },
-    "what-is-a-brand-swiss": {
-      "layout": "blank-copy-2",
-      "background": {"image":{"exposure":-0.5}},
-      "overrides": {
-        "body": {
-          "frame": {
-            "x": 96,
-            "y": 75,
-            "width": 1434,
-            "height": 100
-          },
-          "font-size": 36,
-          "tracking": -0.06
-        },
-
-        "title": null
-      }
-    },
     "branding-is-everything-that": {
       "layout": "blank-copy-2",
       "overrides": {
@@ -178,21 +160,6 @@
           },
           "font-size": 40
         },
-        "title": null
-      }
-    },
-    "branding-is-everything-that-swiss": {
-      "layout": "blank-copy-2",
-      "overrides": {
-        "body": {
-          "frame": {
-            "x": 537,
-            "y": 468,
-            "width": 846
-          },
-          "font-size": 40
-        },
-
         "title": null
       }
     },
