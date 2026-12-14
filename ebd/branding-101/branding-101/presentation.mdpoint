@@ -171,10 +171,10 @@
           "type": "web-page",
           "url": "https://wall.sli.do/event/dmM7vaAvGwv8TfHSYuPiEk",
           "frame": {
-            "x": 600,
-            "y": 338,
-            "width": 720,
-            "height": 405
+            "x": 0,
+            "y": 0,
+            "width": 1920,
+            "height": 1076
           },
           "alt": "Poll | Present mode",
           "poster": "generated/web-page-id-m660d5-32090e.png"
@@ -276,10 +276,10 @@
           "type": "web-page",
           "url": "https://wall.sli.do/event/dmM7vaAvGwv8TfHSYuPiEk",
           "frame": {
-            "x": 600,
-            "y": 338,
-            "width": 720,
-            "height": 405
+            "x": 0,
+            "y": 0,
+            "width": 1920,
+            "height": 1080
           },
           "alt": "Poll | Present mode",
           "poster": "generated/web-page-id-zleoye-32090e.png"
