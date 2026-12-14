@@ -207,6 +207,8 @@ Your client should be able to provide some information you need, but you'll like
 <!-- text: title -->
 Creative Brief
 
+<!-- slide: id-sfsncq -->
+
 <!-- section: brand-positioning -->
 # Brand Positioning & Development
 

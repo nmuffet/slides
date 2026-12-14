@@ -250,6 +250,24 @@
         }
       ]
     },
+    "id-sfsncq": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "web-page-id-zleoye",
+          "type": "web-page",
+          "url": "https://wall.sli.do/event/dmM7vaAvGwv8TfHSYuPiEk",
+          "frame": {
+            "x": 600,
+            "y": 338,
+            "width": 720,
+            "height": 405
+          },
+          "alt": "Poll | Present mode",
+          "poster": "generated/web-page-id-zleoye-32090e.png"
+        }
+      ]
+    },
     "id-wg9ua7": {
       "layout": "blank-copy",
       "overrides": {
