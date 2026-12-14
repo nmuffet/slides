@@ -119,15 +119,17 @@
         "width": 496
       },
       "text-style": "body",
-      "font-size": 20,
+      "font-family": "mono",
+      "font-size": 16,
+      "font-weight": 300,
       "color": "accent",
-      "tracking": -0.02,
-      "case": "capitalize",
+      "tracking": 0.3,
+      "case": "upper",
       "auto-size": "height",
       "padding-top": 24
     }
   ],
   "text": {
-    "text-copy-id-k0og33": "**Branding 101**"
+    "text-copy-id-k0og33": "Branding 101"
   }
 }
