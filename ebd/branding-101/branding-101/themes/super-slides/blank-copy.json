@@ -16,7 +16,8 @@
       },
       "text-style": "title",
       "color": "background",
-      "align": "center"
+      "align": "center",
+      "tracking": -0.06
     },
 
     {

@@ -309,7 +309,8 @@
             "y": 446,
             "width": 1431.7
           },
-          "font-size": 64
+          "font-size": 64,
+          "tracking": -0.03
         }
       }
     },

@@ -29,6 +29,7 @@
       },
       "text-style": "title",
       "font-size": 56,
+      "tracking": -0.04,
       "auto-size": "height"
     }
   ],

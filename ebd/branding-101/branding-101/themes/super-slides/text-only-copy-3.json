@@ -14,6 +14,7 @@
       },
       "text-style": "body",
       "font-size": 70,
+      "tracking": -0.04,
       "auto-size": "height",
       "padding-top": 0
     }
