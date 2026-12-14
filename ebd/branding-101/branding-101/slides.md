@@ -209,8 +209,6 @@ Creative Brief
 
 <!-- slide: id-sfsncq -->
 
-<!-- slide: id-d26u02 -->
-
 <!-- section: brand-positioning -->
 # Brand Positioning & Development
 
