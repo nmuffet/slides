@@ -163,6 +163,24 @@
         "title": null
       }
     },
+    "id-d26u02": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "web-page-id-m660d5",
+          "type": "web-page",
+          "url": "https://wall.sli.do/event/dmM7vaAvGwv8TfHSYuPiEk",
+          "frame": {
+            "x": 600,
+            "y": 338,
+            "width": 720,
+            "height": 405
+          },
+          "alt": "Poll | Present mode",
+          "poster": "generated/web-page-id-m660d5-32090e.png"
+        }
+      ]
+    },
     "id-l7jx2f": {
       "layout": "blank",
       "objects": [
