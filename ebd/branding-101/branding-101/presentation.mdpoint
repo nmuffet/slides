@@ -80,9 +80,6 @@
     },
     "slide-006": {
       "layout": "blank",
-      "overrides": {
-        "text-copy-id-sh2w8s": null
-      },
       "objects": [
         {
           "id": "img-1",
@@ -115,9 +112,6 @@
     },
     "slide-006-copy-id-gleuu7": {
       "layout": "blank",
-      "overrides": {
-        "text-copy-id-sh2w8s": null
-      },
       "objects": [
         {
           "id": "image-id-rdc5jz",
@@ -388,9 +382,6 @@
     },
     "slide-016": {
       "layout": "blank",
-      "overrides": {
-        "text-copy-id-sh2w8s": null
-      },
       "objects": [
         {
           "id": "img-1",
@@ -482,9 +473,6 @@
     },
     "alina-wheeler-2-copy-id-j6c5lo": {
       "layout": "blank",
-      "overrides": {
-        "text-copy-id-sh2w8s": null
-      },
       "objects": [
         {
           "id": "img-1",
@@ -660,9 +648,6 @@
     },
     "alina-wheeler-2-copy-id-jy39wq": {
       "layout": "blank",
-      "overrides": {
-        "text-copy-id-sh2w8s": null
-      },
       "objects": [
         {
           "id": "img-1",
@@ -721,9 +706,6 @@
     },
     "alina-wheeler-2-copy-id-xmj83u": {
       "layout": "blank",
-      "overrides": {
-        "text-copy-id-sh2w8s": null
-      },
       "objects": [
         {
           "id": "img-1",
