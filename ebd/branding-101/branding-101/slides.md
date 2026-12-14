@@ -48,6 +48,16 @@ Branding and marketing communications are some of the most “visible” work th
 
 <!-- text: body-copy-id-y19toy -->
 
+
+<!-- slide: what-is-a-brand-swiss -->
+
+<!-- text: title -->
+1. *What* is a brand?
+2. *Who* determines it?
+
+<!-- text: body -->
+==Swiss Modern Aesthetic Study==
+
 <!-- slide: branding-is-everything-that -->
 
 <!-- text: title -->
@@ -56,6 +66,12 @@ Branding and marketing communications are some of the most “visible” work th
 ==Branding== is everything that influences brand perception. Marketing (and design through it) often attempts to control this perception.
 
 <!-- text: body-copy-id-y19toy -->
+
+
+<!-- slide: branding-is-everything-that-swiss -->
+
+<!-- text: body -->
+==Branding== is everything that influences brand perception. Marketing (and design through it) often attempts to control this perception.
 
 <!-- slide: a-brand-is-how -->
 
