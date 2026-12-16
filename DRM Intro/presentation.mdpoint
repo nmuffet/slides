@@ -6,13 +6,21 @@
   "slides": {
     "design-research-methods": {
       "layout": "blank-copy",
+      "overrides": {
+        "title-2": {
+          "frame": {
+            "y": 458.5,
+            "height": 330
+          }
+        }
+      },
       "objects": [
         {
           "id": "subtitle",
           "type": "text",
           "frame": {
             "x": 40,
-            "y": 730,
+            "y": 774,
             "width": 1840
           },
           "text-style": "body",

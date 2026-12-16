@@ -160,6 +160,58 @@
     "id-jbeluu": {
       "layout": "text-only-copy-4",
       "overrides": {
+        "body": null,
+
+        "step-1-research": {
+          "frame": {
+            "x": 96,
+            "y": 408,
+            "width": 245,
+            "height": 84
+          },
+          "color": "accent"
+        },
+
+        "step-2-strategy": {
+          "frame": {
+            "x": 347,
+            "y": 408,
+            "width": 245,
+            "height": 84
+          },
+          "color": "accent"
+        },
+
+        "step-3-ideation": {
+          "frame": {
+            "x": 598,
+            "y": 408,
+            "width": 245,
+            "height": 84
+          },
+          "color": "accent"
+        },
+
+        "step-4-design-dev": {
+          "frame": {
+            "x": 849,
+            "y": 408,
+            "width": 245,
+            "height": 84
+          },
+          "color": "accent"
+        },
+
+        "step-5-documentation": {
+          "frame": {
+            "x": 1100,
+            "y": 408,
+            "width": 245,
+            "height": 84
+          },
+          "color": "accent"
+        },
+
         "title": {
           "frame": {
             "y": 236
