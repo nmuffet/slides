@@ -182,23 +182,14 @@ Message
 <!-- text: title -->
 Design is a process, not a style.
 
-<!-- text: course-steps-intro -->
+<!-- text: body -->
 **This course follows:**
 
-<!-- text: step-1-research -->
-<div class="step-item">Research</div>
-
-<!-- text: step-2-strategy -->
-<div class="step-item">Strategy</div>
-
-<!-- text: step-3-ideation -->
-<div class="step-item">Ideation</div>
-
-<!-- text: step-4-design-dev -->
-<div class="step-item">Design development</div>
-
-<!-- text: step-5-documentation -->
-<div class="step-item">Documentation</div>
+1. Research
+2. Strategy
+3. Ideation
+4. Design development
+5. Documentation
 
 <!-- slide: while-brand-identity-is-copy-id-rvj2ek -->
 
