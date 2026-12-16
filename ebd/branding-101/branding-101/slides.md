@@ -177,6 +177,20 @@ Message
 <!-- text: text-copy-id-wyf9nc -->
 **Logo**
 
+<!-- slide: id-jbeluu -->
+
+<!-- text: title -->
+Design is a process, not a style.
+
+<!-- text: body -->
+**This course follows:**
+
+1. Research
+2. Strategy
+3. Ideation
+4. Design development
+5. Documentation
+
 <!-- slide: while-brand-identity-is-copy-id-rvj2ek -->
 
 <!-- slide: while-brand-identity-is-copy-id-nr8dgj -->

@@ -1,0 +1,109 @@
+{
+  "markdownpoint": "1.0",
+  "type": "master",
+  "id": "82e2507c-994c-48ad-8981-f12e06a787d9",
+  "name": "Super Slides",
+  "category": "essentials",
+  "size": {"width":1920,"height":1080},
+  "fonts": {
+    "display": "IBM Plex Sans",
+    "body": "IBM Plex Sans",
+    "mono": "Source Code Pro"
+  },
+  "font-files": {
+    "IBM Plex Sans": ["fonts/IBMPlexSans-Thin-14976ee208949ce1.eot","fonts/IBMPlexSans-ExtraLight-702666696491d0e5.eot","fonts/IBMPlexSans-Light-a94c9b57e7cddc9b.eot","fonts/IBMPlexSans-Regular-edbbdb9df31c530f.eot","fonts/IBMPlexSans-Medium-ee6e4f30d04c1674.eot","fonts/IBMPlexSans-SemiBold-5d92a99e6385a36b.eot","fonts/IBMPlexSans-Bold-8a6dddcbe707bf15.eot","fonts/IBMPlexSans-ThinItalic-fa175cef816810b2.eot","fonts/IBMPlexSans-ExtraLightItalic-d791b9e8d2654b5d.eot","fonts/IBMPlexSans-LightItalic-5b4312b176376838.eot","fonts/IBMPlexSans-Italic-1f9aa0dd8408744e.eot","fonts/IBMPlexSans-MediumItalic-3abd0937103d6163.eot","fonts/IBMPlexSans-SemiBoldItalic-05aa6e5493346ded.eot","fonts/IBMPlexSans-BoldItalic-8f00624f9b09c4e9.eot"]
+  },
+  "schemes": {
+    "light": {
+      "appearance": "light",
+      "colors": {
+        "background": "#000000",
+        "text": "#FFFFFF",
+        "muted": "#6E6E73",
+        "accent": "#FFB700",
+        "separator": "#D2D2D7",
+        "link": "#FFB700"
+      }
+    },
+    "dark": {
+      "appearance": "dark",
+      "colors": {
+        "background": "#000000",
+        "text": "#FFFFFF",
+        "muted": "#98989D",
+        "accent": "#FFB700",
+        "separator": "#3A3A3C",
+        "link": "#FFB700"
+      }
+    }
+  },
+  "text-styles": {
+    "display": {
+      "font-family": "display",
+      "font-size": 120,
+      "font-weight": 700,
+      "line-height": 1.05,
+      "tracking": -0.03,
+      "color": "text"
+    },
+    "title": {
+      "font-family": "display",
+      "font-size": 150,
+      "font-weight": 700,
+      "line-height": 1.1,
+      "tracking": -0.02,
+      "color": "text"
+    },
+    "heading": {
+      "font-family": "body",
+      "font-size": 48,
+      "font-weight": 600,
+      "line-height": 1.2,
+      "color": "text",
+      "padding-top": 30
+    },
+    "body": {
+      "font-family": "body",
+      "font-size": 40,
+      "font-weight": 400,
+      "color": "text",
+      "padding-top": 12,
+      "align": "left"
+    },
+    "figure": {
+      "font-family": "display",
+      "font-size": 200,
+      "font-weight": 700,
+      "line-height": 1,
+      "tracking": -0.04,
+      "color": "text"
+    },
+    "meta": {
+      "font-family": "body",
+      "font-size": 30,
+      "font-weight": 400,
+      "color": "muted"
+    }
+  },
+  "text-style-order": [
+    "display",
+    "title",
+    "heading",
+    "body",
+    "figure",
+    "meta"
+  ],
+  "grid": {
+    "columns": {"count":12,"gutter":36,"margin":96},
+    "baseline": {"start":96,"increment":70}
+  },
+  "default-text-box": {"text-style":"body"},
+  "layout-order": [
+    "blank",
+    "blank-copy",
+    "blank-copy-2",
+    "text-only-copy",
+    "text-img-copy",
+    "text-only-copy-2"
+  ]
+}
