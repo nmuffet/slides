@@ -336,8 +336,21 @@
     "id-n9vypi": {
       "layout": "text-only-copy-4",
       "overrides": {
+        "body": {
+          "frame": {
+            "y": 342
+          }
+        },
+
+        "body-copy-id-htuvv7": {
+          "frame": {
+            "y": 342
+          }
+        },
+
         "title": {
           "frame": {
+            "y": 236,
             "width": 828
           }
         }
@@ -348,7 +361,7 @@
           "type": "text",
           "frame": {
             "x": 978,
-            "y": 95.6,
+            "y": 236,
             "width": 828
           },
           "text-style": "title",
@@ -388,7 +401,7 @@
           "type": "text",
           "frame": {
             "x": 350,
-            "y": 509,
+            "y": 491,
             "width": 155
           },
           "text-style": "body",
@@ -402,7 +415,7 @@
           "type": "text",
           "frame": {
             "x": 138,
-            "y": 749,
+            "y": 764,
             "width": 199
           },
           "text-style": "body",
@@ -416,7 +429,7 @@
           "type": "text",
           "frame": {
             "x": 466,
-            "y": 749,
+            "y": 764,
             "width": 280
           },
           "text-style": "body",
@@ -430,7 +443,7 @@
           "type": "text",
           "frame": {
             "x": 1194,
-            "y": 749,
+            "y": 764,
             "width": 182
           },
           "text-style": "body",
@@ -444,7 +457,7 @@
           "type": "text",
           "frame": {
             "x": 1522,
-            "y": 749,
+            "y": 764,
             "width": 261
           },
           "text-style": "body",
@@ -458,7 +471,7 @@
           "type": "text",
           "frame": {
             "x": 1415,
-            "y": 509,
+            "y": 491,
             "width": 120
           },
           "text-style": "body",
@@ -472,11 +485,11 @@
           "type": "line",
           "start": {
             "x": 945,
-            "y": 427
+            "y": 447
           },
           "end": {
             "x": 945,
-            "y": 534
+            "y": 554
           },
           "stroke": "#FFFFFF",
           "stroke-weight": 6
@@ -486,11 +499,11 @@
           "type": "line",
           "start": {
             "x": 427,
-            "y": 576
+            "y": 591
           },
           "end": {
             "x": 427,
-            "y": 654
+            "y": 669
           },
           "stroke": "#FFFFFF",
           "stroke-weight": 6
@@ -500,11 +513,11 @@
           "type": "line",
           "start": {
             "x": 1474,
-            "y": 576
+            "y": 591
           },
           "end": {
             "x": 1474,
-            "y": 654
+            "y": 669
           },
           "stroke": "#FFFFFF",
           "stroke-weight": 6
@@ -514,11 +527,11 @@
           "type": "line",
           "start": {
             "x": 238,
-            "y": 654
+            "y": 669
           },
           "end": {
             "x": 238,
-            "y": 732
+            "y": 747
           },
           "stroke": "#FFFFFF",
           "stroke-weight": 6
@@ -528,11 +541,11 @@
           "type": "line",
           "start": {
             "x": 1285,
-            "y": 654
+            "y": 669
           },
           "end": {
             "x": 1285,
-            "y": 732
+            "y": 747
           },
           "stroke": "#FFFFFF",
           "stroke-weight": 6
@@ -542,11 +555,11 @@
           "type": "line",
           "start": {
             "x": 606,
-            "y": 654
+            "y": 669
           },
           "end": {
             "x": 606,
-            "y": 732
+            "y": 747
           },
           "stroke": "#FFFFFF",
           "stroke-weight": 6
@@ -556,11 +569,11 @@
           "type": "line",
           "start": {
             "x": 1653,
-            "y": 654
+            "y": 669
           },
           "end": {
             "x": 1653,
-            "y": 732
+            "y": 747
           },
           "stroke": "#FFFFFF",
           "stroke-weight": 6
@@ -570,11 +583,11 @@
           "type": "line",
           "start": {
             "x": 517,
-            "y": 534
+            "y": 554
           },
           "end": {
             "x": 1400,
-            "y": 534
+            "y": 554
           },
           "stroke": "#FFFFFF",
           "stroke-weight": 6
@@ -584,11 +597,11 @@
           "type": "line",
           "start": {
             "x": 238,
-            "y": 654
+            "y": 669
           },
           "end": {
             "x": 606,
-            "y": 654
+            "y": 669
           },
           "stroke": "#FFFFFF",
           "stroke-weight": 6
@@ -598,11 +611,11 @@
           "type": "line",
           "start": {
             "x": 1285,
-            "y": 654
+            "y": 669
           },
           "end": {
             "x": 1653,
-            "y": 654
+            "y": 669
           },
           "stroke": "#FFFFFF",
           "stroke-weight": 6
@@ -787,13 +800,24 @@
     },
     "canvas-setup-syllabus": {
       "layout": "blank-copy",
+      "overrides": {
+        "body-3": null,
+
+        "title-2": {
+          "frame": {
+            "y": 305.6
+          }
+        },
+
+        "title-2-copy-id-rc85nd": null
+      },
       "objects": [
         {
           "id": "subtitle",
           "type": "text",
           "frame": {
             "x": 40,
-            "y": 613,
+            "y": 634,
             "width": 1840
           },
           "text-style": "body",

@@ -12,7 +12,7 @@ id: 40ce1d7b-c095-4f6d-8bde-f063adb7c14e
 Elements of Brand Design
 
 <!-- text: title-2 -->
-Branding 101
+Course Introduction
 
 <!-- text: title-2-copy-id-rc85nd -->
 *Introduction*
@@ -122,8 +122,7 @@ What to Expect
 <!-- text: title -->
 
 <!-- text: body -->
-This class will use *specification grading. *\
-Canvas *hates* this.
+This class will use [**specification grading.**<br>]{color=accent}Canvas *hates* this.
 
 <!-- text: body-copy-id-y19toy -->
 
@@ -131,8 +130,7 @@ Canvas *hates* this.
 <!-- slide: pass-fail -->
 
 <!-- text: text-1 -->
-**Most assignments are **\
-**Pass/Fail**
+Most assignments are <br>**Pass/Fail**
 
 <!-- text: text-2 -->
 **Pass**
@@ -145,8 +143,8 @@ Meets \
 Expectations
 
 <!-- text: text-5 -->
-Needs\
-Revision
+Revision\
+Needed
 
 <!-- text: text-6 -->
 Fragmented
@@ -199,17 +197,24 @@ Tokens
 All students begin the course with [**x tokens.** ]{color=accent}Tokens can be exchanged for any of the following and can be redeemed by submitting a form.
 
 <!-- text: body-copy-id-y19toy -->
-- Resubmitting an assignment within one week of receiving graded feedback prior to the final week of class. *Your assignment must be submitted by the deadline.*
-- Extending an assignment deadline one week. [(Final projects can't be extended past Wednesday of Finals Week.)]{font-weight=200}
+- **Resubmitting an assignment** within one week of receiving graded feedback prior to the final week of class.[ (Must be submitted by the deadline. No final projects.)]{font-weight=200}
+- **Extending an assignment deadline** one week. [(Final projects can't be extended past Wednesday of Finals Week.)]{font-weight=200}
 
 <!-- slide: id-n9vypi -->
 
 <!-- text: title -->
 What this can help with.
 
+<!-- text: body -->
+- Focusing on learning instead of your grade
+- Taking creative risks
+- Unexpected [insert life event here] coming up during the semester
+- Shifting conflicting deadline/workload schedules
+
 <!-- text: body-copy-id-htuvv7 -->
 - Chronic procrastination
 - Not checking project requirements
+- Not showing full drafts which can be revised
 
 <!-- text: title-copy-id-twwkqr -->
 What this *can't* help with.
