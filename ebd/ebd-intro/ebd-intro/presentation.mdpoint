@@ -641,7 +641,7 @@
             "x": 40,
             "y": 210,
             "width": 579,
-            "height": 58
+            "height": 96
           },
           "fill": "#FFB700"
         },
@@ -650,7 +650,7 @@
           "type": "text",
           "frame": {
             "x": 52,
-            "y": 222,
+            "y": 219,
             "width": 555
           },
           "text-style": "body",
@@ -668,7 +668,7 @@
             "x": 619,
             "y": 210,
             "width": 1261,
-            "height": 58
+            "height": 96
           },
           "fill": "#FFB700"
         },
@@ -677,7 +677,7 @@
           "type": "text",
           "frame": {
             "x": 631,
-            "y": 222,
+            "y": 219,
             "width": 1237
           },
           "text-style": "body",
