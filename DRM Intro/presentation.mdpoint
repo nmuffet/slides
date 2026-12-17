@@ -36,15 +36,6 @@
     "draw-a-duck": {
       "layout": "blank-copy-2"
     },
-    "draw-a-duck-2": {
-      "layout": "blank-copy-2"
-    },
-    "draw-a-duck-3": {
-      "layout": "blank-copy-2"
-    },
-    "draw-a-duck-4": {
-      "layout": "blank-copy-2"
-    },
     "nick-muffet": {
       "layout": "blank",
       "objects": [
@@ -168,9 +159,6 @@
       "overrides": {
         "body-3": null
       }
-    },
-    "pre-assessment-survey": {
-      "layout": "blank-copy-2"
     },
     "guiding-questions": {
       "layout": "blank",
@@ -359,6 +347,32 @@
           "auto-size": "height",
           "align": "left",
           "line-height": 1.25
+        }
+      ]
+    },
+    "id-rutf08": {
+      "layout": "blank-copy-2",
+      "overrides": {
+        "body": null,
+
+        "body-copy-id-y19toy": {
+          "frame": {
+            "width": 846
+          }
+        }
+      },
+      "objects": [
+        {
+          "id": "body-copy-id-kjbbna",
+          "type": "text",
+          "frame": {
+            "x": 996,
+            "y": 565,
+            "width": 846
+          },
+          "text-style": "body",
+          "auto-size": "height",
+          "padding-top": 0
         }
       ]
     },

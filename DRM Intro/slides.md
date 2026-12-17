@@ -27,51 +27,10 @@ VCD 200010
 <!-- text: title -->
 
 <!-- text: body -->
-Take out a piece of paper and a drawing utensil.
+[icebreaker]
 
 <!-- text: body-copy-id-y19toy -->
 
-
-<!-- slide: draw-a-duck-2 -->
-
-<!-- text: text-id-csny5v -->
-
-<!-- text: title -->
-
-<!-- text: body -->
-Take out a piece of paper and a drawing utensil.\
-Draw a duck (you have 60 seconds).
-
-<!-- text: body-copy-id-y19toy -->
-
-
-<!-- slide: draw-a-duck-3 -->
-
-<!-- text: text-id-csny5v -->
-
-<!-- text: title -->
-
-<!-- text: body -->
-Take out a piece of paper and a drawing utensil.\
-Draw a duck (you have 60 seconds).\
-Name your duck.
-
-<!-- text: body-copy-id-y19toy -->
-
-
-<!-- slide: draw-a-duck-4 -->
-
-<!-- text: text-id-csny5v -->
-
-<!-- text: title -->
-
-<!-- text: body -->
-Take out a piece of paper and a drawing utensil.\
-Draw a duck (you have 60 seconds).\
-Name your duck.\
-Turn to the row behind you. In groups of 4(ish), introduce yourselves and share your ducks. Decide who would win in a fight.
-
-<!-- text: body-copy-id-y19toy -->
 
 
 <!-- slide: nick-muffet -->
@@ -92,7 +51,7 @@ Marketing → Design/Web → Teaching
 Climbing, Healthcare, Travel ind.
 
 <!-- text: coffee -->
-*Loves coffee & houseplants*
+*Loves coffee, houseplants, & terrible music.*
 
 <!-- text: text-copy-id-sh2w8s -->
 
@@ -102,12 +61,10 @@ Climbing, Healthcare, Travel ind.
 <!-- text: text-id-csny5v -->
 
 <!-- text: title -->
-Now a design challenge.
+[formative activation]
 
 <!-- text: body -->
-More than 50% of people report their attention span is shorter than it used to be. For students preparing for a transitional and competitive job market, the ability to control focus is increasingly important.
-
-In groups, create a **plan** for how you will design a response to this challenge.
+[[formative activation]
 
 <!-- text: body-copy-id-y19toy -->
 
@@ -123,17 +80,6 @@ Our Class
 
 <!-- text: body-3 -->
 
-
-<!-- slide: pre-assessment-survey -->
-
-<!-- text: text-id-csny5v -->
-
-<!-- text: title -->
-
-<!-- text: body -->
-Before discussing what our class will look like, take a few minutes and fill out the *Pre-assessment Survey* in Canvas under Week 1.
-
-<!-- text: body-copy-id-y19toy -->
 
 
 <!-- slide: guiding-questions -->
@@ -259,15 +205,21 @@ Pass Final Presentation
 Tokens
 
 <!-- text: body -->
-All students begin the course with **5 tokens.** Tokens can be exchanged for any of the following and can be redeemed by submitting a form.
+All students begin the course with **x tokens.** Tokens can be exchanged for any of the following and can be redeemed by submitting a form.
 
 <!-- text: body-copy-id-y19toy -->
 Resubmitting an assignment within one week of receiving graded feedback prior to the final week of class. *Your assignment must be submitted by the deadline.* (This means final presentations cannot be resubmitted, sorry.)\
 Extending an assignment deadline one week.
 
+<!-- slide: id-rutf08 -->
+
+<!-- text: body-copy-id-y19toy -->
+**What this *can* help with**
+
+<!-- text: body-copy-id-kjbbna -->
+**What this *can't* help with**
 
 <!-- section: canvas-setup-syllabus -->
-
 # Canvas Setup & Syllabus
 
 <!-- slide: canvas-setup-syllabus -->
