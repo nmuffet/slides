@@ -14,8 +14,8 @@ Elements of Brand Design
 <!-- text: title-2 -->
 Branding 101
 
-<!-- notes -->
-Branding and marketing communications are some of the most “visible” work that graphic designers do. Because we often work so closely with marketing and communication teams, it’s worthwhile for us to have a crash course in marketing and branding before getting into an identity design project.
+<!-- text: title-2-copy-id-rc85nd -->
+*Introduction*
 
 <!-- slide: draw-a-duck -->
 
@@ -196,15 +196,25 @@ Pass Final Presentation
 Tokens
 
 <!-- text: body -->
-All students begin the course with **5 tokens.** Tokens can be exchanged for any of the following and can be redeemed by submitting a form.
+All students begin the course with [**x tokens.** ]{color=accent}Tokens can be exchanged for any of the following and can be redeemed by submitting a form.
 
 <!-- text: body-copy-id-y19toy -->
-Resubmitting an assignment within one week of receiving graded feedback prior to the final week of class. *Your assignment must be submitted by the deadline.* (This means final presentations cannot be resubmitted, sorry.)\
-Extending an assignment deadline one week.
+- Resubmitting an assignment within one week of receiving graded feedback prior to the final week of class. *Your assignment must be submitted by the deadline.*
+- Extending an assignment deadline one week. [(Final projects can't be extended past Wednesday of Finals Week.)]{font-weight=200}
 
+<!-- slide: id-n9vypi -->
+
+<!-- text: title -->
+What this can help with.
+
+<!-- text: body-copy-id-htuvv7 -->
+- Chronic procrastination
+- Not checking project requirements
+
+<!-- text: title-copy-id-twwkqr -->
+What this *can't* help with.
 
 <!-- section: canvas-setup-syllabus -->
-
 # Canvas Setup & Syllabus
 
 <!-- slide: canvas-setup-syllabus -->

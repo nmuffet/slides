@@ -51,7 +51,7 @@
       "font-size": 150,
       "font-weight": 700,
       "line-height": 1.1,
-      "tracking": -0.02,
+      "tracking": -0.04,
       "color": "text"
     },
     "heading": {
@@ -102,8 +102,34 @@
     "blank",
     "blank-copy",
     "blank-copy-2",
+    "text-only-copy-4",
+    "text-only-copy-3",
+    "big-text-copy",
     "text-only-copy",
     "text-img-copy",
     "text-only-copy-2"
-  ]
+  ],
+  "objects": [
+    {
+      "id": "text-copy-id-k0og33",
+      "type": "text",
+      "frame": {
+        "x": 96,
+        "y": 0,
+        "width": 496
+      },
+      "text-style": "body",
+      "font-family": "mono",
+      "font-size": 16,
+      "font-weight": 300,
+      "color": "accent",
+      "tracking": 0.3,
+      "case": "upper",
+      "auto-size": "height",
+      "padding-top": 24
+    }
+  ],
+  "text": {
+    "text-copy-id-k0og33": "Branding 101"
+  }
 }

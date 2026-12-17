@@ -13,7 +13,8 @@
         "width": 1538
       },
       "text-style": "body",
-      "font-size": 96,
+      "font-size": 70,
+      "tracking": -0.03,
       "auto-size": "height",
       "padding-top": 0
     },
@@ -41,7 +42,7 @@
       "file": "media/layout-preview.jpg",
       "placeholder": true,
       "frame": {
-        "x": 819.5,
+        "x": 837.5,
         "y": 598,
         "width": 245,
         "height": 259.564756
@@ -55,39 +56,20 @@
       "type": "text",
       "placeholder": true,
       "frame": {
-        "x": 719,
+        "x": 737,
         "y": 857.564756,
         "width": 446
       },
       "text-style": "body",
-      "font-size": 36,
+      "font-size": 32,
       "align": "center",
       "tracking": -0.02,
       "auto-size": "height"
-    },
-
-    {
-      "id": "text-copy-id-avxduo",
-      "type": "text",
-      "placeholder": true,
-      "frame": {
-        "x": 96,
-        "y": 0,
-        "width": 496
-      },
-      "text-style": "body",
-      "font-size": 24,
-      "color": "accent",
-      "tracking": -0.02,
-      "case": "capitalize",
-      "auto-size": "height",
-      "padding-top": 24
     }
   ],
   "text": {
     "body": "*Quote*",
     "text-id-lwwor2": "***“***",
-    "text-id-i42uqh": "Attribution",
-    "text-copy-id-avxduo": "**eyebrow**"
+    "text-id-i42uqh": "Attribution"
   }
 }

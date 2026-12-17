@@ -327,8 +327,35 @@
           "frame": {
             "height": 165
           }
+        },
+        "title-2-copy-id-rc85nd": {
+          "font-weight": 400
         }
       }
+    },
+    "id-n9vypi": {
+      "layout": "text-only-copy-4",
+      "overrides": {
+        "title": {
+          "frame": {
+            "width": 828
+          }
+        }
+      },
+      "objects": [
+        {
+          "id": "title-copy-id-twwkqr",
+          "type": "text",
+          "frame": {
+            "x": 978,
+            "y": 95.6,
+            "width": 828
+          },
+          "text-style": "title",
+          "font-size": 56,
+          "auto-size": "height"
+        }
+      ]
     },
     "what-to-expect": {
       "layout": "blank-copy-2",
@@ -741,7 +768,22 @@
       ]
     },
     "tokens": {
-      "layout": "blank-copy-2"
+      "layout": "blank-copy-2",
+      "overrides": {
+        "body": {
+          "frame": {
+            "x": 537,
+            "y": 236
+          }
+        },
+
+        "body-copy-id-y19toy": {
+          "frame": {
+            "x": 537,
+            "width": 846
+          }
+        }
+      }
     },
     "canvas-setup-syllabus": {
       "layout": "blank-copy",

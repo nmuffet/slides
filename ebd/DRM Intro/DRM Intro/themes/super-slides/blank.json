@@ -1,26 +1,4 @@
 {
   "markdownpoint": "1.0",
-  "type": "layout",
-  "objects": [
-    {
-      "id": "text-copy-id-sh2w8s",
-      "type": "text",
-      "placeholder": true,
-      "frame": {
-        "x": 96,
-        "y": 0,
-        "width": 496
-      },
-      "text-style": "body",
-      "font-size": 24,
-      "color": "accent",
-      "tracking": -0.02,
-      "case": "capitalize",
-      "auto-size": "height",
-      "padding-top": 24
-    }
-  ],
-  "text": {
-    "text-copy-id-sh2w8s": "**eyebrow**"
-  }
+  "type": "layout"
 }
