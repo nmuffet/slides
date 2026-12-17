@@ -4,21 +4,18 @@ id: 40ce1d7b-c095-4f6d-8bde-f063adb7c14e
 ---
 
 <!-- section: introduction -->
-
 # Introduction
 
-<!-- slide: design-research-methods -->
-
-<!-- text: title-2 -->
-Design Research\
-& Methods
+<!-- slide: id-k0pek9 -->
 
 <!-- text: body-3 -->
-VCD 200010
+Elements of Brand Design
 
-<!-- text: subtitle -->
+<!-- text: title-2 -->
+Course Introduction
+
+<!-- text: title-2-copy-id-rc85nd -->
 *Introduction*
-
 
 <!-- slide: draw-a-duck -->
 
@@ -27,7 +24,7 @@ VCD 200010
 <!-- text: title -->
 
 <!-- text: body -->
-[icebreaker]
+[Ice breaker⟶taxonomy comparison?]
 
 <!-- text: body-copy-id-y19toy -->
 
@@ -36,13 +33,13 @@ VCD 200010
 <!-- slide: nick-muffet -->
 
 <!-- text: name -->
-**Nick Muffet**
+**==Nick Muffet==**
 
 <!-- text: role -->
 Assistant Professor
 
 <!-- text: email -->
-nmuffet@kent.edu
+[nmuffet@kent.edu]{font-weight=300}
 
 <!-- text: career -->
 Marketing → Design/Web → Teaching
@@ -51,26 +48,16 @@ Marketing → Design/Web → Teaching
 Climbing, Healthcare, Travel ind.
 
 <!-- text: coffee -->
-*Loves coffee, houseplants, & terrible music.*
+*Loves coffee & houseplants*
+
+<!-- text: email-copy-id-gfl4da -->
+[*big biz branding boi*]{font-weight=300}
 
 <!-- text: text-copy-id-sh2w8s -->
 
 
-<!-- slide: design-challenge -->
-
-<!-- text: text-id-csny5v -->
-
-<!-- text: title -->
-[formative activation]
-
-<!-- text: body -->
-[[formative activation]
-
-<!-- text: body-copy-id-y19toy -->
-
 
 <!-- section: our-class -->
-
 # Our Class
 
 <!-- slide: our-class -->
@@ -91,19 +78,19 @@ Our Class
 1
 
 <!-- text: text-3 -->
-How do we know we are making the “right” thing?
+How do designers participate in branding in a way that is strategic and adds value to the organization?
 
 <!-- text: text-4 -->
 2
 
 <!-- text: text-5 -->
-What is the right amount of research for a project and what methods are appropriate?
+What makes a good brand mark and what process can we use to create them?
 
 <!-- text: text-6 -->
 3
 
 <!-- text: text-7 -->
-Where does research fit into the design process?
+How can we develop and expand a cohesive visual language?
 
 <!-- text: text-copy-id-sh2w8s -->
 
@@ -117,10 +104,13 @@ Where does research fit into the design process?
 What to Expect
 
 <!-- text: body -->
-Lectures & Readings (sorry)\
-Quizzes (2)\
-Research Activities (10–15), in and out of class\
-Final Presentation
+3 Projects
+
+<br>
+
+---
+
+<br>
 
 <!-- text: body-copy-id-y19toy -->
 
@@ -132,8 +122,7 @@ Final Presentation
 <!-- text: title -->
 
 <!-- text: body -->
-This class will use **specification grading.**\
-Canvas *hates* this.
+This class will use [**specification grading.**<br>]{color=accent}Canvas *hates* this.
 
 <!-- text: body-copy-id-y19toy -->
 
@@ -154,8 +143,8 @@ Meets \
 Expectations
 
 <!-- text: text-5 -->
-Needs\
-Revision
+Revision\
+Needed
 
 <!-- text: text-6 -->
 Fragmented
@@ -205,19 +194,31 @@ Pass Final Presentation
 Tokens
 
 <!-- text: body -->
-All students begin the course with **x tokens.** Tokens can be exchanged for any of the following and can be redeemed by submitting a form.
+All students begin the course with [**x tokens.** ]{color=accent}Tokens can be exchanged for any of the following and can be redeemed by submitting a form.
 
 <!-- text: body-copy-id-y19toy -->
-Resubmitting an assignment within one week of receiving graded feedback prior to the final week of class. *Your assignment must be submitted by the deadline.* (This means final presentations cannot be resubmitted, sorry.)\
-Extending an assignment deadline one week.
+- **Resubmitting an assignment** within one week of receiving graded feedback prior to the final week of class.[ (Must be submitted by the deadline. No final projects.)]{font-weight=200}
+- **Extending an assignment deadline** one week. [(Final projects can't be extended past Wednesday of Finals Week.)]{font-weight=200}
 
-<!-- slide: id-rutf08 -->
+<!-- slide: id-n9vypi -->
 
-<!-- text: body-copy-id-y19toy -->
-**What this *can* help with**
+<!-- text: title -->
+What this can help with.
 
-<!-- text: body-copy-id-kjbbna -->
-**What this *can't* help with**
+<!-- text: body -->
+- Focusing on learning instead of your grade
+- Taking creative risks
+- Unexpected [insert life event here] coming up during the semester
+- Sick days
+- Shifting conflicting deadline/workload schedules
+
+<!-- text: body-copy-id-htuvv7 -->
+- Chronic procrastination
+- Not checking project requirements
+- Not showing full drafts which can be revised
+
+<!-- text: title-copy-id-twwkqr -->
+What this *can't* help with.
 
 <!-- section: canvas-setup-syllabus -->
 # Canvas Setup & Syllabus
@@ -231,3 +232,5 @@ Canvas Setup & Syllabus
 
 <!-- text: subtitle -->
 *Follow along and poke around*
+
+
