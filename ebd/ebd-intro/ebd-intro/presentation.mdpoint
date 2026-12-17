@@ -195,11 +195,11 @@
           "type": "text",
           "frame": {
             "x": 391,
-            "y": 321,
+            "y": 310,
             "width": 1379
           },
           "text-style": "body",
-          "font-size": 70,
+          "font-size": 56,
           "auto-size": "height",
           "align": "left",
           "line-height": 1.25
@@ -252,11 +252,11 @@
           "type": "text",
           "frame": {
             "x": 391,
-            "y": 570,
+            "y": 556,
             "width": 1379
           },
           "text-style": "body",
-          "font-size": 70,
+          "font-size": 56,
           "auto-size": "height",
           "align": "left",
           "line-height": 1.25
@@ -309,11 +309,11 @@
           "type": "text",
           "frame": {
             "x": 391,
-            "y": 819,
+            "y": 807,
             "width": 1379
           },
           "text-style": "body",
-          "font-size": 70,
+          "font-size": 56,
           "auto-size": "height",
           "align": "left",
           "line-height": 1.25
@@ -373,6 +373,14 @@
     "what-to-expect": {
       "layout": "blank-copy-2",
       "overrides": {
+        "body": {
+          "frame": {
+            "x": 96,
+            "y": 306,
+            "width": 1287
+          },
+          "font-size": 56
+        },
         "body-copy-id-y19toy": null
       }
     },

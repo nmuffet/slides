@@ -104,13 +104,12 @@ How can we develop and expand a cohesive visual language?
 What to Expect
 
 <!-- text: body -->
-3 Projects
-
-<br>
-
----
-
-<br>
+- x3 Projects
+  - Creative Briefs & Mark Making
+  - Packaging
+  - Environmental (group)
+- Lectures
+- Structured work time & critiques to build towards project deliverables.
 
 <!-- text: body-copy-id-y19toy -->
 
