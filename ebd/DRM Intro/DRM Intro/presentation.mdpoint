@@ -113,8 +113,8 @@
           "id": "email-copy-id-gfl4da",
           "type": "text",
           "frame": {
-            "x": 1093.5,
-            "y": 490
+            "x": 1098.5,
+            "y": 485
           },
           "text-style": "body",
           "font-size": 32,
