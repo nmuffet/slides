@@ -209,6 +209,7 @@ What this can help with.
 - Focusing on learning instead of your grade
 - Taking creative risks
 - Unexpected [insert life event here] coming up during the semester
+- Sick days
 - Shifting conflicting deadline/workload schedules
 
 <!-- text: body-copy-id-htuvv7 -->
