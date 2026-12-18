@@ -443,6 +443,28 @@
         "title": null
       }
     },
+    "while-brand-identity-is-copy-id-pbwzdh": {
+      "layout": "text-only-copy-2",
+      "overrides": {
+        "image-copy-id-pa4m4d": {
+          "file": "media/Pasted image 20261218093509.png",
+          "crop": {"scale":1.158912,"focal-point":{"x":0.742387,"y":0.287787}}
+        },
+
+        "title": null
+      },
+      "objects": [
+        "text-copy-id-k0og33",
+
+        "text-id-lwwor2",
+
+        "body",
+
+        "image-copy-id-pa4m4d",
+
+        "text-id-i42uqh"
+      ]
+    },
     "while-brand-identity-is-copy-id-qpy5io": {
       "layout": "blank-copy-2",
       "overrides": {

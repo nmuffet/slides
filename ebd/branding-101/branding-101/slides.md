@@ -221,6 +221,14 @@ Your client should be able to provide some information you need, but you'll like
 <!-- text: title -->
 Creative Brief
 
+<!-- slide: while-brand-identity-is-copy-id-pbwzdh -->
+
+<!-- text: body -->
+ *Asking the client to write the brief is like asking the patient to write a prescription.*
+
+<!-- text: text-id-i42uqh -->
+Blair Enns
+
 <!-- slide: id-sfsncq -->
 
 <!-- slide: id-xxdsfr -->
