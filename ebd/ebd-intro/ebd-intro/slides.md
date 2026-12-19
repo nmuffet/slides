@@ -193,11 +193,19 @@ Pass Final Presentation
 Tokens
 
 <!-- text: body -->
-All students begin the course with [**x tokens.** ]{color=accent}Tokens can be exchanged for any of the following and can be redeemed by submitting a form.
+All students begin the course with [**2 tokens.** ]{color=accent}Tokens can be exchanged for any of the following and can be redeemed by submitting a form.
 
 <!-- text: body-copy-id-y19toy -->
-- **Resubmitting an assignment** within one week of receiving graded feedback prior to the final week of class.[ (Must be submitted by the deadline. No final projects.)]{font-weight=200}
+- **Resubmitting an assignment** within one week of receiving graded feedback prior to the final week of class.[ (Must be submitted by the deadline. Final projects 24hrs.)]{font-weight=200}
 - **Extending an assignment deadline** one week. [(Final projects can't be extended past Wednesday of Finals Week.)]{font-weight=200}
+
+<!-- slide: tokens-copy-id-sh6zhq -->
+
+<!-- text: title -->
+Tokens
+
+<!-- text: body -->
+Extra tokens can be earned by attending *all* critiuqes during a project with new work to show. Other opportunities to earn extra tokens may be available throughout the semester.
 
 <!-- slide: id-n9vypi -->
 

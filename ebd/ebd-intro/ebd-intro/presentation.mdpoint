@@ -806,6 +806,19 @@
         }
       }
     },
+    "tokens-copy-id-sh6zhq": {
+      "layout": "blank-copy-2",
+      "overrides": {
+        "body": {
+          "frame": {
+            "x": 537,
+            "y": 446
+          }
+        },
+
+        "body-copy-id-y19toy": null
+      }
+    },
     "canvas-setup-syllabus": {
       "layout": "blank-copy",
       "overrides": {
