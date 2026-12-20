@@ -24,7 +24,7 @@ Course Introduction
 <!-- text: title -->
 
 <!-- text: body -->
-[Ice breaker⟶taxonomy comparison?]
+Open our course Canvas. Find the *Day 1 Figjam* link underneath *Modules → Week 1 → Do.*
 
 <!-- text: body-copy-id-y19toy -->
 
