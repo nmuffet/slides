@@ -17,21 +17,14 @@ Course Introduction
 <!-- text: title-2-copy-id-rc85nd -->
 *Introduction*
 
-<!-- slide: draw-a-duck -->
-
-<!-- text: text-id-csny5v -->
-
-<!-- text: title -->
+<!-- slide: draw-a-duck-copy-id-mrra0q -->
 
 <!-- text: body -->
-Open our course Canvas. Find the *Day 1 Figjam* link underneath *Modules → Week 1 → Do.*
+Open our course Canvas. Find the [Day 1 Figjam ]{color=accent}link underneath Modules → Week 1 → Do.
 
-<!-- text: body-copy-id-y19toy -->
+<br>
 
-
-
-
-<!-- slide: draw-a-duck-copy-id-mrra0q -->
+<!-- slide: draw-a-duck-copy-id-wbdmih -->
 
 <!-- text: body -->
 Open our course Canvas. Find the [Day 1 Figjam ]{color=accent}link underneath Modules → Week 1 → Do.

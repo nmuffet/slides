@@ -4,12 +4,6 @@
   "id": "40ce1d7b-c095-4f6d-8bde-f063adb7c14e",
   "theme": "super-slides",
   "slides": {
-    "draw-a-duck": {
-      "layout": "blank-copy-2"
-    },
-    "draw-a-duck-copy-id-mrra0q": {
-      "layout": "blank-copy-2"
-    },
     "nick-muffet": {
       "layout": "blank",
       "objects": [
@@ -906,6 +900,12 @@
           "font-weight": 300
         }
       ]
+    },
+    "draw-a-duck-copy-id-mrra0q": {
+      "layout": "blank-copy-2"
+    },
+    "draw-a-duck-copy-id-wbdmih": {
+      "layout": "blank-copy-2"
     }
   }
 }
