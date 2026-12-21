@@ -236,10 +236,13 @@ What this can help with.
 <!-- text: body-copy-id-htuvv7 -->
 - Chronic procrastination
 - Not checking project requirements
-- Not showing full drafts which can be revised
+- Not bringing full drafts to critique
 
 <!-- text: title-copy-id-twwkqr -->
 What this *can't* help with.
+
+<!-- text: body-copy-id-kus7z9 -->
+*Please don't mistake flexibility for lower expectations. The bar is higher because you get a chance to correct work.*
 
 <!-- section: canvas-setup-syllabus -->
 # Canvas Setup & Syllabus

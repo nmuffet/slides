@@ -370,6 +370,20 @@
           "text-style": "title",
           "font-size": 56,
           "auto-size": "height"
+        },
+
+        {
+          "id": "body-copy-id-kus7z9",
+          "type": "text",
+          "frame": {
+            "x": 96,
+            "y": 866,
+            "width": 1581
+          },
+          "text-style": "body",
+          "font-size": 40,
+          "auto-size": "height",
+          "padding-top": 0
         }
       ]
     },
