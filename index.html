@@ -1,14 +1,143 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Slides</title>
+  <style>
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 3rem 1.5rem;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 16px;
+      line-height: 1.5;
+      color: #0f172a;
+      background-color: #f8fafc;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+    }
+
+    h1 {
+      margin: 0 0 1.75rem;
+      font-size: 1.75rem;
+      font-weight: 600;
+      letter-spacing: -0.02em;
+      color: #0f172a;
+    }
+
+    .accordions {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+
+    .accordion {
+      background-color: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 10px;
+      overflow: hidden;
+    }
+
+    .accordion-trigger {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      padding: 1.125rem 1.375rem;
+      font-size: 1.0625rem;
+      font-weight: 600;
+      color: #0f172a;
+      cursor: pointer;
+      list-style: none;
+      user-select: none;
+      transition: background-color 0.15s ease;
+    }
+
+    .accordion-trigger::-webkit-details-marker {
+      display: none;
+    }
+
+    .accordion-trigger:hover {
+      background-color: #f1f5f9;
+    }
+
+    .accordion-trigger:focus-visible {
+      outline: 2px solid #2563eb;
+      outline-offset: -2px;
+    }
+
+    .chevron {
+      width: 1.25rem;
+      height: 1.25rem;
+      color: #64748b;
+      flex-shrink: 0;
+      transition: transform 0.2s ease;
+    }
+
+    .accordion[open] .chevron {
+      transform: rotate(180deg);
+    }
+
+    .slide-list {
+      margin: 0;
+      padding: 0.375rem 0;
+      list-style: none;
+      border-top: 1px solid #e2e8f0;
+    }
+
+    .slide-list a {
+      display: block;
+      padding: 0.875rem 1.375rem;
+      font-size: 1.0625rem;
+      font-weight: 450;
+      color: #1e293b;
+      text-decoration: none;
+      transition: background-color 0.15s ease, color 0.15s ease;
+    }
+
+    .slide-list a:hover {
+      background-color: #f1f5f9;
+      color: #1d4ed8;
+    }
+
+    .slide-list a:focus-visible {
+      outline: 2px solid #2563eb;
+      outline-offset: -2px;
+      background-color: #f1f5f9;
+      color: #1d4ed8;
+    }
+
+    .empty {
+      color: #64748b;
+      margin: 0;
+    }
+  </style>
 </head>
 <body>
-    <ul>
-    <li><a href="./ebd/ebd-intro/ebd-intro_web/index.html">Course Introduction</a></li>
-    <li><a href="./ebd/branding-101/branding-101_web/index.html">Branding 101</a></li>
-    </ul>
+  <main>
+    <h1>Slides</h1>
+    <div class="accordions">
+      <details class="accordion" open>
+        <summary class="accordion-trigger">
+          <span>EBD</span>
+          <svg class="chevron" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+            <path d="M6 8l4 4 4-4" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </summary>
+        <ul class="slide-list">
+          <li><a href="./ebd/branding-101/branding-101_web/index.html">Branding 101</a></li>
+          <li><a href="./ebd/ebd-intro/ebd-intro_web/index.html">Ebd Intro</a></li>
+        </ul>
+      </details>
+    </div>
+  </main>
 </body>
 </html>
