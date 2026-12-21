@@ -3,6 +3,9 @@
   "type": "presentation",
   "id": "40ce1d7b-c095-4f6d-8bde-f063adb7c14e",
   "theme": "super-slides",
+  "transition": {
+    "type": "none"
+  },
   "slides": {
     "nick-muffet": {
       "layout": "blank",
