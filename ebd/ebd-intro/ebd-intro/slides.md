@@ -34,12 +34,12 @@ Open our course Canvas. Find the *Day 1 Figjam* link underneath *Modules → Wee
 <!-- slide: draw-a-duck-copy-id-mrra0q -->
 
 <!-- text: body -->
-Open our course Canvas. Find the *Day 1 Figjam* link underneath *Modules → Week 1 → Do.*
+Open our course Canvas. Find the [Day 1 Figjam ]{color=accent}link underneath Modules → Week 1 → Do.
 
-In groups of 4–5:
+**In groups of 4–5:**
 
-- Discuss and categorize all animals along the axes
-- When finished, turn and share with the group next to you. Compare and discuss.
+1. Discuss and categorize all animals along the axes.
+2. When finished, turn and share with the group next to you. Compare and discuss.
 
 <!-- slide: nick-muffet -->
 
@@ -177,21 +177,24 @@ Fragmented
 **A**
 
 <!-- text: text-4 -->
-Earn at least 70% on all quizzes\
-Submit all Research Activities AND earn less than Meets Expectations \
-on no more than 1\
-Pass Final Presentation
+- Earn “Excellent” on 1 project
+- Pass all 3 projects
 
 <!-- text: text-5 -->
 **B**
 
 <!-- text: text-6 -->
-Earn at least 60% on all Quizzes\
-Earn less than Meets Expectations no more than 2 Research Activities\
-Pass Final Presentation
+- Pass all 3 projects
 
 <!-- text: text-7 -->
 *\*We’ll look at all the bundles when we get to the syllabus!*
+
+<!-- text: text-5-copy-id-iq5mqg -->
+**C**
+
+<!-- text: text-6-copy-id-un6z89 -->
+- Pass 2 out of 3 projects
+- Submit all 3 projects
 
 <!-- text: text-copy-id-sh2w8s -->
 

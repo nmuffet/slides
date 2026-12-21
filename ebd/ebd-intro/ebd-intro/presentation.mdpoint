@@ -695,7 +695,7 @@
           "type": "text",
           "frame": {
             "x": 52,
-            "y": 390,
+            "y": 340,
             "width": 541
           },
           "text-style": "body",
@@ -709,7 +709,7 @@
           "type": "text",
           "frame": {
             "x": 617,
-            "y": 300,
+            "y": 309,
             "width": 1267
           },
           "text-style": "body",
@@ -723,11 +723,11 @@
           "type": "line",
           "start": {
             "x": 40,
-            "y": 556
+            "y": 476
           },
           "end": {
             "x": 1880,
-            "y": 556
+            "y": 476
           },
           "stroke": "#FFFFFF",
           "stroke-weight": 4
@@ -737,7 +737,7 @@
           "type": "text",
           "frame": {
             "x": 52,
-            "y": 654,
+            "y": 521,
             "width": 555
           },
           "text-style": "body",
@@ -751,7 +751,7 @@
           "type": "text",
           "frame": {
             "x": 619,
-            "y": 588,
+            "y": 521,
             "width": 1234
           },
           "text-style": "body",
@@ -765,11 +765,11 @@
           "type": "line",
           "start": {
             "x": 40,
-            "y": 796
+            "y": 645
           },
           "end": {
             "x": 1880,
-            "y": 796
+            "y": 645
           },
           "stroke": "#FFFFFF",
           "stroke-weight": 4
@@ -788,6 +788,45 @@
           "align": "left",
           "line-height": 1.25,
           "color": "#D9D9D9"
+        },
+
+        {
+          "id": "text-5-copy-id-iq5mqg",
+          "type": "text",
+          "frame": {
+            "x": 52,
+            "y": 688,
+            "width": 555
+          },
+          "text-style": "body",
+          "font-size": 64,
+          "align": "left",
+          "line-height": 1.25,
+          "auto-size": "height"
+        },
+
+        {
+          "id": "text-6-copy-id-un6z89",
+          "type": "text",
+          "frame": {
+            "x": 619,
+            "y": 656,
+            "width": 1234
+          },
+          "text-style": "body",
+          "font-size": 40,
+          "align": "left",
+          "line-height": 1.25,
+          "auto-size": "height"
+        },
+
+        {
+          "id": "line-2-copy-id-j02wc3",
+          "type": "line",
+          "start": {"x":40,"y":823},
+          "end": {"x":1880,"y":823},
+          "stroke": "#FFFFFF",
+          "stroke-weight": 4
         }
       ]
     },
