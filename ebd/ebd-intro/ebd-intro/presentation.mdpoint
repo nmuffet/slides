@@ -319,11 +319,15 @@
     },
     "id-k0pek9": {
       "layout": "blank-copy",
+      "transition": {
+        "type": "none"
+      },
       "overrides": {
         "title-2": {
           "frame": {
             "height": 165
-          }
+          },
+          "enter": {"based-on":"character","spread":64}
         },
         "title-2-copy-id-rc85nd": {
           "font-weight": 200
