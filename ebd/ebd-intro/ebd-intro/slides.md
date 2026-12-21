@@ -30,6 +30,17 @@ Open our course Canvas. Find the *Day 1 Figjam* link underneath *Modules → Wee
 
 
 
+
+<!-- slide: draw-a-duck-copy-id-mrra0q -->
+
+<!-- text: body -->
+Open our course Canvas. Find the *Day 1 Figjam* link underneath *Modules → Week 1 → Do.*
+
+In groups of 4–5:
+
+- Discuss and categorize all animals along the axes
+- When finished, turn and share with the group next to you. Compare and discuss.
+
 <!-- slide: nick-muffet -->
 
 <!-- text: name -->
