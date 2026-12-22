@@ -1,0 +1,372 @@
+{
+  "markdownpoint": "1.0",
+  "type": "presentation",
+  "id": "954afaba-79d5-4b44-aad0-5a9c31b2ca19",
+  "theme": "super-slides",
+  "transition": {
+    "type": "none"
+  },
+  "slides": {
+    "usability-testing": {
+      "layout": "blank-copy"
+    },
+    "during-any-stage-of-prototyping": {
+      "layout": "text-only-copy-3"
+    },
+    "usability-testing-is-meant-for": {
+      "layout": "blank-copy-2"
+    },
+    "slide-4": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "image-1",
+          "type": "image",
+          "frame": {
+            "x": 71,
+            "y": 0,
+            "width": 1778,
+            "height": 1080
+          },
+          "file": "media/img-1d0faf0787.png",
+          "alt": "image 35"
+        }
+      ],
+      "background": {
+        "fill": "#FFFFFF"
+      }
+    },
+    "slide-5": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "image-2",
+          "type": "image",
+          "frame": {
+            "x": 71,
+            "y": 0,
+            "width": 1778,
+            "height": 1080
+          },
+          "file": "media/img-df6fc19df2.png",
+          "alt": "image 35"
+        }
+      ],
+      "background": {
+        "fill": "#FFFFFF"
+      }
+    },
+    "slide-6": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "image-3",
+          "type": "image",
+          "frame": {
+            "x": 525,
+            "y": -7,
+            "width": 910,
+            "height": 1087
+          },
+          "file": "media/img-5e81934ef1.jpg",
+          "alt": "image 37"
+        }
+      ],
+      "background": {
+        "fill": "#FFFFFF"
+      }
+    },
+    "slide-7": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "image-4",
+          "type": "image",
+          "frame": {
+            "x": 444,
+            "y": 0,
+            "width": 1032,
+            "height": 1080
+          },
+          "file": "media/img-341253553b.png",
+          "alt": "image 36"
+        }
+      ],
+      "background": {
+        "fill": "#FFFFFF"
+      }
+    },
+    "what-to-test": {
+      "layout": "blank-copy-2"
+    },
+    "example": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "text-5",
+          "type": "text",
+          "frame": {
+            "x": 40,
+            "y": 465,
+            "width": 1840
+          },
+          "text-style": "body",
+          "font-size": 150,
+          "font-weight": 700,
+          "auto-size": "height",
+          "padding-top": 0,
+          "align": "center"
+        }
+      ]
+    },
+    "taskyoure-in-the-market-for": {
+      "layout": "blank-copy-2"
+    },
+    "slide-11": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "image-6",
+          "type": "image",
+          "frame": {
+            "x": 0,
+            "y": 0,
+            "width": 1920,
+            "height": 1080
+          },
+          "file": "media/export-16073-70.png",
+          "alt": "Video poster"
+        }
+      ]
+    },
+    "usability-testing-stages": {
+      "layout": "blank-copy"
+    },
+    "testing-stages": {
+      "layout": "blank-copy-2"
+    },
+    "practical-tips": {
+      "layout": "blank-copy"
+    },
+    "during-testing-its-important-to": {
+      "layout": "blank-copy-2"
+    },
+    "its-better-to-have-some": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "text-7",
+          "type": "text",
+          "frame": {
+            "x": 98,
+            "y": 363,
+            "width": 1724
+          },
+          "text-style": "body",
+          "font-size": 96,
+          "font-weight": 700,
+          "auto-size": "height",
+          "padding-top": 0
+        }
+      ]
+    },
+    "if-you-use-a-budget": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "text-8",
+          "type": "text",
+          "frame": {
+            "x": 98,
+            "y": 459,
+            "width": 1724
+          },
+          "text-style": "body",
+          "font-size": 96,
+          "font-weight": 700,
+          "auto-size": "height",
+          "padding-top": 0
+        }
+      ]
+    },
+    "inperson-testing-is-fantastic-but": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "text-9",
+          "type": "text",
+          "frame": {
+            "x": 98,
+            "y": 267,
+            "width": 1724
+          },
+          "text-style": "body",
+          "font-size": 96,
+          "font-weight": 700,
+          "auto-size": "height",
+          "padding-top": 0
+        }
+      ]
+    },
+    "usertesting-can-feel-very-awkward": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "text-10",
+          "type": "text",
+          "frame": {
+            "x": 98,
+            "y": 363,
+            "width": 1724
+          },
+          "text-style": "body",
+          "font-size": 96,
+          "font-weight": 700,
+          "auto-size": "height",
+          "padding-top": 0
+        }
+      ]
+    },
+    "continuous-improvement": {
+      "layout": "blank-copy"
+    },
+    "hotjar": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "image-11",
+          "type": "image",
+          "frame": {
+            "x": 375,
+            "y": 212,
+            "width": 1171,
+            "height": 658
+          },
+          "file": "media/img-cc57fa6c61.jpg",
+          "alt": "image 38"
+        },
+        {
+          "id": "text-12",
+          "type": "text",
+          "frame": {
+            "x": 283,
+            "y": 77,
+            "width": 1355
+          },
+          "text-style": "body",
+          "font-size": 96,
+          "font-weight": 700,
+          "auto-size": "height",
+          "padding-top": 0,
+          "align": "center"
+        },
+        {
+          "id": "text-13",
+          "type": "text",
+          "frame": {
+            "x": 156,
+            "y": 890,
+            "width": 1609
+          },
+          "text-style": "body",
+          "font-size": 48,
+          "font-weight": 400,
+          "auto-size": "height",
+          "padding-top": 0
+        }
+      ]
+    },
+    "google-analytics": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "image-14",
+          "type": "image",
+          "frame": {
+            "x": 305,
+            "y": 210,
+            "width": 1343,
+            "height": 655
+          },
+          "file": "media/img-76d0f80d69.jpg",
+          "alt": "image 39"
+        },
+        {
+          "id": "text-15",
+          "type": "text",
+          "frame": {
+            "x": 283,
+            "y": 77,
+            "width": 1355
+          },
+          "text-style": "body",
+          "font-size": 96,
+          "font-weight": 700,
+          "auto-size": "height",
+          "padding-top": 0,
+          "align": "center"
+        },
+        {
+          "id": "text-16",
+          "type": "text",
+          "frame": {
+            "x": 156,
+            "y": 890,
+            "width": 1609
+          },
+          "text-style": "body",
+          "font-size": 48,
+          "font-weight": 400,
+          "auto-size": "height",
+          "padding-top": 0
+        }
+      ]
+    },
+    "platform-native": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "image-17",
+          "type": "image",
+          "frame": {
+            "x": 435,
+            "y": 214,
+            "width": 1049,
+            "height": 656
+          },
+          "file": "media/img-414a4fa384.jpg",
+          "alt": "image 40"
+        },
+        {
+          "id": "text-18",
+          "type": "text",
+          "frame": {
+            "x": 590,
+            "y": 83,
+            "width": 740
+          },
+          "text-style": "body",
+          "font-size": 96,
+          "font-weight": 700,
+          "auto-size": "height",
+          "padding-top": 0,
+          "align": "center"
+        },
+        {
+          "id": "text-19",
+          "type": "text",
+          "frame": {
+            "x": 156,
+            "y": 890,
+            "width": 1609
+          },
+          "text-style": "body",
+          "font-size": 48,
+          "font-weight": 400,
+          "auto-size": "height",
+          "padding-top": 0
+        }
+      ]
+    }
+  }
+}

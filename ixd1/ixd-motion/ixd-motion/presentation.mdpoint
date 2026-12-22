@@ -1,0 +1,1411 @@
+{
+  "markdownpoint": "1.0",
+  "type": "presentation",
+  "id": "5ac12c1f-81a1-4af6-8405-e22d25042250",
+  "theme": "super-slides",
+  "transition": {
+    "type": "none"
+  },
+  "slides": {
+    "motion-in-interaction": {
+      "layout": "blank-copy"
+    },
+    "ux-in-motion-manifesto": {
+      "layout": "blank-copy"
+    },
+    "motion-supports-usability-in-four": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "text-1",
+          "type": "text",
+          "frame": {
+            "x": 98,
+            "y": 88,
+            "width": 1724
+          },
+          "text-style": "body",
+          "font-size": 70,
+          "font-weight": 700,
+          "auto-size": "height",
+          "padding-top": 0
+        }
+      ]
+    },
+    "expectationexpectations-fall-into-two-ar": {
+      "layout": "text-only-copy-3"
+    },
+    "slide-5": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "image-2",
+          "type": "image",
+          "frame": {
+            "x": 340,
+            "y": 66,
+            "width": 1240,
+            "height": 948
+          },
+          "file": "media/img-9852b728c7.gif",
+          "alt": "39_mercury-by-jason-yuan 1"
+        }
+      ]
+    },
+    "continuitycontinuity-speaks-both-to-the": {
+      "layout": "text-only-copy-3"
+    },
+    "slide-7": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "video-3",
+          "type": "video",
+          "frame": {
+            "x": 316,
+            "y": 57,
+            "width": 1287,
+            "height": 966
+          },
+          "file": "media/vid-f8d25fdd5f.mp4",
+          "start-on": "slide"
+        }
+      ]
+    },
+    "narrativenarrative-is-the-linear-progres": {
+      "layout": "text-only-copy-3"
+    },
+    "slide-9": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "image-4",
+          "type": "image",
+          "frame": {
+            "x": 369,
+            "y": 97,
+            "width": 1182,
+            "height": 886
+          },
+          "file": "media/img-6c0e0d0582.gif",
+          "alt": "6_spiral-play-gif 1"
+        }
+      ]
+    },
+    "relationshiprelationship-refers-to-the-s": {
+      "layout": "text-only-copy-3"
+    },
+    "slide-11": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "image-5",
+          "type": "image",
+          "frame": {
+            "x": 467,
+            "y": 47,
+            "width": 986,
+            "height": 986
+          },
+          "file": "media/img-1c6ae384db.gif",
+          "alt": "4_finishedthefirstmotionstudyforthisittooks-ezgif... 1"
+        }
+      ]
+    },
+    "slide-12": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "image-6",
+          "type": "image",
+          "frame": {
+            "x": 41,
+            "y": 151,
+            "width": 1838,
+            "height": 778
+          },
+          "file": "media/img-08f8d0cb10.gif",
+          "alt": "1_boQYFGPLtlDof3RRs124bQ 1"
+        }
+      ]
+    },
+    "slide-13": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "image-7",
+          "type": "image",
+          "frame": {
+            "x": 39,
+            "y": 150,
+            "width": 1842,
+            "height": 780
+          },
+          "file": "media/img-57ee644241.png",
+          "alt": "image 1"
+        }
+      ]
+    },
+    "microinteractions": {
+      "layout": "blank-copy"
+    },
+    "a-microinteraction-is-a-contained": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "text-8",
+          "type": "text",
+          "frame": {
+            "x": 98,
+            "y": 193,
+            "width": 1724
+          },
+          "text-style": "body",
+          "font-size": 70,
+          "font-weight": 400,
+          "auto-size": "height",
+          "padding-top": 0
+        },
+        {
+          "id": "text-9",
+          "type": "text",
+          "frame": {
+            "x": 98,
+            "y": 825,
+            "width": 263
+          },
+          "text-style": "body",
+          "font-size": 48,
+          "font-weight": 400,
+          "auto-size": "height",
+          "padding-top": 0
+        }
+      ]
+    },
+    "for-us-microinteractions-help-demonstrat": {
+      "layout": "text-only-copy-3"
+    },
+    "microinteractions-2": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "text-10",
+          "type": "text",
+          "frame": {
+            "x": 40,
+            "y": 0,
+            "width": 1724
+          },
+          "text-style": "body",
+          "font-size": 32,
+          "font-weight": 700,
+          "auto-size": "height",
+          "padding-top": 0
+        },
+        {
+          "id": "video-11",
+          "type": "video",
+          "frame": {
+            "x": 332,
+            "y": 106,
+            "width": 1256,
+            "height": 942
+          },
+          "file": "media/vid-12e0476ff4.mp4",
+          "start-on": "slide"
+        },
+        {
+          "id": "text-12",
+          "type": "text",
+          "frame": {
+            "x": 1668,
+            "y": 1040,
+            "width": 212
+          },
+          "text-style": "body",
+          "font-size": 18,
+          "font-weight": 400,
+          "auto-size": "height",
+          "padding-top": 0,
+          "align": "right"
+        }
+      ]
+    },
+    "microinteractions-3": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "text-13",
+          "type": "text",
+          "frame": {
+            "x": 40,
+            "y": 0,
+            "width": 1724
+          },
+          "text-style": "body",
+          "font-size": 32,
+          "font-weight": 700,
+          "auto-size": "height",
+          "padding-top": 0
+        },
+        {
+          "id": "video-14",
+          "type": "video",
+          "frame": {
+            "x": 316,
+            "y": 91,
+            "width": 1287,
+            "height": 966
+          },
+          "file": "media/vid-d1fafd9d7e.mp4",
+          "start-on": "slide"
+        },
+        {
+          "id": "text-15",
+          "type": "text",
+          "frame": {
+            "x": 1668,
+            "y": 1040,
+            "width": 212
+          },
+          "text-style": "body",
+          "font-size": 18,
+          "font-weight": 400,
+          "auto-size": "height",
+          "padding-top": 0,
+          "align": "right"
+        }
+      ]
+    },
+    "microinteractions-4": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "text-16",
+          "type": "text",
+          "frame": {
+            "x": 40,
+            "y": 0,
+            "width": 1724
+          },
+          "text-style": "body",
+          "font-size": 32,
+          "font-weight": 700,
+          "auto-size": "height",
+          "padding-top": 0
+        },
+        {
+          "id": "video-17",
+          "type": "video",
+          "frame": {
+            "x": 316,
+            "y": 91,
+            "width": 1287,
+            "height": 966
+          },
+          "file": "media/vid-01bbeb66bc.mp4",
+          "start-on": "slide"
+        },
+        {
+          "id": "text-18",
+          "type": "text",
+          "frame": {
+            "x": 1668,
+            "y": 1040,
+            "width": 212
+          },
+          "text-style": "body",
+          "font-size": 18,
+          "font-weight": 400,
+          "auto-size": "height",
+          "padding-top": 0,
+          "align": "right"
+        }
+      ]
+    },
+    "microinteractions-5": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "text-19",
+          "type": "text",
+          "frame": {
+            "x": 40,
+            "y": 0,
+            "width": 1724
+          },
+          "text-style": "body",
+          "font-size": 32,
+          "font-weight": 700,
+          "auto-size": "height",
+          "padding-top": 0
+        },
+        {
+          "id": "video-20",
+          "type": "video",
+          "frame": {
+            "x": 316,
+            "y": 91,
+            "width": 1287,
+            "height": 966
+          },
+          "file": "media/vid-f8d25fdd5f.mp4",
+          "start-on": "slide"
+        },
+        {
+          "id": "text-21",
+          "type": "text",
+          "frame": {
+            "x": 1668,
+            "y": 1040,
+            "width": 212
+          },
+          "text-style": "body",
+          "font-size": 18,
+          "font-weight": 400,
+          "auto-size": "height",
+          "padding-top": 0,
+          "align": "right"
+        }
+      ]
+    },
+    "microinteractions-6": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "text-22",
+          "type": "text",
+          "frame": {
+            "x": 40,
+            "y": 0,
+            "width": 1724
+          },
+          "text-style": "body",
+          "font-size": 32,
+          "font-weight": 700,
+          "auto-size": "height",
+          "padding-top": 0
+        },
+        {
+          "id": "video-23",
+          "type": "video",
+          "frame": {
+            "x": 316,
+            "y": 91,
+            "width": 1287,
+            "height": 966
+          },
+          "file": "media/vid-ae5c51c130.mp4",
+          "start-on": "slide"
+        },
+        {
+          "id": "text-24",
+          "type": "text",
+          "frame": {
+            "x": 1668,
+            "y": 1040,
+            "width": 212
+          },
+          "text-style": "body",
+          "font-size": 18,
+          "font-weight": 400,
+          "auto-size": "height",
+          "padding-top": 0,
+          "align": "right"
+        }
+      ]
+    },
+    "microinteractions-7": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "text-25",
+          "type": "text",
+          "frame": {
+            "x": 40,
+            "y": 0,
+            "width": 1724
+          },
+          "text-style": "body",
+          "font-size": 32,
+          "font-weight": 700,
+          "auto-size": "height",
+          "padding-top": 0
+        },
+        {
+          "id": "video-26",
+          "type": "video",
+          "frame": {
+            "x": 316,
+            "y": 91,
+            "width": 1287,
+            "height": 966
+          },
+          "file": "media/vid-a071dca9da.mp4",
+          "start-on": "slide"
+        },
+        {
+          "id": "text-27",
+          "type": "text",
+          "frame": {
+            "x": 1668,
+            "y": 1040,
+            "width": 212
+          },
+          "text-style": "body",
+          "font-size": 18,
+          "font-weight": 400,
+          "auto-size": "height",
+          "padding-top": 0,
+          "align": "right"
+        }
+      ]
+    },
+    "microinteractions-8": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "text-28",
+          "type": "text",
+          "frame": {
+            "x": 40,
+            "y": 0,
+            "width": 1724
+          },
+          "text-style": "body",
+          "font-size": 32,
+          "font-weight": 700,
+          "auto-size": "height",
+          "padding-top": 0
+        },
+        {
+          "id": "video-29",
+          "type": "video",
+          "frame": {
+            "x": 316,
+            "y": 91,
+            "width": 1287,
+            "height": 966
+          },
+          "file": "media/vid-ef00ca3e3b.mp4",
+          "start-on": "slide"
+        },
+        {
+          "id": "text-30",
+          "type": "text",
+          "frame": {
+            "x": 1668,
+            "y": 1040,
+            "width": 212
+          },
+          "text-style": "body",
+          "font-size": 18,
+          "font-weight": 400,
+          "auto-size": "height",
+          "padding-top": 0,
+          "align": "right"
+        }
+      ]
+    },
+    "microinteractions-9": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "text-31",
+          "type": "text",
+          "frame": {
+            "x": 40,
+            "y": 0,
+            "width": 1724
+          },
+          "text-style": "body",
+          "font-size": 32,
+          "font-weight": 700,
+          "auto-size": "height",
+          "padding-top": 0
+        },
+        {
+          "id": "video-32",
+          "type": "video",
+          "frame": {
+            "x": 316,
+            "y": 91,
+            "width": 1287,
+            "height": 966
+          },
+          "file": "media/vid-50654b38b6.mp4",
+          "start-on": "slide"
+        },
+        {
+          "id": "text-33",
+          "type": "text",
+          "frame": {
+            "x": 1668,
+            "y": 1040,
+            "width": 212
+          },
+          "text-style": "body",
+          "font-size": 18,
+          "font-weight": 400,
+          "auto-size": "height",
+          "padding-top": 0,
+          "align": "right"
+        }
+      ]
+    },
+    "microinteractions-10": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "text-34",
+          "type": "text",
+          "frame": {
+            "x": 40,
+            "y": 0,
+            "width": 1724
+          },
+          "text-style": "body",
+          "font-size": 32,
+          "font-weight": 700,
+          "auto-size": "height",
+          "padding-top": 0
+        },
+        {
+          "id": "video-35",
+          "type": "video",
+          "frame": {
+            "x": 316,
+            "y": 91,
+            "width": 1287,
+            "height": 966
+          },
+          "file": "media/vid-97f5aab6db.mp4",
+          "start-on": "slide"
+        },
+        {
+          "id": "text-36",
+          "type": "text",
+          "frame": {
+            "x": 1668,
+            "y": 1040,
+            "width": 212
+          },
+          "text-style": "body",
+          "font-size": 18,
+          "font-weight": 400,
+          "auto-size": "height",
+          "padding-top": 0,
+          "align": "right"
+        }
+      ]
+    },
+    "slide-26": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "web-video-37",
+          "type": "web-video",
+          "url": "https://www.youtube.com/watch?v=qLt4iTIL570",
+          "frame": {
+            "x": 0,
+            "y": 0,
+            "width": 1920,
+            "height": 1080
+          },
+          "start-on": "slide"
+        }
+      ]
+    },
+    "microinteractions-11": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "text-38",
+          "type": "text",
+          "frame": {
+            "x": 40,
+            "y": 0,
+            "width": 1724
+          },
+          "text-style": "body",
+          "font-size": 32,
+          "font-weight": 700,
+          "auto-size": "height",
+          "padding-top": 0
+        },
+        {
+          "id": "video-39",
+          "type": "video",
+          "frame": {
+            "x": 618,
+            "y": 158,
+            "width": 685,
+            "height": 912
+          },
+          "file": "media/vid-db61512221.mp4",
+          "start-on": "slide"
+        }
+      ]
+    },
+    "lets-take-a-look-at": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "text-40",
+          "type": "text",
+          "frame": {
+            "x": 98,
+            "y": 439,
+            "width": 1724
+          },
+          "text-style": "body",
+          "font-size": 70,
+          "font-weight": 400,
+          "auto-size": "height",
+          "padding-top": 0
+        },
+        {
+          "id": "image-41",
+          "type": "image",
+          "frame": {
+            "x": 1781,
+            "y": 26,
+            "width": 67,
+            "height": 61
+          },
+          "file": "media/export-16102-12.png",
+          "alt": "Vector"
+        },
+        {
+          "id": "image-42",
+          "type": "image",
+          "frame": {
+            "x": 1803,
+            "y": 46,
+            "width": 22,
+            "height": 0
+          },
+          "file": "media/export-16102-13.png",
+          "alt": "Vector"
+        },
+        {
+          "id": "image-43",
+          "type": "image",
+          "frame": {
+            "x": 1803,
+            "y": 57,
+            "width": 22,
+            "height": 0
+          },
+          "file": "media/export-16102-14.png",
+          "alt": "Vector"
+        }
+      ]
+    },
+    "microinteractions-12": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "text-44",
+          "type": "text",
+          "frame": {
+            "x": 40,
+            "y": 0,
+            "width": 1724
+          },
+          "text-style": "body",
+          "font-size": 32,
+          "font-weight": 700,
+          "auto-size": "height",
+          "padding-top": 0
+        },
+        {
+          "id": "video-45",
+          "type": "video",
+          "frame": {
+            "x": 308,
+            "y": 125,
+            "width": 1304,
+            "height": 830
+          },
+          "file": "media/vid-465ef2f561.mp4",
+          "start-on": "slide"
+        }
+      ]
+    },
+    "microinteractions-have-four-parts": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "text-46",
+          "type": "text",
+          "frame": {
+            "x": 98,
+            "y": 110,
+            "width": 1724
+          },
+          "text-style": "body",
+          "font-size": 96,
+          "font-weight": 700,
+          "auto-size": "height",
+          "padding-top": 0
+        },
+        {
+          "id": "shape-47",
+          "type": "shape",
+          "shape-type": "ellipse",
+          "frame": {
+            "x": 353,
+            "y": 470,
+            "width": 232,
+            "height": 232
+          },
+          "fill": "#FFB700"
+        },
+        {
+          "id": "text-48",
+          "type": "text",
+          "frame": {
+            "x": 309,
+            "y": 735,
+            "width": 320
+          },
+          "text-style": "body",
+          "font-size": 48,
+          "font-weight": 700,
+          "auto-size": "height",
+          "padding-top": 0,
+          "color": "accent",
+          "align": "center"
+        },
+        {
+          "id": "shape-49",
+          "type": "shape",
+          "shape-type": "ellipse",
+          "frame": {
+            "x": 680,
+            "y": 470,
+            "width": 232,
+            "height": 232
+          },
+          "fill": "#FFB700"
+        },
+        {
+          "id": "text-50",
+          "type": "text",
+          "frame": {
+            "x": 636,
+            "y": 735,
+            "width": 320
+          },
+          "text-style": "body",
+          "font-size": 48,
+          "font-weight": 700,
+          "auto-size": "height",
+          "padding-top": 0,
+          "color": "accent",
+          "align": "center"
+        },
+        {
+          "id": "shape-51",
+          "type": "shape",
+          "shape-type": "ellipse",
+          "frame": {
+            "x": 1008,
+            "y": 470,
+            "width": 232,
+            "height": 232
+          },
+          "fill": "#FFB700"
+        },
+        {
+          "id": "text-52",
+          "type": "text",
+          "frame": {
+            "x": 964,
+            "y": 735,
+            "width": 320
+          },
+          "text-style": "body",
+          "font-size": 48,
+          "font-weight": 700,
+          "auto-size": "height",
+          "padding-top": 0,
+          "color": "accent",
+          "align": "center"
+        },
+        {
+          "id": "shape-53",
+          "type": "shape",
+          "shape-type": "ellipse",
+          "frame": {
+            "x": 1336,
+            "y": 470,
+            "width": 232,
+            "height": 232
+          },
+          "fill": "#FFB700"
+        },
+        {
+          "id": "text-54",
+          "type": "text",
+          "frame": {
+            "x": 1222,
+            "y": 735,
+            "width": 460
+          },
+          "text-style": "body",
+          "font-size": 48,
+          "font-weight": 700,
+          "auto-size": "height",
+          "padding-top": 0,
+          "color": "accent",
+          "align": "center"
+        },
+        {
+          "id": "text-55",
+          "type": "text",
+          "frame": {
+            "x": 601,
+            "y": 545,
+            "width": 70
+          },
+          "text-style": "body",
+          "font-size": 70,
+          "font-weight": 400,
+          "auto-size": "height",
+          "padding-top": 0,
+          "align": "center"
+        },
+        {
+          "id": "text-56",
+          "type": "text",
+          "frame": {
+            "x": 929,
+            "y": 545,
+            "width": 70
+          },
+          "text-style": "body",
+          "font-size": 70,
+          "font-weight": 400,
+          "auto-size": "height",
+          "padding-top": 0,
+          "align": "center"
+        },
+        {
+          "id": "text-57",
+          "type": "text",
+          "frame": {
+            "x": 1257,
+            "y": 545,
+            "width": 70
+          },
+          "text-style": "body",
+          "font-size": 70,
+          "font-weight": 400,
+          "auto-size": "height",
+          "padding-top": 0,
+          "align": "center"
+        },
+        {
+          "id": "image-58",
+          "type": "image",
+          "frame": {
+            "x": 411,
+            "y": 586,
+            "width": 117,
+            "height": 0
+          },
+          "file": "media/export-16104-6.png",
+          "alt": "Vector"
+        },
+        {
+          "id": "image-59",
+          "type": "image",
+          "frame": {
+            "x": 469,
+            "y": 528,
+            "width": 0,
+            "height": 117
+          },
+          "file": "media/export-16104-7.png",
+          "alt": "Vector"
+        },
+        {
+          "id": "image-60",
+          "type": "image",
+          "frame": {
+            "x": 732,
+            "y": 543,
+            "width": 133,
+            "height": 96
+          },
+          "file": "media/export-16105-13.png",
+          "alt": "Vector"
+        },
+        {
+          "id": "image-61",
+          "type": "image",
+          "frame": {
+            "x": 1113,
+            "y": 528,
+            "width": 21,
+            "height": 117
+          },
+          "file": "media/export-16105-15.png",
+          "alt": "Vector"
+        },
+        {
+          "id": "image-62",
+          "type": "image",
+          "frame": {
+            "x": 1378,
+            "y": 522,
+            "width": 138,
+            "height": 127
+          },
+          "file": "media/export-16105-17.png",
+          "alt": "Vector"
+        }
+      ]
+    },
+    "a-trigger-starts-the-microinteraction": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "text-63",
+          "type": "text",
+          "frame": {
+            "x": 40,
+            "y": 16,
+            "width": 1724
+          },
+          "text-style": "body",
+          "font-size": 32,
+          "font-weight": 700,
+          "auto-size": "height",
+          "padding-top": 0
+        },
+        {
+          "id": "text-64",
+          "type": "text",
+          "frame": {
+            "x": 98,
+            "y": 700,
+            "width": 1724
+          },
+          "text-style": "body",
+          "font-size": 70,
+          "font-weight": 400,
+          "auto-size": "height",
+          "padding-top": 0
+        },
+        {
+          "id": "shape-65",
+          "type": "shape",
+          "shape-type": "ellipse",
+          "frame": {
+            "x": 738,
+            "y": 202,
+            "width": 348,
+            "height": 348
+          },
+          "fill": "#FFB700"
+        },
+        {
+          "id": "image-66",
+          "type": "image",
+          "frame": {
+            "x": 817,
+            "y": 280,
+            "width": 191,
+            "height": 191
+          },
+          "file": "media/export-16105-11.png",
+          "alt": "Vector"
+        }
+      ]
+    },
+    "rules-determine-what-happens-once": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "text-67",
+          "type": "text",
+          "frame": {
+            "x": 40,
+            "y": 16,
+            "width": 1724
+          },
+          "text-style": "body",
+          "font-size": 32,
+          "font-weight": 700,
+          "auto-size": "height",
+          "padding-top": 0
+        },
+        {
+          "id": "text-68",
+          "type": "text",
+          "frame": {
+            "x": 98,
+            "y": 585,
+            "width": 1724
+          },
+          "text-style": "body",
+          "font-size": 70,
+          "font-weight": 400,
+          "auto-size": "height",
+          "padding-top": 0
+        },
+        {
+          "id": "shape-69",
+          "type": "shape",
+          "shape-type": "ellipse",
+          "frame": {
+            "x": 786,
+            "y": 148,
+            "width": 348,
+            "height": 348
+          },
+          "fill": "#FFB700"
+        },
+        {
+          "id": "image-70",
+          "type": "image",
+          "frame": {
+            "x": 864,
+            "y": 258,
+            "width": 199,
+            "height": 143
+          },
+          "file": "media/export-16105-9.png",
+          "alt": "Vector"
+        }
+      ]
+    },
+    "feedback-shows-the-user-what": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "text-71",
+          "type": "text",
+          "frame": {
+            "x": 40,
+            "y": 16,
+            "width": 1724
+          },
+          "text-style": "body",
+          "font-size": 32,
+          "font-weight": 700,
+          "auto-size": "height",
+          "padding-top": 0
+        },
+        {
+          "id": "text-72",
+          "type": "text",
+          "frame": {
+            "x": 98,
+            "y": 671,
+            "width": 1724
+          },
+          "text-style": "body",
+          "font-size": 70,
+          "font-weight": 400,
+          "auto-size": "height",
+          "padding-top": 0
+        },
+        {
+          "id": "shape-73",
+          "type": "shape",
+          "shape-type": "ellipse",
+          "frame": {
+            "x": 786,
+            "y": 167,
+            "width": 348,
+            "height": 348
+          },
+          "fill": "#FFB700"
+        },
+        {
+          "id": "image-74",
+          "type": "image",
+          "frame": {
+            "x": 944,
+            "y": 253,
+            "width": 32,
+            "height": 175
+          },
+          "file": "media/export-16105-7.png",
+          "alt": "Vector"
+        }
+      ]
+    },
+    "loops-determine-how-many-times": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "text-75",
+          "type": "text",
+          "frame": {
+            "x": 40,
+            "y": 16,
+            "width": 1724
+          },
+          "text-style": "body",
+          "font-size": 32,
+          "font-weight": 700,
+          "auto-size": "height",
+          "padding-top": 0
+        },
+        {
+          "id": "text-76",
+          "type": "text",
+          "frame": {
+            "x": 98,
+            "y": 550,
+            "width": 1724
+          },
+          "text-style": "body",
+          "font-size": 70,
+          "font-weight": 400,
+          "auto-size": "height",
+          "padding-top": 0
+        },
+        {
+          "id": "shape-77",
+          "type": "shape",
+          "shape-type": "ellipse",
+          "frame": {
+            "x": 786,
+            "y": 116,
+            "width": 348,
+            "height": 348
+          },
+          "fill": "#FFB700"
+        },
+        {
+          "id": "image-78",
+          "type": "image",
+          "frame": {
+            "x": 848,
+            "y": 194,
+            "width": 207,
+            "height": 191
+          },
+          "file": "media/export-16105-5.png",
+          "alt": "Vector"
+        }
+      ]
+    },
+    "try-and-identify-the-four": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "text-79",
+          "type": "text",
+          "frame": {
+            "x": 98,
+            "y": 516,
+            "width": 1724
+          },
+          "text-style": "body",
+          "font-size": 70,
+          "font-weight": 700,
+          "auto-size": "height",
+          "padding-top": 0
+        },
+        {
+          "id": "image-80",
+          "type": "image",
+          "frame": {
+            "x": 1778,
+            "y": 24,
+            "width": 72,
+            "height": 67
+          },
+          "file": "media/export-16100-21.png",
+          "alt": "Vector"
+        }
+      ]
+    },
+    "trigger": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "video-81",
+          "type": "video",
+          "frame": {
+            "x": 67,
+            "y": 94,
+            "width": 1431,
+            "height": 911
+          },
+          "file": "media/vid-465ef2f561.mp4",
+          "start-on": "slide"
+        },
+        {
+          "id": "shape-82",
+          "type": "shape",
+          "shape-type": "ellipse",
+          "frame": {
+            "x": 1655,
+            "y": 91,
+            "width": 125,
+            "height": 125
+          },
+          "fill": "#FFB700"
+        },
+        {
+          "id": "image-83",
+          "type": "image",
+          "frame": {
+            "x": 1683,
+            "y": 120,
+            "width": 68,
+            "height": 68
+          },
+          "file": "media/export-16100-7.png",
+          "alt": "Vector"
+        },
+        {
+          "id": "text-84",
+          "type": "text",
+          "frame": {
+            "x": 1560,
+            "y": 225,
+            "width": 315
+          },
+          "text-style": "body",
+          "font-size": 36,
+          "font-weight": 700,
+          "auto-size": "height",
+          "padding-top": 0,
+          "align": "center"
+        },
+        {
+          "id": "shape-85",
+          "type": "shape",
+          "shape-type": "ellipse",
+          "frame": {
+            "x": 1654,
+            "y": 353,
+            "width": 125,
+            "height": 125
+          },
+          "fill": "#FFB700"
+        },
+        {
+          "id": "image-86",
+          "type": "image",
+          "frame": {
+            "x": 1683,
+            "y": 394,
+            "width": 70,
+            "height": 51
+          },
+          "file": "media/export-16100-9.png",
+          "alt": "Vector"
+        },
+        {
+          "id": "text-87",
+          "type": "text",
+          "frame": {
+            "x": 1559,
+            "y": 487,
+            "width": 315
+          },
+          "text-style": "body",
+          "font-size": 36,
+          "font-weight": 700,
+          "auto-size": "height",
+          "padding-top": 0,
+          "align": "center"
+        },
+        {
+          "id": "shape-88",
+          "type": "shape",
+          "shape-type": "ellipse",
+          "frame": {
+            "x": 1655,
+            "y": 605,
+            "width": 125,
+            "height": 125
+          },
+          "fill": "#FFB700"
+        },
+        {
+          "id": "image-89",
+          "type": "image",
+          "frame": {
+            "x": 1711,
+            "y": 636,
+            "width": 11,
+            "height": 62
+          },
+          "file": "media/export-16100-11.png",
+          "alt": "Vector"
+        },
+        {
+          "id": "text-90",
+          "type": "text",
+          "frame": {
+            "x": 1560,
+            "y": 739,
+            "width": 315
+          },
+          "text-style": "body",
+          "font-size": 36,
+          "font-weight": 700,
+          "auto-size": "height",
+          "padding-top": 0,
+          "align": "center"
+        },
+        {
+          "id": "shape-91",
+          "type": "shape",
+          "shape-type": "ellipse",
+          "frame": {
+            "x": 1654,
+            "y": 841,
+            "width": 125,
+            "height": 125
+          },
+          "fill": "#FFB700"
+        },
+        {
+          "id": "image-92",
+          "type": "image",
+          "frame": {
+            "x": 1676,
+            "y": 870,
+            "width": 73,
+            "height": 67
+          },
+          "file": "media/export-16100-13.png",
+          "alt": "Vector"
+        },
+        {
+          "id": "text-93",
+          "type": "text",
+          "frame": {
+            "x": 1559,
+            "y": 975,
+            "width": 315
+          },
+          "text-style": "body",
+          "font-size": 36,
+          "font-weight": 700,
+          "auto-size": "height",
+          "padding-top": 0,
+          "align": "center"
+        }
+      ]
+    },
+    "some-things-to-consider": {
+      "layout": "blank-copy-2"
+    },
+    "framer-motion-demo": {
+      "layout": "blank-copy"
+    }
+  }
+}

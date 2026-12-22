@@ -1,0 +1,657 @@
+{
+  "markdownpoint": "1.0",
+  "type": "presentation",
+  "id": "48b1a431-040f-4e9d-952a-103e5f1efedd",
+  "theme": "super-slides",
+  "transition": {
+    "type": "none"
+  },
+  "slides": {
+    "atomic-design": {
+      "layout": "blank-copy"
+    },
+    "original-concept-examples-here-by": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "image-1",
+          "type": "image",
+          "frame": {
+            "x": 178,
+            "y": -2,
+            "width": 1446,
+            "height": 1084
+          },
+          "file": "media/img-64798d9717.png",
+          "alt": "image 35"
+        },
+        {
+          "id": "text-2",
+          "type": "text",
+          "frame": {
+            "x": 1530,
+            "y": 1040,
+            "width": 350
+          },
+          "text-style": "body",
+          "font-size": 18,
+          "font-weight": 400,
+          "auto-size": "height",
+          "padding-top": 0,
+          "color": "#111111",
+          "align": "right"
+        }
+      ],
+      "background": {
+        "fill": "#F4F3DB"
+      }
+    },
+    "original-concept-examples-here-by-2": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "image-3",
+          "type": "image",
+          "frame": {
+            "x": 178,
+            "y": -2,
+            "width": 1446,
+            "height": 1084
+          },
+          "file": "media/img-26d52f75fd.png",
+          "alt": "image 35"
+        },
+        {
+          "id": "text-4",
+          "type": "text",
+          "frame": {
+            "x": 1530,
+            "y": 1040,
+            "width": 350
+          },
+          "text-style": "body",
+          "font-size": 18,
+          "font-weight": 400,
+          "auto-size": "height",
+          "padding-top": 0,
+          "color": "#111111",
+          "align": "right"
+        }
+      ],
+      "background": {
+        "fill": "#F4F3DB"
+      }
+    },
+    "original-concept-examples-here-by-3": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "image-5",
+          "type": "image",
+          "frame": {
+            "x": 178,
+            "y": -2,
+            "width": 1446,
+            "height": 1084
+          },
+          "file": "media/img-848170ca44.png",
+          "alt": "image 35"
+        },
+        {
+          "id": "text-6",
+          "type": "text",
+          "frame": {
+            "x": 1530,
+            "y": 1040,
+            "width": 350
+          },
+          "text-style": "body",
+          "font-size": 18,
+          "font-weight": 400,
+          "auto-size": "height",
+          "padding-top": 0,
+          "color": "#111111",
+          "align": "right"
+        }
+      ],
+      "background": {
+        "fill": "#F4F3DB"
+      }
+    },
+    "original-concept-examples-here-by-4": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "image-7",
+          "type": "image",
+          "frame": {
+            "x": 178,
+            "y": -2,
+            "width": 1446,
+            "height": 1084
+          },
+          "file": "media/img-9e282e5bd9.jpg",
+          "alt": "image 35"
+        },
+        {
+          "id": "text-8",
+          "type": "text",
+          "frame": {
+            "x": 1530,
+            "y": 1040,
+            "width": 350
+          },
+          "text-style": "body",
+          "font-size": 18,
+          "font-weight": 400,
+          "auto-size": "height",
+          "padding-top": 0,
+          "color": "#111111",
+          "align": "right"
+        }
+      ],
+      "background": {
+        "fill": "#F4F3DB"
+      }
+    },
+    "original-concept-examples-here-by-5": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "image-9",
+          "type": "image",
+          "frame": {
+            "x": 178,
+            "y": -2,
+            "width": 1446,
+            "height": 1084
+          },
+          "file": "media/img-0ad7043f65.png",
+          "alt": "image 35"
+        },
+        {
+          "id": "text-10",
+          "type": "text",
+          "frame": {
+            "x": 1530,
+            "y": 1040,
+            "width": 350
+          },
+          "text-style": "body",
+          "font-size": 18,
+          "font-weight": 400,
+          "auto-size": "height",
+          "padding-top": 0,
+          "color": "#111111",
+          "align": "right"
+        }
+      ],
+      "background": {
+        "fill": "#F4F3DB"
+      }
+    },
+    "original-concept-examples-here-by-6": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "image-11",
+          "type": "image",
+          "frame": {
+            "x": 178,
+            "y": -2,
+            "width": 1446,
+            "height": 1084
+          },
+          "file": "media/img-ba8bc9fae5.png",
+          "alt": "image 35"
+        },
+        {
+          "id": "text-12",
+          "type": "text",
+          "frame": {
+            "x": 1530,
+            "y": 1040,
+            "width": 350
+          },
+          "text-style": "body",
+          "font-size": 18,
+          "font-weight": 400,
+          "auto-size": "height",
+          "padding-top": 0,
+          "color": "#111111",
+          "align": "right"
+        }
+      ],
+      "background": {
+        "fill": "#F4F3DB"
+      }
+    },
+    "original-concept-examples-here-by-7": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "image-13",
+          "type": "image",
+          "frame": {
+            "x": 178,
+            "y": -2,
+            "width": 1446,
+            "height": 1084
+          },
+          "file": "media/img-62aa42e898.png",
+          "alt": "image 35"
+        },
+        {
+          "id": "text-14",
+          "type": "text",
+          "frame": {
+            "x": 1530,
+            "y": 1040,
+            "width": 350
+          },
+          "text-style": "body",
+          "font-size": 18,
+          "font-weight": 400,
+          "auto-size": "height",
+          "padding-top": 0,
+          "color": "#111111",
+          "align": "right"
+        }
+      ],
+      "background": {
+        "fill": "#F4F3DB"
+      }
+    },
+    "original-concept-examples-here-by-8": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "image-15",
+          "type": "image",
+          "frame": {
+            "x": 178,
+            "y": -2,
+            "width": 1446,
+            "height": 1084
+          },
+          "file": "media/img-07312d1992.jpg",
+          "alt": "image 35"
+        },
+        {
+          "id": "text-16",
+          "type": "text",
+          "frame": {
+            "x": 1530,
+            "y": 1040,
+            "width": 350
+          },
+          "text-style": "body",
+          "font-size": 18,
+          "font-weight": 400,
+          "auto-size": "height",
+          "padding-top": 0,
+          "color": "#111111",
+          "align": "right"
+        }
+      ],
+      "background": {
+        "fill": "#F4F3DB"
+      }
+    },
+    "original-concept-examples-here-by-9": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "image-17",
+          "type": "image",
+          "frame": {
+            "x": 178,
+            "y": -2,
+            "width": 1446,
+            "height": 1084
+          },
+          "file": "media/img-3998b35ad2.png",
+          "alt": "image 35"
+        },
+        {
+          "id": "text-18",
+          "type": "text",
+          "frame": {
+            "x": 1530,
+            "y": 1040,
+            "width": 350
+          },
+          "text-style": "body",
+          "font-size": 18,
+          "font-weight": 400,
+          "auto-size": "height",
+          "padding-top": 0,
+          "color": "#111111",
+          "align": "right"
+        }
+      ],
+      "background": {
+        "fill": "#F4F3DB"
+      }
+    },
+    "original-concept-examples-here-by-10": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "image-19",
+          "type": "image",
+          "frame": {
+            "x": 178,
+            "y": -2,
+            "width": 1446,
+            "height": 1084
+          },
+          "file": "media/img-890461ef8f.jpg",
+          "alt": "image 35"
+        },
+        {
+          "id": "text-20",
+          "type": "text",
+          "frame": {
+            "x": 1530,
+            "y": 1040,
+            "width": 350
+          },
+          "text-style": "body",
+          "font-size": 18,
+          "font-weight": 400,
+          "auto-size": "height",
+          "padding-top": 0,
+          "color": "#111111",
+          "align": "right"
+        }
+      ],
+      "background": {
+        "fill": "#F4F3DB"
+      }
+    },
+    "when-merged-with-development-and": {
+      "layout": "text-only-copy-3"
+    },
+    "design-systems-help-us-designfastermore": {
+      "layout": "text-only-copy-3"
+    },
+    "slide-14": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "image-21",
+          "type": "image",
+          "frame": {
+            "x": 382,
+            "y": 40,
+            "width": 1156,
+            "height": 1000
+          },
+          "file": "media/img-097d905ec8.jpg",
+          "alt": "image 36"
+        },
+        {
+          "id": "image-22",
+          "type": "image",
+          "frame": {
+            "x": 309,
+            "y": 690,
+            "width": 146,
+            "height": 0
+          },
+          "file": "media/export-16072-37.png",
+          "alt": "Line 1"
+        }
+      ]
+    },
+    "slide-15": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "image-23",
+          "type": "image",
+          "frame": {
+            "x": 247,
+            "y": 64,
+            "width": 1427,
+            "height": 953
+          },
+          "file": "media/img-afe505fade.png",
+          "alt": "image 36"
+        },
+        {
+          "id": "image-24",
+          "type": "image",
+          "frame": {
+            "x": 168,
+            "y": 385,
+            "width": 146,
+            "height": 0
+          },
+          "file": "media/export-16072-69.png",
+          "alt": "Line 1"
+        }
+      ]
+    },
+    "slide-16": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "image-25",
+          "type": "image",
+          "frame": {
+            "x": 221,
+            "y": 98,
+            "width": 1479,
+            "height": 884
+          },
+          "file": "media/img-0a259be86c.png",
+          "alt": "image 36"
+        },
+        {
+          "id": "image-26",
+          "type": "image",
+          "frame": {
+            "x": 366,
+            "y": 765,
+            "width": 146,
+            "height": 0
+          },
+          "file": "media/export-16072-73.png",
+          "alt": "Line 1"
+        },
+        {
+          "id": "image-27",
+          "type": "image",
+          "frame": {
+            "x": 441,
+            "y": 877,
+            "width": 146,
+            "height": 0
+          },
+          "file": "media/export-16072-75.png",
+          "alt": "Line 2"
+        }
+      ]
+    },
+    "identify-reusable-pieces-of-designs": {
+      "layout": "text-only-copy-3"
+    },
+    "can-you-identifyatomsmoleculesorganisms": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "text-28",
+          "type": "text",
+          "frame": {
+            "x": 40,
+            "y": 439,
+            "width": 1026
+          },
+          "text-style": "body",
+          "font-size": 70,
+          "font-weight": 400,
+          "auto-size": "height",
+          "padding-top": 0
+        },
+        {
+          "id": "image-29",
+          "type": "image",
+          "frame": {
+            "x": 1312,
+            "y": 0,
+            "width": 608,
+            "height": 1080
+          },
+          "file": "media/img-2a23dcfbd8.jpg",
+          "alt": "Screenshot 2026-07-09 181143"
+        }
+      ]
+    },
+    "can-you-identifyatomsmoleculesorganisms-2": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "image-30",
+          "type": "image",
+          "frame": {
+            "x": 1386,
+            "y": 0,
+            "width": 448,
+            "height": 1079
+          },
+          "file": "media/img-8b13724897.png",
+          "alt": "image 20"
+        },
+        {
+          "id": "text-31",
+          "type": "text",
+          "frame": {
+            "x": 40,
+            "y": 439,
+            "width": 1026
+          },
+          "text-style": "body",
+          "font-size": 70,
+          "font-weight": 400,
+          "auto-size": "height",
+          "padding-top": 0
+        }
+      ]
+    },
+    "can-you-identifyatomsmoleculesorganisms-3": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "text-32",
+          "type": "text",
+          "frame": {
+            "x": 40,
+            "y": 439,
+            "width": 1026
+          },
+          "text-style": "body",
+          "font-size": 70,
+          "font-weight": 400,
+          "auto-size": "height",
+          "padding-top": 0
+        },
+        {
+          "id": "image-33",
+          "type": "image",
+          "frame": {
+            "x": 1054,
+            "y": 0,
+            "width": 866,
+            "height": 1081
+          },
+          "file": "media/img-40a91661d3.jpg",
+          "alt": "image 37"
+        }
+      ]
+    },
+    "can-you-identifyatomsmoleculesorganisms-4": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "text-34",
+          "type": "text",
+          "frame": {
+            "x": 40,
+            "y": 439,
+            "width": 1026
+          },
+          "text-style": "body",
+          "font-size": 70,
+          "font-weight": 400,
+          "auto-size": "height",
+          "padding-top": 0
+        },
+        {
+          "id": "image-35",
+          "type": "image",
+          "frame": {
+            "x": 1084,
+            "y": 0,
+            "width": 836,
+            "height": 1040
+          },
+          "file": "media/img-ddaec4576d.jpg",
+          "alt": "image 39"
+        }
+      ]
+    },
+    "can-you-identifyatomsmoleculesorganisms-5": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "text-36",
+          "type": "text",
+          "frame": {
+            "x": 40,
+            "y": 439,
+            "width": 1026
+          },
+          "text-style": "body",
+          "font-size": 70,
+          "font-weight": 400,
+          "auto-size": "height",
+          "padding-top": 0
+        },
+        {
+          "id": "image-37",
+          "type": "image",
+          "frame": {
+            "x": 855,
+            "y": 15,
+            "width": 1065,
+            "height": 1066
+          },
+          "file": "media/img-6b7a1349dd.jpg",
+          "alt": "image 37"
+        }
+      ]
+    },
+    "slide-23": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "image-38",
+          "type": "image",
+          "frame": {
+            "x": 0,
+            "y": 0,
+            "width": 1920,
+            "height": 1006
+          },
+          "file": "media/img-248a174e74.jpg",
+          "alt": "image 38"
+        }
+      ],
+      "background": {
+        "fill": "#F5F5F5"
+      }
+    }
+  }
+}
