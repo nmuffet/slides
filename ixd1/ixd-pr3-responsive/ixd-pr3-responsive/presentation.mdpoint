@@ -1,7 +1,7 @@
 {
   "markdownpoint": "1.0",
   "type": "presentation",
-  "id": "19eec94c-16b3-4a2f-8b40-9379af0365ef",
+  "id": "bc6708f3-81c9-4fef-86bb-4758a98541cc",
   "theme": "super-slides",
   "transition": {
     "type": "none"
@@ -96,7 +96,12 @@
       "layout": "blank-copy-2"
     },
     "responsive-101": {
-      "layout": "blank-copy"
+      "layout": "blank-copy",
+      "overrides": {
+        "body-3": {
+          "visible": false
+        }
+      }
     },
     "true-responsive": {
       "layout": "blank",
@@ -2033,7 +2038,12 @@
       "layout": "blank-copy-2"
     },
     "framer-demo": {
-      "layout": "blank-copy"
+      "layout": "blank-copy",
+      "overrides": {
+        "body-3": {
+          "visible": false
+        }
+      }
     },
     "slide-24": {
       "layout": "blank",

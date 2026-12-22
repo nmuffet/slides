@@ -1,0 +1,55 @@
+{
+  "markdownpoint": "1.0",
+  "type": "layout",
+  "name": "Text 2 col",
+  "objects": [
+    {
+      "id": "body",
+      "type": "text",
+      "placeholder": true,
+      "frame": {
+        "x": 96,
+        "y": 376,
+        "width": 846
+      },
+      "text-style": "body",
+      "font-size": 40,
+      "auto-size": "height",
+      "padding-top": 0
+    },
+
+    {
+      "id": "title",
+      "type": "text",
+      "placeholder": true,
+      "frame": {
+        "x": 96,
+        "y": 95.6,
+        "width": 1536
+      },
+      "text-style": "title",
+      "font-size": 56,
+      "auto-size": "height"
+    },
+
+    {
+      "id": "body-copy-id-htuvv7",
+      "type": "text",
+      "placeholder": true,
+      "frame": {
+        "x": 978,
+        "y": 376,
+        "width": 828
+      },
+      "text-style": "body",
+      "font-size": 40,
+      "auto-size": "height",
+      "padding-top": 0
+    }
+  ],
+  "text": {
+    "body": "Content Col 1",
+    "title": "Title",
+    "body-copy-id-htuvv7": "Content Col 2"
+  }
+}

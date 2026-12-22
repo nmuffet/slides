@@ -1,6 +1,6 @@
 ---
 markdownpoint: "1.0"
-id: 19eec94c-16b3-4a2f-8b40-9379af0365ef
+id: bc6708f3-81c9-4fef-86bb-4758a98541cc
 ---
 
 <!-- section: responsive-site -->
@@ -35,9 +35,9 @@ You will be required to consider how your audience is likely to access your cont
 <!-- text: text-4 -->
 You’ve already done the hard work in coming up with a good product. [**This is a chance to expand and flex your design language into a brand identity system.**]{color=accent}
 
-Who is your audience and how should you speak to them? \
-What features are relevant to show them? \
-How does your product fit into their life?
+Who is your audience and how should you speak to them?
+- What features are relevant to show them?
+- How does your product fit into their life?
 
 <!-- slide: your-site-must-includefunctional-navigat -->
 
@@ -45,11 +45,11 @@ How does your product fit into their life?
 Your site must include
 
 <!-- text: body -->
-Functional navigation \
-At least x3 content sections \
-Product mockups or screens \
-A call to action (sign up, purchase, etc) \
-Desktop and mobile breakpoints
+- Functional navigation
+- At least x3 content sections
+- Product mockups or screens
+- A call to action (sign up, purchase, etc)
+- Desktop and mobile breakpoints
 
 <!-- section: responsive-101 -->
 # Responsive 101
@@ -110,10 +110,10 @@ Think in proportions.
 <!-- text: body -->
 Similarly, get familiar with responsive, fractional units in web design.
 
-Percents (25%, 50%, 100%) \
-fr (fractional unit) \
-vw and vh (viewport width and viewport height) \
-em (1em = the size of the parent elements font)
+Percents (25%, 50%, 100%)
+- fr (fractional unit)
+- vw and vh (viewport width and viewport height)
+- em (1em = the size of the parent elements font)
 
 <!-- slide: percents -->
 
@@ -232,12 +232,12 @@ only
 Figma to Framer
 
 <!-- text: body -->
-Don’t use a template. The CRM will confuse you. \
-**DON’T USE A TEMPLATE, SERIOUSLY.** \
-Skip the Agent (for now) \
-Figma “Auto layout” = Framer “Stack” \
-Figma “Hug contents” = Framer “Fit” \
-Use Min Max to set maximum and minimum sizes for content (for example paragraph max widths).
+- Don’t use a template. The CRM will confuse you.
+- **DON’T USE A TEMPLATE, SERIOUSLY.**
+- Skip the Agent (for now)
+- Figma “Auto layout” = Framer “Stack”
+- Figma “Hug contents” = Framer “Fit”
+- Use Min Max to set maximum and minimum sizes for content (for example paragraph max widths).
 
 <!-- section: framer-demo -->
 # Framer Demo
