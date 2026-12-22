@@ -1,7 +1,7 @@
 {
   "markdownpoint": "1.0",
   "type": "presentation",
-  "id": "5ac12c1f-81a1-4af6-8405-e22d25042250",
+  "id": "7ef43ed9-1e7e-4b79-80b0-f90d664dc5f2",
   "theme": "super-slides",
   "transition": {
     "type": "none"
@@ -681,9 +681,9 @@
           "type": "image",
           "frame": {
             "x": 1803,
-            "y": 46,
+            "y": 45,
             "width": 22,
-            "height": 0
+            "height": 2
           },
           "file": "media/export-16102-13.png",
           "alt": "Vector"
@@ -693,9 +693,9 @@
           "type": "image",
           "frame": {
             "x": 1803,
-            "y": 57,
+            "y": 56,
             "width": 22,
-            "height": 0
+            "height": 2
           },
           "file": "media/export-16102-14.png",
           "alt": "Vector"
@@ -912,9 +912,9 @@
           "type": "image",
           "frame": {
             "x": 411,
-            "y": 586,
+            "y": 582,
             "width": 117,
-            "height": 0
+            "height": 9
           },
           "file": "media/export-16104-6.png",
           "alt": "Vector"
@@ -923,9 +923,9 @@
           "id": "image-59",
           "type": "image",
           "frame": {
-            "x": 469,
+            "x": 465,
             "y": 528,
-            "width": 0,
+            "width": 9,
             "height": 117
           },
           "file": "media/export-16104-7.png",
