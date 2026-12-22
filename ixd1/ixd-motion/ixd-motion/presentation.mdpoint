@@ -45,15 +45,16 @@
       "objects": [
         {
           "id": "image-2",
-          "type": "image",
+          "type": "video",
           "frame": {
             "x": 340,
             "y": 66,
             "width": 1240,
             "height": 948
           },
-          "file": "media/img-9852b728c7.gif",
-          "alt": "39_mercury-by-jason-yuan 1"
+          "file": "media/img-9852b728c7.mp4",
+          "start-on": "slide",
+          "loop": "repeat"
         }
       ]
     },
@@ -86,15 +87,16 @@
       "objects": [
         {
           "id": "image-4",
-          "type": "image",
+          "type": "video",
           "frame": {
             "x": 369,
             "y": 97,
             "width": 1182,
             "height": 886
           },
-          "file": "media/img-6c0e0d0582.gif",
-          "alt": "6_spiral-play-gif 1"
+          "file": "media/img-6c0e0d0582.mp4",
+          "start-on": "slide",
+          "loop": "repeat"
         }
       ]
     },
@@ -106,15 +108,16 @@
       "objects": [
         {
           "id": "image-5",
-          "type": "image",
+          "type": "video",
           "frame": {
             "x": 467,
             "y": 47,
             "width": 986,
             "height": 986
           },
-          "file": "media/img-1c6ae384db.gif",
-          "alt": "4_finishedthefirstmotionstudyforthisittooks-ezgif... 1"
+          "file": "media/img-1c6ae384db.mp4",
+          "start-on": "slide",
+          "loop": "repeat"
         }
       ]
     },
@@ -123,15 +126,16 @@
       "objects": [
         {
           "id": "image-6",
-          "type": "image",
+          "type": "video",
           "frame": {
             "x": 41,
             "y": 151,
             "width": 1838,
             "height": 778
           },
-          "file": "media/img-08f8d0cb10.gif",
-          "alt": "1_boQYFGPLtlDof3RRs124bQ 1"
+          "file": "media/img-08f8d0cb10.mp4",
+          "start-on": "slide",
+          "loop": "repeat"
         }
       ]
     },
@@ -147,7 +151,7 @@
             "width": 1842,
             "height": 780
           },
-          "file": "media/img-57ee644241.png",
+          "file": "media/img-57ee644241.jpg",
           "alt": "image 1"
         }
       ]

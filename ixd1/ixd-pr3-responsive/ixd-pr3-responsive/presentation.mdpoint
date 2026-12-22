@@ -8,22 +8,10 @@
   },
   "slides": {
     "responsive-site": {
-      "layout": "blank-copy",
-      "overrides": {
-        "title-2-copy-id-rc85nd": {
-          "font-weight": 400
-        }
-      }
+      "layout": "blank-copy"
     },
     "in-this-project-you-will": {
-      "layout": "text-only-copy-3",
-      "overrides": {
-        "body": {
-          "frame": {
-            "y": 270.5
-          }
-        }
-      }
+      "layout": "text-only-copy-3"
     },
     "slide-3": {
       "layout": "blank",
@@ -165,27 +153,29 @@
         },
         {
           "id": "image-8",
-          "type": "image",
+          "type": "video",
           "frame": {
             "x": 965,
             "y": 111,
             "width": 802,
             "height": 476
           },
-          "file": "media/img-9b7342f39b.gif",
-          "alt": "1_wjiwy3YS8hwe2xP7ACyEYQ 1"
+          "file": "media/img-9b7342f39b.mp4",
+          "start-on": "slide",
+          "loop": "repeat"
         },
         {
           "id": "image-9",
-          "type": "image",
+          "type": "video",
           "frame": {
             "x": 91,
             "y": 111,
             "width": 803,
             "height": 476
           },
-          "file": "media/img-66f5a54079.gif",
-          "alt": "1__kRNZ3xAs6TXWQXlO7xmWQ 1"
+          "file": "media/img-66f5a54079.mp4",
+          "start-on": "slide",
+          "loop": "repeat"
         },
         {
           "id": "text-10",
@@ -208,25 +198,16 @@
       "layout": "blank",
       "objects": [
         {
-          "id": "web-video-id-hsz846",
-          "type": "web-video",
-          "url": "https://www.youtube.com/watch?v=Cmenm1vSnfM",
+          "id": "image-11",
+          "type": "image",
           "frame": {
             "x": 0,
             "y": 0,
             "width": 1920,
             "height": 1080
           },
-          "alt": "Design responsive layouts that work on every screen"
-        }
-      ],
-      "steps": [
-        {
-          "id": "web-video-id-hsz846-id-q6djf1",
-          "min-duration": 0.5,
-          "cues": {
-            "cue-id-e12qmu": {"time":0,"type":"play","object":"web-video-id-hsz846"}
-          }
+          "file": "media/export-14224-25.png",
+          "alt": "Video poster"
         }
       ]
     },
@@ -236,6 +217,20 @@
     "use-a-grid-2": {
       "layout": "blank",
       "objects": [
+        {
+          "id": "text-12",
+          "type": "text",
+          "frame": {
+            "x": 98,
+            "y": 105,
+            "width": 1724
+          },
+          "text-style": "body",
+          "font-size": 96,
+          "font-weight": 700,
+          "auto-size": "height",
+          "padding-top": 0
+        },
         {
           "id": "shape-13",
           "type": "shape",
@@ -431,20 +426,6 @@
           "font-weight": 400,
           "auto-size": "height",
           "padding-top": 0
-        },
-
-        {
-          "id": "title",
-          "type": "text",
-          "frame": {
-            "x": 96,
-            "y": 95.6,
-            "width": 1536
-          },
-          "text-style": "title",
-          "font-size": 56,
-          "tracking": -0.04,
-          "auto-size": "height"
         }
       ]
     },
@@ -473,7 +454,7 @@
           "type": "text",
           "frame": {
             "x": 273,
-            "y": 936,
+            "y": 947,
             "width": 1258
           },
           "text-style": "body",
@@ -707,7 +688,7 @@
           "type": "text",
           "frame": {
             "x": 273,
-            "y": 936,
+            "y": 947,
             "width": 1258
           },
           "text-style": "body",
@@ -1595,7 +1576,7 @@
           "id": "image-111",
           "type": "image",
           "frame": {
-            "x": 96,
+            "x": 40,
             "y": 223,
             "width": 930,
             "height": 453
@@ -1649,7 +1630,7 @@
           "id": "image-115",
           "type": "image",
           "frame": {
-            "x": 1484,
+            "x": 1540,
             "y": 210,
             "width": 340,
             "height": 466
@@ -2002,9 +1983,9 @@
           "id": "text-141",
           "type": "text",
           "frame": {
-            "x": 1001.32,
+            "x": 1016,
             "y": 312,
-            "width": 102.36
+            "width": 73
           },
           "text-style": "body",
           "font-size": 40,
@@ -2030,12 +2011,12 @@
           "id": "line-143",
           "type": "line",
           "start": {
-            "x": 1031,
-            "y": 537.5
+            "x": 1028,
+            "y": 543
           },
           "end": {
-            "x": 1083,
-            "y": 589.5
+            "x": 1080,
+            "y": 595
           },
           "stroke": "#F90000",
           "stroke-weight": 8
@@ -2044,12 +2025,12 @@
           "id": "line-144",
           "type": "line",
           "start": {
-            "x": 1083,
-            "y": 537.5
+            "x": 1032,
+            "y": 543
           },
           "end": {
-            "x": 1031,
-            "y": 589.5
+            "x": 1084,
+            "y": 595
           },
           "stroke": "#F90000",
           "stroke-weight": 8
@@ -2074,7 +2055,7 @@
           "id": "image-145",
           "type": "image",
           "frame": {
-            "x": 1,
+            "x": 0,
             "y": 0,
             "width": 1920,
             "height": 1080

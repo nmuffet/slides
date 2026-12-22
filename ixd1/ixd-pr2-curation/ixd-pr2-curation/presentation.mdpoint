@@ -55,15 +55,16 @@
       "objects": [
         {
           "id": "image-3",
-          "type": "image",
+          "type": "video",
           "frame": {
             "x": 136,
             "y": -3,
             "width": 1624,
             "height": 1083
           },
-          "file": "media/img-8bfd6fc91f.gif",
-          "alt": "46b36338-4ee3-4146-b2bb-3e15a04cc851 1"
+          "file": "media/img-8bfd6fc91f.mp4",
+          "start-on": "slide",
+          "loop": "repeat"
         }
       ]
     },
@@ -338,7 +339,7 @@
             "width": 1840,
             "height": 397
           },
-          "file": "media/img-1827e19367.png",
+          "file": "media/img-1827e19367.jpg",
           "alt": "image 26"
         }
       ]
@@ -439,15 +440,16 @@
         },
         {
           "id": "image-26",
-          "type": "image",
+          "type": "video",
           "frame": {
             "x": 485,
             "y": 183,
             "width": 950,
             "height": 714
           },
-          "file": "media/img-b5bb0e031e.gif",
-          "alt": "3T5sbY7x2rxcapO9Ya5zAVxBwgU 1"
+          "file": "media/img-b5bb0e031e.mp4",
+          "start-on": "slide",
+          "loop": "repeat"
         },
         {
           "id": "text-27",
