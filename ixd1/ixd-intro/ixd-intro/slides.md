@@ -1,6 +1,6 @@
 ---
 markdownpoint: "1.0"
-id: cf983bd7-e1dc-49e3-a408-6808893bd0da
+id: 4f0d8c98-0348-43c6-a6ea-a0fa7308a137
 ---
 
 <!-- section: interaction-design-i -->
@@ -20,28 +20,28 @@ VCD 33101
 <!-- slide: take-out-a-piece-of -->
 
 <!-- text: body -->
-Take out a piece of paper and a drawing utensil.
+1. Take out a piece of paper and a drawing utensil.
 
 <!-- slide: take-out-a-piece-of-2 -->
 
 <!-- text: body -->
-Take out a piece of paper and a drawing utensil. \
-Draw a duck (you have 60 seconds).
+1. Take out a piece of paper and a drawing utensil.
+2. Draw a duck (you have 60 seconds).
 
 <!-- slide: take-out-a-piece-of-3 -->
 
 <!-- text: body -->
-Take out a piece of paper and a drawing utensil. \
-Draw a duck (you have 60 seconds). \
-Name your duck.
+1. Take out a piece of paper and a drawing utensil.
+2. Draw a duck (you have 60 seconds).
+3. Name your duck.
 
 <!-- slide: take-out-a-piece-of-4 -->
 
 <!-- text: body -->
-Take out a piece of paper and a drawing utensil. \
-Draw a duck (you have 60 seconds). \
-Name your duck. \
-In groups of 4(ish), introduce yourselves and share your ducks. Decide who would win in a fight.
+1. Take out a piece of paper and a drawing utensil.
+2. Draw a duck (you have 60 seconds).
+3. Name your duck.
+4. In groups of 4(ish), introduce yourselves and share your ducks. Decide who would win in a fight.
 
 Stay in your groups!
 
@@ -66,11 +66,11 @@ Discuss in groups. Share.
 <!-- slide: dynamic-content-and-easily-updatedvery -->
 
 <!-- text: body -->
-Dynamic content and [*easily updated.*]{color=accent} \
-Very [*low cost*]{color=accent} of maintenance (no printing). \
-Source of audience [*data.*]{color=accent} \
-A storefront/conduct commerce. \
-For many, the [*interactive*]{color=accent} [*content is the product.*]{color=accent}
+- Dynamic content and [*easily updated.*]{color=accent}
+- Very [*low cost*]{color=accent} of maintenance (no printing).
+- Source of audience [*data.*]{color=accent}
+- A storefront/conduct commerce.
+- For many, the [*interactive*]{color=accent} [*content is the product.*]{color=accent}
 
 <!-- slide: view-your-screen-time-data -->
 
@@ -228,10 +228,10 @@ Usability testing
 What to Expect
 
 <!-- text: body -->
-Projects (3) \
-Exercises (3–7ish) \
-Lectures & Demos (sorry, will try to keep short) \
-*Some* readings  If you want to be a real one, you should absolutely pick up the recommended books in the syllabus. Both are like $5 used. You will sound very smart and impress everyone. You will look very sophisticated reading them in public.
+- Projects (3)
+- Exercises (3–7ish)
+- Lectures & Demos (sorry, will try to keep short)
+- *Some* readings  If you want to be a real one, you should absolutely pick up the recommended books in the syllabus. Both are like $5 used. You will sound very smart and impress everyone. You will look very sophisticated reading them in public.
 
 <!-- slide: this-class-will-use-specification -->
 
@@ -273,15 +273,15 @@ Requirements
 A
 
 <!-- text: text-82 -->
-Earn “Excellent” on 2 out of 3 projects \
-Pass all 3 projects
+- Earn “Excellent” on 2 out of 3 projects
+- Pass all 3 projects
 
 <!-- text: text-85 -->
 B
 
 <!-- text: text-86 -->
-Earn “Excellent” on 1 out of 3 projects \
-Pass all 3 projects
+- Earn “Excellent” on 1 out of 3 projects
+- Pass all 3 projects
 
 <!-- text: text-88 -->
 **We’ll look at all the bundles when we get to the syllabus!*
@@ -295,9 +295,9 @@ Tokens
 All students begin the course with **3 tokens.** Tokens can be exchanged for any of the following and can be redeemed by submitting a form.
 
 <!-- text: text-92 -->
-Resubmitting an assignment within one week of receiving graded feedback prior to the final week of class. *Your assignment must be submitted by the deadline.* (This means final projects cannot be resubmitted, sorry.) \
-Extending an assignment deadline one week. \
-Missing a critique without penalty.
+- Resubmitting an assignment within one week of receiving graded feedback prior to the final week of class. *Your assignment must be submitted by the deadline.* (This means final projects cannot be resubmitted, sorry.)
+- Extending an assignment deadline one week.
+- Missing a critique without penalty.
 
 <!-- section: canvas-setup-syllabus -->
 # Canvas Setup & Syllabus

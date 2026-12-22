@@ -1,7 +1,7 @@
 {
   "markdownpoint": "1.0",
   "type": "presentation",
-  "id": "cf983bd7-e1dc-49e3-a408-6808893bd0da",
+  "id": "4f0d8c98-0348-43c6-a6ea-a0fa7308a137",
   "theme": "super-slides",
   "transition": {
     "type": "none"
@@ -686,7 +686,12 @@
       ]
     },
     "our-class": {
-      "layout": "blank-copy"
+      "layout": "blank-copy",
+      "overrides": {
+        "body-3": {
+          "visible": false
+        }
+      }
     },
     "before-discussing-what-our-class": {
       "layout": "text-only-copy-3"
@@ -1394,7 +1399,12 @@
       ]
     },
     "canvas-setup-syllabus": {
-      "layout": "blank-copy"
+      "layout": "blank-copy",
+      "overrides": {
+        "body-3": {
+          "visible": false
+        }
+      }
     }
   }
 }

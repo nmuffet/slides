@@ -1,6 +1,6 @@
 ---
 markdownpoint: "1.0"
-id: 5684ea3d-1ccd-4dbe-b1c9-a713b5047362
+id: 2e4d6129-70a0-45e0-b282-3cfb63f4d07e
 ---
 
 <!-- section: introduction -->
@@ -145,10 +145,10 @@ For us, these screens are a great chance to [get to know our prototyping tools]{
 The point is to practice using
 
 <!-- text: body -->
-Text & color styles \
-Vertical & Horizontal auto layout  learn to love it \
-Components \
-Prototyping tools to create interactivity
+- Text & color styles
+- Vertical & Horizontal auto layout  learn to love it
+- Components
+- Prototyping tools to create interactivity
 
 <!-- slide: while-researching-ask-yourselfwhat-visua -->
 
@@ -156,9 +156,9 @@ Prototyping tools to create interactivity
 While researching, ask yourself
 
 <!-- text: body -->
-What visual devices organize the information? \
-What makes this page visually appealing? \
-What is it trying to do?
+- What visual devices organize the information?
+- What makes this page visually appealing?
+- What is it trying to do?
 
 <!-- slide: a-checklist-for-final-critique -->
 
