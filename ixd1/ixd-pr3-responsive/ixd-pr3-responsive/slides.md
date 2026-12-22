@@ -89,18 +89,18 @@ Use a grid.
 <!-- text: body -->
 Thinking about columns instead of fixed size immediately gives you a more flexible unit than pixels. You still need to judge optically, but it’s a starting point.
 
-Pick a maximum width for your actual content and a number of columns. \
-1024–1280px is common.
+Pick a maximum width for your actual content and a number of columns. 
 
-A 12 column grid is common and highly flexible, but be careful to maintain consistency with this much freedom.
+- 1024–1280px is common.
+- A 12 column grid is common and highly flexible, but be careful to maintain consistency with this much freedom.
 
 <!-- slide: use-a-grid-2 -->
 
-<!-- text: text-12 -->
-Use a grid.
-
 <!-- text: text-27 -->
 Where a desktop layout might be built with an eight column grid, the mobile might only support four.
+
+<!-- text: title -->
+Use a grid.
 
 <!-- slide: think-in-proportions -->
 

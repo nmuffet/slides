@@ -237,20 +237,6 @@
       "layout": "blank",
       "objects": [
         {
-          "id": "text-12",
-          "type": "text",
-          "frame": {
-            "x": 98,
-            "y": 105,
-            "width": 1724
-          },
-          "text-style": "body",
-          "font-size": 96,
-          "font-weight": 700,
-          "auto-size": "height",
-          "padding-top": 0
-        },
-        {
           "id": "shape-13",
           "type": "shape",
           "shape-type": "rectangle",
@@ -445,6 +431,20 @@
           "font-weight": 400,
           "auto-size": "height",
           "padding-top": 0
+        },
+
+        {
+          "id": "title",
+          "type": "text",
+          "frame": {
+            "x": 96,
+            "y": 95.6,
+            "width": 1536
+          },
+          "text-style": "title",
+          "font-size": 56,
+          "tracking": -0.04,
+          "auto-size": "height"
         }
       ]
     },
@@ -473,7 +473,7 @@
           "type": "text",
           "frame": {
             "x": 273,
-            "y": 947,
+            "y": 936,
             "width": 1258
           },
           "text-style": "body",
@@ -707,7 +707,7 @@
           "type": "text",
           "frame": {
             "x": 273,
-            "y": 947,
+            "y": 936,
             "width": 1258
           },
           "text-style": "body",
@@ -1595,7 +1595,7 @@
           "id": "image-111",
           "type": "image",
           "frame": {
-            "x": 40,
+            "x": 96,
             "y": 223,
             "width": 930,
             "height": 453
@@ -1649,7 +1649,7 @@
           "id": "image-115",
           "type": "image",
           "frame": {
-            "x": 1540,
+            "x": 1484,
             "y": 210,
             "width": 340,
             "height": 466
@@ -2002,9 +2002,9 @@
           "id": "text-141",
           "type": "text",
           "frame": {
-            "x": 1016,
+            "x": 1001.32,
             "y": 312,
-            "width": 73
+            "width": 102.36
           },
           "text-style": "body",
           "font-size": 40,
@@ -2030,12 +2030,12 @@
           "id": "line-143",
           "type": "line",
           "start": {
-            "x": 1028,
-            "y": 543
+            "x": 1031,
+            "y": 537.5
           },
           "end": {
-            "x": 1080,
-            "y": 595
+            "x": 1083,
+            "y": 589.5
           },
           "stroke": "#F90000",
           "stroke-weight": 8
@@ -2044,12 +2044,12 @@
           "id": "line-144",
           "type": "line",
           "start": {
-            "x": 1032,
-            "y": 543
+            "x": 1083,
+            "y": 537.5
           },
           "end": {
-            "x": 1084,
-            "y": 595
+            "x": 1031,
+            "y": 589.5
           },
           "stroke": "#F90000",
           "stroke-weight": 8
@@ -2074,7 +2074,7 @@
           "id": "image-145",
           "type": "image",
           "frame": {
-            "x": 0,
+            "x": 1,
             "y": 0,
             "width": 1920,
             "height": 1080
