@@ -208,16 +208,25 @@
       "layout": "blank",
       "objects": [
         {
-          "id": "image-11",
-          "type": "image",
+          "id": "web-video-id-hsz846",
+          "type": "web-video",
+          "url": "https://www.youtube.com/watch?v=Cmenm1vSnfM",
           "frame": {
             "x": 0,
             "y": 0,
             "width": 1920,
             "height": 1080
           },
-          "file": "media/export-14224-25.png",
-          "alt": "Video poster"
+          "alt": "Design responsive layouts that work on every screen"
+        }
+      ],
+      "steps": [
+        {
+          "id": "web-video-id-hsz846-id-q6djf1",
+          "min-duration": 0.5,
+          "cues": {
+            "cue-id-e12qmu": {"time":0,"type":"play","object":"web-video-id-hsz846"}
+          }
         }
       ]
     },
