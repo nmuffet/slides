@@ -1,7 +1,7 @@
 {
   "markdownpoint": "1.0",
   "type": "presentation",
-  "id": "7ef43ed9-1e7e-4b79-80b0-f90d664dc5f2",
+  "id": "2f2df68c-047c-4863-884d-c379fbc71a28",
   "theme": "super-slides",
   "transition": {
     "type": "none"
@@ -11,7 +11,12 @@
       "layout": "blank-copy"
     },
     "ux-in-motion-manifesto": {
-      "layout": "blank-copy"
+      "layout": "blank-copy",
+      "overrides": {
+        "body-3": {
+          "visible": false
+        }
+      }
     },
     "motion-supports-usability-in-four": {
       "layout": "blank",
@@ -68,7 +73,8 @@
             "height": 966
           },
           "file": "media/vid-f8d25fdd5f.mp4",
-          "start-on": "slide"
+          "start-on": "slide",
+          "loop": true
         }
       ]
     },
@@ -147,7 +153,12 @@
       ]
     },
     "microinteractions": {
-      "layout": "blank-copy"
+      "layout": "blank-copy",
+      "overrides": {
+        "body-3": {
+          "visible": false
+        }
+      }
     },
     "a-microinteraction-is-a-contained": {
       "layout": "blank",
@@ -212,7 +223,8 @@
             "height": 942
           },
           "file": "media/vid-12e0476ff4.mp4",
-          "start-on": "slide"
+          "start-on": "slide",
+          "loop": true
         },
         {
           "id": "text-12",
@@ -258,7 +270,8 @@
             "height": 966
           },
           "file": "media/vid-d1fafd9d7e.mp4",
-          "start-on": "slide"
+          "start-on": "slide",
+          "loop": true
         },
         {
           "id": "text-15",
@@ -304,7 +317,8 @@
             "height": 966
           },
           "file": "media/vid-01bbeb66bc.mp4",
-          "start-on": "slide"
+          "start-on": "slide",
+          "loop": true
         },
         {
           "id": "text-18",
@@ -350,7 +364,8 @@
             "height": 966
           },
           "file": "media/vid-f8d25fdd5f.mp4",
-          "start-on": "slide"
+          "start-on": "slide",
+          "loop": true
         },
         {
           "id": "text-21",
@@ -396,7 +411,8 @@
             "height": 966
           },
           "file": "media/vid-ae5c51c130.mp4",
-          "start-on": "slide"
+          "start-on": "slide",
+          "loop": true
         },
         {
           "id": "text-24",
@@ -442,7 +458,8 @@
             "height": 966
           },
           "file": "media/vid-a071dca9da.mp4",
-          "start-on": "slide"
+          "start-on": "slide",
+          "loop": true
         },
         {
           "id": "text-27",
@@ -488,7 +505,8 @@
             "height": 966
           },
           "file": "media/vid-ef00ca3e3b.mp4",
-          "start-on": "slide"
+          "start-on": "slide",
+          "loop": true
         },
         {
           "id": "text-30",
@@ -534,7 +552,8 @@
             "height": 966
           },
           "file": "media/vid-50654b38b6.mp4",
-          "start-on": "slide"
+          "start-on": "slide",
+          "loop": true
         },
         {
           "id": "text-33",
@@ -580,7 +599,8 @@
             "height": 966
           },
           "file": "media/vid-97f5aab6db.mp4",
-          "start-on": "slide"
+          "start-on": "slide",
+          "loop": true
         },
         {
           "id": "text-36",
@@ -643,7 +663,8 @@
             "height": 912
           },
           "file": "media/vid-db61512221.mp4",
-          "start-on": "slide"
+          "start-on": "slide",
+          "loop": true
         }
       ]
     },
@@ -729,7 +750,8 @@
             "height": 830
           },
           "file": "media/vid-465ef2f561.mp4",
-          "start-on": "slide"
+          "start-on": "slide",
+          "loop": true
         }
       ]
     },
@@ -1241,7 +1263,8 @@
             "height": 911
           },
           "file": "media/vid-465ef2f561.mp4",
-          "start-on": "slide"
+          "start-on": "slide",
+          "loop": true
         },
         {
           "id": "shape-82",
@@ -1405,7 +1428,12 @@
       "layout": "blank-copy-2"
     },
     "framer-motion-demo": {
-      "layout": "blank-copy"
+      "layout": "blank-copy",
+      "overrides": {
+        "body-3": {
+          "visible": false
+        }
+      }
     }
   }
 }

@@ -1,6 +1,6 @@
 ---
 markdownpoint: "1.0"
-id: 7159d31e-0457-4778-875c-8b642fe49341
+id: 7ecdfb98-d654-403b-9155-433df9b5088e
 ---
 
 <!-- section: introduction -->
@@ -51,9 +51,9 @@ For today, keep in mind that interaction design is always about helping a user a
 Types of Goals
 
 <!-- text: body -->
-**Life goals** → Personal aspirations that go beyond the product being used. \
-**End goals** → What they want to accomplish in the short term—Why did they begin the task? \
-**Experience goals** → How people want to feel using something.
+- **Life goals** → Personal aspirations that go beyond the product being used.
+- **End goals** → What they want to accomplish in the short term—Why did they begin the task?
+- **Experience goals** → How people want to feel using something.
 
 <!-- slide: empathize -->
 
@@ -78,39 +78,39 @@ Types of Goals
 [Empathize]{color=accent}
 
 <!-- text: text-22 -->
-UX Research \
-Personas \
-Context Scenarios
+- UX Research
+- Personas
+- Context Scenarios
 
 <!-- text: text-24 -->
 [Define]{color=accent}
 
 <!-- text: text-25 -->
-Design Requirements
+- Design Requirements
 
 <!-- text: text-27 -->
 [Ideate]{color=accent}
 
 <!-- text: text-28 -->
-Style tiles \
-Visual exploration
+- Style tiles
+- Visual exploration
 
 <!-- text: text-30 -->
 [Prototype]{color=accent}
 
 <!-- text: text-31 -->
-Sitemaps \
-User flows \
-Wireframes \
-Prototypes
+- Sitemaps
+- User flows
+- Wireframes
+- Prototypes
 
 <!-- text: text-33 -->
 [Test]{color=accent}
 
 <!-- text: text-34 -->
-Usability testing \
-A/B testing \
-Analytics
+- Usability testing
+- A/B testing
+- Analytics
 
 <!-- slide: empathize-3 -->
 
@@ -118,39 +118,39 @@ Analytics
 [Empathize]{color=accent}
 
 <!-- text: text-37 -->
-UX Research \
-Personas \
-Context Scenarios
+- UX Research
+- Personas
+- Context Scenarios
 
 <!-- text: text-39 -->
 [Define]{color=accent}
 
 <!-- text: text-40 -->
-Design Requirements
+- Design Requirements
 
 <!-- text: text-42 -->
 [Ideate]{color=accent}
 
 <!-- text: text-43 -->
-Style tiles \
-Visual exploration
+- Style tiles
+- Visual exploration
 
 <!-- text: text-45 -->
 [Prototype]{color=accent}
 
 <!-- text: text-46 -->
-Sitemaps \
-User flows \
-Wireframes \
-Prototypes
+- Sitemaps
+- User flows
+- Wireframes
+- Prototypes
 
 <!-- text: text-48 -->
 [Test]{color=accent}
 
 <!-- text: text-49 -->
-Usability testing \
-A/B testing \
-Analytics
+- Usability testing
+- A/B testing
+- Analytics
 
 <!-- text: text-51 -->
 **Fair Warning** \
@@ -213,12 +213,12 @@ Style Tiles
 **Prototype**
 
 **Include what makes sense** \
-Typographic treatment \
-Colors \
-Descriptive adjectives \
-A few components (Buttons? Form fields? Cards?) \
-Photography examples or treatments \
-Icons
+Typographic treatment
+- Colors
+- Descriptive adjectives
+- A few components (Buttons? Form fields? Cards?)
+- Photography examples or treatments
+- Icons
 
 <!-- slide: ideate -->
 

@@ -1,6 +1,6 @@
 ---
 markdownpoint: "1.0"
-id: 48b1a431-040f-4e9d-952a-103e5f1efedd
+id: bace1f0e-8518-48f9-9eae-b8569a12e310
 ---
 
 <!-- section: introduction -->
@@ -78,10 +78,10 @@ Sometimes the names change, and the lines between levels are blurry, but the con
 
 <!-- text: body -->
 Design systems help us design: \
-Faster \
-More consistently \
-With a team \
-Across disciplines
+Faster
+- More consistently
+- With a team
+- Across disciplines
 
 <!-- slide: slide-14 -->
 
@@ -93,10 +93,10 @@ Across disciplines
 
 <!-- text: body -->
 Identify reusable pieces of designs early instead of working to retrofit. \
-Sketch. \
-Do rough digital iterations to define style. \
-Create components. \
-Build designs with components.
+Sketch.
+1. Do rough digital iterations to define style.
+2. Create components.
+3. Build designs with components.
 
 <!-- slide: can-you-identifyatomsmoleculesorganisms -->
 

@@ -1,6 +1,6 @@
 ---
 markdownpoint: "1.0"
-id: a2b724f0-e2d0-4a09-8d84-d777403ebc69
+id: d847c9f2-b29d-4410-adc6-1ef4e8bca08b
 ---
 
 <!-- section: introduction -->
@@ -55,9 +55,9 @@ The world has [**natural constraints**]{color=accent} and [**affordances**]{colo
 <!-- text: body -->
 An **affordance** is a relationship that can exist between two objects.
 
-A doorknob affords turning by a hand. \
-A chair affords sitting by a person. It also affords sliding, lifting, or toppling. \
-Glass affords light to pass through. It does not afford air to pass through.
+A doorknob affords turning by a hand.
+- A chair affords sitting by a person. It also affords sliding, lifting, or toppling.
+- Glass affords light to pass through. It does not afford air to pass through.
 
 <!-- slide: architect-katerina-kamprani-has-some -->
 
@@ -94,7 +94,7 @@ There’s a lot of deep UX theory you can dive into. For us, [Jakob Nielsen’s 
 <!-- slide: visibility-of-system-status-or -->
 
 <!-- text: text-16 -->
-Visibility of system status, or feedback.
+1. Visibility of system status, or feedback.
 
 <!-- text: text-19 -->
 This menu bar tells me where I am.
@@ -105,7 +105,7 @@ A load bar makes system status visible.  What if the computer was working but 
 <!-- slide: match-between-system-and-real -->
 
 <!-- text: text-21 -->
-Match between system and real world  (natural mapping).
+1. Match between system and real world  (natural mapping).
 
 <!-- slide: slide-3-user-control-and-freedom -->
 
@@ -129,12 +129,12 @@ Not like this, even though we can figure out a cash register means checkout.
 <!-- slide: error-prevention -->
 
 <!-- text: text-31 -->
-Error prevention
+1. Error prevention
 
 <!-- slide: error-prevention-2 -->
 
 <!-- text: text-33 -->
-Error prevention
+1. Error prevention
 
 <!-- text: text-35 -->
 A system error is prevented by deactivating text formatting options when an image is selected.
@@ -145,12 +145,12 @@ I know it is selected (system status) because of the blue border around the imag
 <!-- slide: recognition-rather-than-recall -->
 
 <!-- text: text-37 -->
-Recognition rather than recall
+1. Recognition rather than recall
 
 <!-- slide: flexibility-and-efficiency-of-use -->
 
 <!-- text: text-39 -->
-Flexibility and efficiency of use
+1. Flexibility and efficiency of use
 
 <!-- text: text-42 -->
 Multiple ways to upload provide flexibility for this action.
@@ -158,12 +158,12 @@ Multiple ways to upload provide flexibility for this action.
 <!-- slide: aesthetic-and-minimalist-design -->
 
 <!-- text: text-43 -->
-Aesthetic and minimalist design
+1. Aesthetic and minimalist design
 
 <!-- slide: aesthetic-and-minimalist-design-2 -->
 
 <!-- text: text-45 -->
-Aesthetic and minimalist design
+1. Aesthetic and minimalist design
 
 <!-- text: text-47 -->
 While Google Forms are usable and highly functional, Typeform has built an entire business model on people’s willingness to pay for forms that are even more direct and joyous to use.
@@ -171,12 +171,12 @@ While Google Forms are usable and highly functional, Typeform has built an entir
 <!-- slide: help-users-recognize-diagnose-and -->
 
 <!-- text: text-49 -->
-Help users recognize, diagnose, and recover from errors
+1. Help users recognize, diagnose, and recover from errors
 
 <!-- slide: help-and-documentation -->
 
 <!-- text: text-51 -->
-Help and documentation
+1. Help and documentation
 
 <!-- slide: slide-30 -->
 

@@ -1,7 +1,7 @@
 {
   "markdownpoint": "1.0",
   "type": "presentation",
-  "id": "d469ae52-fbe8-41a3-8ea0-78fdbd8d099d",
+  "id": "5720004d-bcca-4e7d-a7dc-bf360cf0aebe",
   "theme": "super-slides",
   "transition": {
     "type": "none"
@@ -140,13 +140,23 @@
       ]
     },
     "usability-testing-stages": {
-      "layout": "blank-copy"
+      "layout": "blank-copy",
+      "overrides": {
+        "body-3": {
+          "visible": false
+        }
+      }
     },
     "testing-stages": {
       "layout": "blank-copy-2"
     },
     "practical-tips": {
-      "layout": "blank-copy"
+      "layout": "blank-copy",
+      "overrides": {
+        "body-3": {
+          "visible": false
+        }
+      }
     },
     "during-testing-its-important-to": {
       "layout": "blank-copy-2"
@@ -228,7 +238,12 @@
       ]
     },
     "continuous-improvement": {
-      "layout": "blank-copy"
+      "layout": "blank-copy",
+      "overrides": {
+        "body-3": {
+          "visible": false
+        }
+      }
     },
     "hotjar": {
       "layout": "blank",

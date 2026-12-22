@@ -1,6 +1,6 @@
 ---
 markdownpoint: "1.0"
-id: 7ef43ed9-1e7e-4b79-80b0-f90d664dc5f2
+id: 2f2df68c-047c-4863-884d-c379fbc71a28
 ---
 
 <!-- section: motion-in-interaction -->
@@ -35,12 +35,12 @@ UX in Motion  Manifesto
 
 <!-- text: text-1 -->
 Motion supports usability in four ways \
- These four pillars represent the four ways where the temporal behavior of user experiences supports usability.
+These four pillars represent the four ways where the temporal behavior of user experiences supports usability.
 
-Expectation \
-Continuity \
-Narrative \
-Relationship
+Expectation
+1. Continuity
+2. Narrative
+3. Relationship
 
 <!-- slide: expectationexpectations-fall-into-two-ar -->
 
@@ -281,10 +281,10 @@ Loops/Modes
 Some things to consider
 
 <!-- text: body -->
-**What type of movement communicates your product’s personality?** \
-Bouncy? Snappy? Playful? Precise? \
-**How can you use motion to reinforce your hierarchy? \
-Where can you use motion to help users discover signals and affordances?**
+1. **What type of movement communicates your product’s personality?**
+2. Bouncy? Snappy? Playful? Precise?
+  1. **How can you use motion to reinforce your hierarchy?
+3. Where can you use motion to help users discover signals and affordances?**
 
 <!-- section: framer-motion-demo -->
 # Framer Motion Demo

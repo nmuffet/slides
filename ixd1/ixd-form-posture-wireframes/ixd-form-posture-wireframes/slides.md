@@ -1,6 +1,6 @@
 ---
 markdownpoint: "1.0"
-id: 612a62bb-5cbb-4fd7-80e4-05a69beb76e6
+id: dff2565d-c858-4d8e-b384-17aaaa7f805b
 ---
 
 <!-- section: form-posture-wireframes -->
@@ -25,9 +25,9 @@ UXDesign.cc
 <!-- text: text-3 -->
 In interaction design, wireframes are about more than just information organization and layout aesthetics—you are *designing a flow to match the mental model of your user*. It is the *arrangement of functional elements.*
 
-How do they think about the task? \
-In what ways can you reduce cognitive load? \
-At which stage do they *need* to be presented with any given option?
+How do they think about the task?
+- In what ways can you reduce cognitive load?
+- At which stage do they *need* to be presented with any given option?
 
 <!-- slide: cooper-about-face -->
 
@@ -121,7 +121,7 @@ Your visual and written language need to be harmonious with the usage context.
 **Sovereign**
 
 Has the focus of the user for an extended period of time. Often full screen. These can be more complex and display lots of of information \
- *(e.g. Photoshop, Word, Figma)*
+*(e.g. Photoshop, Word, Figma)*
 
 <!-- slide: transientused-in-passing-or-in -->
 
@@ -129,7 +129,7 @@ Has the focus of the user for an extended period of time. Often full screen. The
 **Transient**
 
 Used in passing or in the process of completing other tasks. Should get out of the way as quickly as possible. Shouldn’t be verbose. \
- *(e.g. Google Search, Calculator, extensions)*
+*(e.g. Google Search, Calculator, extensions)*
 
 <!-- slide: daemonicruns-in-the-background-or -->
 
@@ -137,7 +137,7 @@ Used in passing or in the process of completing other tasks. Should get out of t
 **Daemonic**
 
 Runs in the background or is set up once. User almost *never* interacts with it. When they do, it usually means something has gone wrong. Can’t assume user understands the program. \
- *(e.g. installing a print driver)*
+*(e.g. installing a print driver)*
 
 The term was coined by the programmers at [MIT's Project MAC](https://en.wikipedia.org/wiki/Project_MAC). It was inspired by Maxwell's demon, an imaginary agent in physics and thermodynamics that helped to sort molecules, stating, “We fancifully began to use the word daemon to describe background processes that worked tirelessly to perform system chores”. —Sourced from Wikipedia
 
@@ -162,9 +162,9 @@ Data & Functional Elements
 
 <!-- text: text-28 -->
 **Examples** \
-Contacts, messages, inboxes, templates \
-Songs, playlists, user profiles, artists \
-Transactions, accounts, statements, credit lines
+Contacts, messages, inboxes, templates
+- Songs, playlists, user profiles, artists
+- Transactions, accounts, statements, credit lines
 
 <!-- slide: functional-elements-are-operations-that -->
 
@@ -173,10 +173,10 @@ Transactions, accounts, statements, credit lines
 
 <!-- text: text-30 -->
 **Examples** \
-Opening contact details from a list \
-Assigning an action to a shortcut \
-Adding a video to a playlist \
-Removing an item from a cart
+Opening contact details from a list
+- Assigning an action to a shortcut
+- Adding a video to a playlist
+- Removing an item from a cart
 
 *What do users need to be able to do with the data elements?*
 
@@ -184,21 +184,21 @@ Removing an item from a cart
 
 <!-- text: text-32 -->
 **Data Elements** \
-Days/Dates \
-Events
+Days/Dates
+- Events
 
 <!-- text: text-33 -->
 **Functional Elements** \
-Days are displayed by week \
-Days can be selected and reveal events that share the same date \
-Events can be selected to show even details
+Days are displayed by week
+- Days can be selected and reveal events that share the same date
+- Events can be selected to show even details
 
 <!-- slide: data-elementsjersey-designsteam-names -->
 
 <!-- text: text-35 -->
 **Data Elements** \
-Jersey designs \
-Team names
+Jersey designs
+- Team names
 
 <!-- text: text-36 -->
 **Functional Elements** \
@@ -208,15 +208,15 @@ Jerseys can be scrolled through and reveal team name upon selection
 
 <!-- text: text-38 -->
 **Data Elements** \
-Recording \
-Speakers \
-Transcript
+Recording
+- Speakers
+- Transcript
 
 <!-- text: text-40 -->
 **Functional Elements** \
-Recording can be played and displays progress bar which can be scrubbed through. \
-Application differentiates between speakers and color codes the progress bar. \
-The transcript automatically scrolls as the recording plays and moves to any corresponding location of the progress bar.
+Recording can be played and displays progress bar which can be scrubbed through.
+- Application differentiates between speakers and color codes the progress bar.
+- The transcript automatically scrolls as the recording plays and moves to any corresponding location of the progress bar.
 
 <!-- slide: as-you-are-sketching-wireframes -->
 
@@ -224,10 +224,10 @@ The transcript automatically scrolls as the recording plays and moves to any cor
 As you are sketching wireframes or writing the interaction flow
 
 <!-- text: body -->
-Which elements need a large amount of screen real estate? \
-Which elements are containers (e.g. playlist) for other elements (e.g. song)? \
-Which elements are used together and in what order for a logical flow?
+- Which elements need a large amount of screen real estate?
+- Which elements are containers (e.g. playlist) for other elements (e.g. song)?
+- Which elements are used together and in what order for a logical flow?
 
-What data elements would be useful for the persona to know or reference at each decision? \
-What interaction patterns do people expect? \
-How do the personas’ mental models affect organization?
+What data elements would be useful for the persona to know or reference at each decision?
+- What interaction patterns do people expect?
+- How do the personas’ mental models affect organization?

@@ -1,6 +1,6 @@
 ---
 markdownpoint: "1.0"
-id: d469ae52-fbe8-41a3-8ea0-78fdbd8d099d
+id: 5720004d-bcca-4e7d-a7dc-bf360cf0aebe
 ---
 
 <!-- section: usability-testing -->
@@ -46,9 +46,9 @@ It is possible your testers will have excellent ideas for improving the design, 
 What to test
 
 <!-- text: body -->
-**Effectiveness, first-time use, and discoverability** Can users complete specific tasks? Where do they stumble or take a path different than you expect? \
-**Naming** Do section/button labels make sense? \
-**Organization** Is information grouped in meaningful categories? Are items where users expect to find them?
+1. **Effectiveness, first-time use, and discoverability** Can users complete specific tasks? Where do they stumble or take a path different than you expect?
+2. **Naming** Do section/button labels make sense?
+3. **Organization** Is information grouped in meaningful categories? Are items where users expect to find them?
 
 <!-- slide: example -->
 
@@ -64,9 +64,9 @@ Example
 You’re in the market for a new vacuum cleaner and you’ve already read a few articles on features to look for and popular models. You’re considering getting one that works for both wet and dry cleaning and have heard good things about the Dyson V16 Piston.
 
 From Dyson.com, find the V16 Piston. Figure out: \
-Whether it works for wet and dry cleaning \
-Its base price \
-Exactly what attachments it comes with.
+Whether it works for wet and dry cleaning
+- Its base price
+- Exactly what attachments it comes with.
 
 <!-- slide: slide-11 -->
 
@@ -90,12 +90,12 @@ Usability Testing Stages
 Testing Stages
 
 <!-- text: body -->
-Prototype your design as best you can. \
-Determine design decisions you can test at current stage. \
-Script user testing tasks/questions and recruitment messaging. \
-Leave room on your script to take notes during testing. Save a template for other users. \
-Organize answers individually and summarize patterns as you go. \
-Compile a final analysis with suggestions.
+1. Prototype your design as best you can.
+2. Determine design decisions you can test at current stage.
+3. Script user testing tasks/questions and recruitment messaging.
+4. Leave room on your script to take notes during testing. Save a template for other users.
+  1. Organize answers individually and summarize patterns as you go.
+5. Compile a final analysis with suggestions.
 
 <!-- section: practical-tips -->
 # Practical Tips
@@ -117,29 +117,29 @@ Practical Tips
 During testing it’s important to:
 
 <!-- text: body -->
-Ask users to think aloud during the process and capture their thought process through a recording or notes. \
-Refrain from leading them. Do not tell them how to complete the task. If they cannot complete it, make note and simply move them forward to the next part of testing. \
-Capture ~5 users at least. Look for patterns, not single observations.
+- Ask users to think aloud during the process and capture their thought process through a recording or notes.
+- Refrain from leading them. Do not tell them how to complete the task. If they cannot complete it, make note and simply move them forward to the next part of testing.
+- Capture ~5 users at least. Look for patterns, not single observations.
 
 <!-- slide: its-better-to-have-some -->
 
 <!-- text: text-7 -->
-It’s better to have some informal testing when you can use it than it is to plan perfect testing that never gets done.
+1. It’s better to have some informal testing when you can use it than it is to plan perfect testing that never gets done.
 
 <!-- slide: if-you-use-a-budget -->
 
 <!-- text: text-8 -->
-If you use a budget for anything, use it to incentivize participation.
+1. If you use a budget for anything, use it to incentivize participation.
 
 <!-- slide: inperson-testing-is-fantastic-but -->
 
 <!-- text: text-9 -->
-In-person testing is fantastic, but video-conferencing can be practical.  Consider asking someone to screenshare for a test and record the call.
+1. In-person testing is fantastic, but video-conferencing can be practical.  Consider asking someone to screenshare for a test and record the call.
 
 <!-- slide: usertesting-can-feel-very-awkward -->
 
 <!-- text: text-10 -->
-User-testing can feel very awkward at first, but after the first few, you get used to it and the novel insights are worth it.
+1. User-testing can feel very awkward at first, but after the first few, you get used to it and the novel insights are worth it.
 
 <!-- section: continuous-improvement -->
 # Continuous  Improvement
