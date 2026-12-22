@@ -1,0 +1,2111 @@
+{
+  "markdownpoint": "1.0",
+  "type": "presentation",
+  "id": "ce0b3dfa-9d11-4d1e-a984-c45765e744f1",
+  "theme": "super-slides",
+  "transition": {
+    "type": "none"
+  },
+  "slides": {
+    "presenting-work": {
+      "layout": "blank-copy"
+    },
+    "pitching-graphic-design-work-is": {
+      "layout": "text-only-copy-3"
+    },
+    "basicshave-a-narrativetell-the-audience": {
+      "layout": "blank-copy-2"
+    },
+    "goalsestablish-confidence-in-your-workin": {
+      "layout": "text-only-copy-3"
+    },
+    "you-are-presenting-a-solution": {
+      "layout": "text-only-copy-3"
+    },
+    "when-presenting-your-work-at": {
+      "layout": "text-only-copy-3"
+    },
+    "displaydesign-how-you-show-your": {
+      "layout": "text-only-copy-3"
+    },
+    "collins": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "image-1",
+          "type": "image",
+          "frame": {
+            "x": 649,
+            "y": 81,
+            "width": 621,
+            "height": 918
+          },
+          "file": "media/img-d4d8871ffb.jpg",
+          "alt": "IMG_s9"
+        },
+        {
+          "id": "text-2",
+          "type": "text",
+          "frame": {
+            "x": 1826,
+            "y": 1039,
+            "width": 50
+          },
+          "text-style": "body",
+          "font-size": 18,
+          "font-weight": 400,
+          "auto-size": "height",
+          "padding-top": 0
+        }
+      ]
+    },
+    "slide-9": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "image-3",
+          "type": "image",
+          "frame": {
+            "x": 0,
+            "y": 0,
+            "width": 1920,
+            "height": 1080
+          },
+          "file": "media/img-b8bd19921c.jpg",
+          "alt": "IMG_s10"
+        }
+      ]
+    },
+    "fidelitywhere-are-you-at-in": {
+      "layout": "big-text-copy"
+    },
+    "pond5": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "image-4",
+          "type": "image",
+          "frame": {
+            "x": 161,
+            "y": 96,
+            "width": 1597,
+            "height": 892
+          },
+          "file": "media/img-1bf28c78b0.jpg",
+          "alt": "IMG_s12"
+        },
+        {
+          "id": "text-5",
+          "type": "text",
+          "frame": {
+            "x": 1828,
+            "y": 1039,
+            "width": 48
+          },
+          "text-style": "body",
+          "font-size": 18,
+          "font-weight": 400,
+          "auto-size": "height",
+          "padding-top": 0
+        }
+      ]
+    },
+    "headspace": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "text-6",
+          "type": "text",
+          "frame": {
+            "x": 1794,
+            "y": 1039,
+            "width": 82
+          },
+          "text-style": "body",
+          "font-size": 18,
+          "font-weight": 400,
+          "auto-size": "height",
+          "padding-top": 0
+        },
+        {
+          "id": "video-7",
+          "type": "video",
+          "frame": {
+            "x": 360,
+            "y": 93,
+            "width": 1200,
+            "height": 894
+          },
+          "file": "media/vid-434c921507.mp4",
+          "start-on": "slide"
+        }
+      ]
+    },
+    "slide-13": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "web-video-8",
+          "type": "web-video",
+          "url": "https://www.youtube.com/watch?v=iN6g2mr0p3Q",
+          "frame": {
+            "x": 0,
+            "y": 0,
+            "width": 1920,
+            "height": 1080
+          },
+          "start-on": "slide"
+        }
+      ]
+    },
+    "fidelity-will-also-determine-the": {
+      "layout": "text-only-copy-3"
+    },
+    "pond5-2": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "image-9",
+          "type": "image",
+          "frame": {
+            "x": 161,
+            "y": 96,
+            "width": 1597,
+            "height": 892
+          },
+          "file": "media/img-1bf28c78b0.jpg",
+          "alt": "IMG_s16"
+        },
+        {
+          "id": "text-10",
+          "type": "text",
+          "frame": {
+            "x": 1828,
+            "y": 1039,
+            "width": 48
+          },
+          "text-style": "body",
+          "font-size": 18,
+          "font-weight": 400,
+          "auto-size": "height",
+          "padding-top": 0
+        }
+      ]
+    },
+    "the-narrative-here-and-general": {
+      "layout": "text-only-copy-3"
+    },
+    "headspace-2": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "text-11",
+          "type": "text",
+          "frame": {
+            "x": 1794,
+            "y": 1039,
+            "width": 82
+          },
+          "text-style": "body",
+          "font-size": 18,
+          "font-weight": 400,
+          "auto-size": "height",
+          "padding-top": 0
+        },
+        {
+          "id": "video-12",
+          "type": "video",
+          "frame": {
+            "x": 360,
+            "y": 93,
+            "width": 1200,
+            "height": 894
+          },
+          "file": "media/vid-434c921507.mp4",
+          "start-on": "slide"
+        }
+      ]
+    },
+    "can-we-try-a-different": {
+      "layout": "text-only-copy-3"
+    },
+    "slide-19": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "web-video-13",
+          "type": "web-video",
+          "url": "https://www.youtube.com/watch?v=iN6g2mr0p3Q",
+          "frame": {
+            "x": 0,
+            "y": 0,
+            "width": 1920,
+            "height": 1080
+          },
+          "start-on": "slide"
+        }
+      ]
+    },
+    "i-have-suggestions-for-the": {
+      "layout": "text-only-copy-3"
+    },
+    "structure": {
+      "layout": "blank-copy",
+      "overrides": {
+        "body-3": {
+          "visible": false
+        }
+      }
+    },
+    "your-presentation-should-includean-openi": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "text-14",
+          "type": "text",
+          "frame": {
+            "x": 81,
+            "y": 70,
+            "width": 1747
+          },
+          "text-style": "body",
+          "font-size": 70,
+          "font-weight": 400,
+          "auto-size": "height",
+          "padding-top": 0
+        }
+      ]
+    },
+    "provide-an-overview-of-the": {
+      "layout": "text-only-copy-3"
+    },
+    "provide-a-framework-and-researchreframe": {
+      "layout": "text-only-copy-3"
+    },
+    "be-usercentric-in-your-discussion": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "text-15",
+          "type": "text",
+          "frame": {
+            "x": 81,
+            "y": 208,
+            "width": 1747
+          },
+          "text-style": "body",
+          "font-size": 70,
+          "font-weight": 400,
+          "auto-size": "height",
+          "padding-top": 0
+        }
+      ]
+    },
+    "dont-include-a-bunch-of": {
+      "layout": "text-only-copy-3"
+    },
+    "conclusions-with-next-stepswhat-do": {
+      "layout": "big-text-copy"
+    },
+    "example-structure": {
+      "layout": "blank-copy",
+      "overrides": {
+        "body-3": {
+          "visible": false
+        }
+      }
+    },
+    "hook": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "text-16",
+          "type": "text",
+          "frame": {
+            "x": 81,
+            "y": 507,
+            "width": 1747
+          },
+          "text-style": "body",
+          "font-size": 96,
+          "font-weight": 700,
+          "auto-size": "height",
+          "padding-top": 0
+        }
+      ]
+    },
+    "problem-framing-your-brief": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "text-17",
+          "type": "text",
+          "frame": {
+            "x": 81,
+            "y": 507,
+            "width": 1747
+          },
+          "text-style": "body",
+          "font-size": 96,
+          "font-weight": 700,
+          "auto-size": "height",
+          "padding-top": 0
+        }
+      ]
+    },
+    "research": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "text-18",
+          "type": "text",
+          "frame": {
+            "x": 81,
+            "y": 507,
+            "width": 1747
+          },
+          "text-style": "body",
+          "font-size": 96,
+          "font-weight": 700,
+          "auto-size": "height",
+          "padding-top": 0
+        }
+      ]
+    },
+    "reframing-the-problem": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "text-19",
+          "type": "text",
+          "frame": {
+            "x": 81,
+            "y": 507,
+            "width": 1747
+          },
+          "text-style": "body",
+          "font-size": 96,
+          "font-weight": 700,
+          "auto-size": "height",
+          "padding-top": 0
+        }
+      ]
+    },
+    "your-solution": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "text-20",
+          "type": "text",
+          "frame": {
+            "x": 81,
+            "y": 507,
+            "width": 1747
+          },
+          "text-style": "body",
+          "font-size": 96,
+          "font-weight": 700,
+          "auto-size": "height",
+          "padding-top": 0
+        }
+      ]
+    },
+    "conceptsolution": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "text-21",
+          "type": "text",
+          "frame": {
+            "x": 81,
+            "y": 507,
+            "width": 1747
+          },
+          "text-style": "body",
+          "font-size": 96,
+          "font-weight": 700,
+          "auto-size": "height",
+          "padding-top": 0
+        }
+      ]
+    },
+    "wrapping-up-next-steps": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "text-22",
+          "type": "text",
+          "frame": {
+            "x": 81,
+            "y": 507,
+            "width": 1747
+          },
+          "text-style": "body",
+          "font-size": 96,
+          "font-weight": 700,
+          "auto-size": "height",
+          "padding-top": 0
+        }
+      ]
+    },
+    "example": {
+      "layout": "blank-copy",
+      "overrides": {
+        "body-3": {
+          "visible": false
+        }
+      }
+    },
+    "slide-37": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "image-23",
+          "type": "image",
+          "frame": {
+            "x": 0,
+            "y": 0,
+            "width": 1920,
+            "height": 1080
+          },
+          "file": "media/export-26085-246.png",
+          "alt": "Video poster"
+        }
+      ]
+    },
+    "presentation-example-outline10-minute-ma": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "text-24",
+          "type": "text",
+          "frame": {
+            "x": 425,
+            "y": 53,
+            "width": 1071
+          },
+          "text-style": "body",
+          "font-size": 23.290136337280273,
+          "font-weight": 400,
+          "auto-size": "height",
+          "padding-top": 0
+        }
+      ]
+    },
+    "slide-39": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "image-25",
+          "type": "image",
+          "frame": {
+            "x": 743,
+            "y": 400,
+            "width": 47,
+            "height": 156
+          },
+          "file": "media/export-26085-41.png",
+          "alt": "Vector"
+        },
+        {
+          "id": "image-26",
+          "type": "image",
+          "frame": {
+            "x": 805,
+            "y": 400,
+            "width": 47,
+            "height": 156
+          },
+          "file": "media/export-26085-42.png",
+          "alt": "Vector"
+        },
+        {
+          "id": "image-27",
+          "type": "image",
+          "frame": {
+            "x": 882,
+            "y": 400,
+            "width": 155,
+            "height": 156
+          },
+          "file": "media/export-26085-43.png",
+          "alt": "Vector"
+        },
+        {
+          "id": "image-28",
+          "type": "image",
+          "frame": {
+            "x": 1069,
+            "y": 400,
+            "width": 109,
+            "height": 156
+          },
+          "file": "media/export-26085-44.png",
+          "alt": "Vector"
+        },
+        {
+          "id": "image-29",
+          "type": "image",
+          "frame": {
+            "x": 741,
+            "y": 578,
+            "width": 441,
+            "height": 67
+          },
+          "file": "media/export-26085-45.png",
+          "alt": "Vector"
+        },
+        {
+          "id": "image-30",
+          "type": "image",
+          "frame": {
+            "x": 822,
+            "y": 650,
+            "width": 270,
+            "height": 27
+          },
+          "file": "media/export-26085-46.png",
+          "alt": "Vector"
+        }
+      ]
+    },
+    "gage": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "shape-31",
+          "type": "shape",
+          "shape-type": "rectangle",
+          "frame": {
+            "x": 309,
+            "y": 159,
+            "width": 639,
+            "height": 763
+          },
+          "fill": "#FFFFFF"
+        },
+        {
+          "id": "image-32",
+          "type": "image",
+          "frame": {
+            "x": 338,
+            "y": 200,
+            "width": 566,
+            "height": 564
+          },
+          "file": "media/img-82cd45081c.jpg",
+          "alt": "image 3"
+        },
+        {
+          "id": "shape-33",
+          "type": "shape",
+          "shape-type": "rectangle",
+          "frame": {
+            "x": 972,
+            "y": 159,
+            "width": 639,
+            "height": 763
+          },
+          "fill": "#FFFFFF"
+        },
+        {
+          "id": "image-34",
+          "type": "image",
+          "frame": {
+            "x": 1001,
+            "y": 200,
+            "width": 566,
+            "height": 564
+          },
+          "file": "media/img-67a56e3386.jpg",
+          "alt": "image 3"
+        },
+        {
+          "id": "text-35",
+          "type": "text",
+          "frame": {
+            "x": 139,
+            "y": 343,
+            "width": 120
+          },
+          "text-style": "body",
+          "font-size": 45.389122009277344,
+          "font-weight": 700,
+          "auto-size": "height",
+          "padding-top": 0
+        },
+        {
+          "id": "text-36",
+          "type": "text",
+          "frame": {
+            "x": 1627,
+            "y": 496,
+            "width": 123
+          },
+          "text-style": "body",
+          "font-size": 45.389122009277344,
+          "font-weight": 700,
+          "auto-size": "height",
+          "padding-top": 0
+        },
+        {
+          "id": "image-37",
+          "type": "image",
+          "frame": {
+            "x": 263,
+            "y": 348,
+            "width": 264,
+            "height": 94
+          },
+          "file": "media/export-26085-56.png",
+          "alt": "Vector 1"
+        },
+        {
+          "id": "image-38",
+          "type": "image",
+          "frame": {
+            "x": 1323,
+            "y": 370,
+            "width": 375,
+            "height": 114
+          },
+          "file": "media/export-26085-57.png",
+          "alt": "Vector 2"
+        }
+      ]
+    },
+    "slide-41": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "image-39",
+          "type": "image",
+          "frame": {
+            "x": 470,
+            "y": 78,
+            "width": 979,
+            "height": 1002
+          },
+          "file": "media/img-d13142e1c8.jpg",
+          "alt": "image 2"
+        }
+      ]
+    },
+    "students-are-less-connected-to": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "text-40",
+          "type": "text",
+          "frame": {
+            "x": 80,
+            "y": 395,
+            "width": 1760
+          },
+          "text-style": "body",
+          "font-size": 96,
+          "font-weight": 700,
+          "auto-size": "height",
+          "padding-top": 0
+        },
+        {
+          "id": "text-41",
+          "type": "text",
+          "frame": {
+            "x": 862,
+            "y": 274,
+            "width": 196
+          },
+          "text-style": "body",
+          "font-size": 24,
+          "font-weight": 700,
+          "auto-size": "height",
+          "padding-top": 0
+        },
+        {
+          "id": "image-42",
+          "type": "image",
+          "frame": {
+            "x": 935,
+            "y": 237,
+            "width": 5,
+            "height": 18
+          },
+          "file": "media/export-26085-64.png",
+          "alt": "Vector"
+        },
+        {
+          "id": "image-43",
+          "type": "image",
+          "frame": {
+            "x": 942,
+            "y": 237,
+            "width": 5,
+            "height": 18
+          },
+          "file": "media/export-26085-65.png",
+          "alt": "Vector"
+        },
+        {
+          "id": "image-44",
+          "type": "image",
+          "frame": {
+            "x": 951,
+            "y": 237,
+            "width": 18,
+            "height": 18
+          },
+          "file": "media/export-26085-66.png",
+          "alt": "Vector"
+        },
+        {
+          "id": "image-45",
+          "type": "image",
+          "frame": {
+            "x": 973,
+            "y": 237,
+            "width": 13,
+            "height": 18
+          },
+          "file": "media/export-26085-67.png",
+          "alt": "Vector"
+        },
+        {
+          "id": "line-46",
+          "type": "line",
+          "start": {
+            "x": 1096,
+            "y": 283
+          },
+          "end": {
+            "x": 1617,
+            "y": 283
+          },
+          "stroke": "#FF0000",
+          "stroke-weight": 1
+        },
+        {
+          "id": "line-47",
+          "type": "line",
+          "start": {
+            "x": 303,
+            "y": 283
+          },
+          "end": {
+            "x": 820,
+            "y": 283
+          },
+          "stroke": "#FF0000",
+          "stroke-weight": 1
+        }
+      ]
+    },
+    "i-feel-like-i-have": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "shape-48",
+          "type": "shape",
+          "shape-type": "rectangle",
+          "frame": {
+            "x": 160,
+            "y": 381,
+            "width": 1601,
+            "height": 324
+          },
+          "fill": "#FF0000"
+        },
+        {
+          "id": "text-49",
+          "type": "text",
+          "frame": {
+            "x": 192,
+            "y": 413,
+            "width": 1537
+          },
+          "text-style": "body",
+          "font-size": 96,
+          "font-weight": 700,
+          "auto-size": "height",
+          "padding-top": 0
+        },
+        {
+          "id": "image-50",
+          "type": "image",
+          "frame": {
+            "x": 160,
+            "y": 288,
+            "width": 84,
+            "height": 64
+          },
+          "file": "media/export-26085-74.png",
+          "alt": "\u201c"
+        },
+        {
+          "id": "image-51",
+          "type": "image",
+          "frame": {
+            "x": 1677,
+            "y": 728,
+            "width": 84,
+            "height": 64
+          },
+          "file": "media/export-26085-75.png",
+          "alt": "\u201c"
+        },
+        {
+          "id": "image-52",
+          "type": "image",
+          "frame": {
+            "x": 1790,
+            "y": 27,
+            "width": 5,
+            "height": 18
+          },
+          "file": "media/export-26085-77.png",
+          "alt": "Vector"
+        },
+        {
+          "id": "image-53",
+          "type": "image",
+          "frame": {
+            "x": 1797,
+            "y": 27,
+            "width": 5,
+            "height": 18
+          },
+          "file": "media/export-26085-78.png",
+          "alt": "Vector"
+        },
+        {
+          "id": "image-54",
+          "type": "image",
+          "frame": {
+            "x": 1806,
+            "y": 27,
+            "width": 18,
+            "height": 18
+          },
+          "file": "media/export-26085-79.png",
+          "alt": "Vector"
+        },
+        {
+          "id": "image-55",
+          "type": "image",
+          "frame": {
+            "x": 1828,
+            "y": 27,
+            "width": 13,
+            "height": 18
+          },
+          "file": "media/export-26085-80.png",
+          "alt": "Vector"
+        },
+        {
+          "id": "text-56",
+          "type": "text",
+          "frame": {
+            "x": 1477,
+            "y": 27,
+            "width": 293
+          },
+          "text-style": "body",
+          "font-size": 24,
+          "font-weight": 700,
+          "auto-size": "height",
+          "padding-top": 0
+        },
+        {
+          "id": "line-57",
+          "type": "line",
+          "start": {
+            "x": 1477,
+            "y": 61
+          },
+          "end": {
+            "x": 1840,
+            "y": 61
+          },
+          "stroke": "#FF0000",
+          "stroke-weight": 2
+        }
+      ]
+    },
+    "research-findings": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "image-58",
+          "type": "image",
+          "frame": {
+            "x": 1790,
+            "y": 27,
+            "width": 5,
+            "height": 18
+          },
+          "file": "media/export-26085-85.png",
+          "alt": "Vector"
+        },
+        {
+          "id": "image-59",
+          "type": "image",
+          "frame": {
+            "x": 1797,
+            "y": 27,
+            "width": 5,
+            "height": 18
+          },
+          "file": "media/export-26085-86.png",
+          "alt": "Vector"
+        },
+        {
+          "id": "image-60",
+          "type": "image",
+          "frame": {
+            "x": 1806,
+            "y": 27,
+            "width": 18,
+            "height": 18
+          },
+          "file": "media/export-26085-87.png",
+          "alt": "Vector"
+        },
+        {
+          "id": "image-61",
+          "type": "image",
+          "frame": {
+            "x": 1828,
+            "y": 27,
+            "width": 13,
+            "height": 18
+          },
+          "file": "media/export-26085-88.png",
+          "alt": "Vector"
+        },
+        {
+          "id": "text-62",
+          "type": "text",
+          "frame": {
+            "x": 1477,
+            "y": 27,
+            "width": 293
+          },
+          "text-style": "body",
+          "font-size": 24,
+          "font-weight": 700,
+          "auto-size": "height",
+          "padding-top": 0
+        },
+        {
+          "id": "line-63",
+          "type": "line",
+          "start": {
+            "x": 1477,
+            "y": 61
+          },
+          "end": {
+            "x": 1840,
+            "y": 61
+          },
+          "stroke": "#FF0000",
+          "stroke-weight": 2
+        },
+        {
+          "id": "shape-64",
+          "type": "shape",
+          "shape-type": "rectangle",
+          "frame": {
+            "x": 80,
+            "y": 285,
+            "width": 542,
+            "height": 509
+          },
+          "fill": "#FF0000"
+        },
+        {
+          "id": "image-65",
+          "type": "image",
+          "frame": {
+            "x": -59,
+            "y": 203,
+            "width": 1008,
+            "height": 673
+          },
+          "file": "media/img-80e59b3148.jpg",
+          "alt": "image-from-rawpixel-id-3336792-jpeg 1"
+        },
+        {
+          "id": "image-66",
+          "type": "image",
+          "frame": {
+            "x": 599,
+            "y": 285,
+            "width": 680,
+            "height": 509
+          },
+          "file": "media/img-2e531660d3.jpg",
+          "alt": "da00dfbb-c824-44f5-b88a-7dce53392b6e 1"
+        },
+        {
+          "id": "image-67",
+          "type": "image",
+          "frame": {
+            "x": 1298,
+            "y": 285,
+            "width": 627,
+            "height": 561
+          },
+          "file": "media/img-3281ebcd36.jpg",
+          "alt": "0d7426e3-f444-4691-8053-cd163e694309 1"
+        }
+      ]
+    },
+    "students-may-need-help-transitioning": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "image-68",
+          "type": "image",
+          "frame": {
+            "x": 1790,
+            "y": 27,
+            "width": 5,
+            "height": 18
+          },
+          "file": "media/export-26085-99.png",
+          "alt": "Vector"
+        },
+        {
+          "id": "image-69",
+          "type": "image",
+          "frame": {
+            "x": 1797,
+            "y": 27,
+            "width": 5,
+            "height": 18
+          },
+          "file": "media/export-26085-100.png",
+          "alt": "Vector"
+        },
+        {
+          "id": "image-70",
+          "type": "image",
+          "frame": {
+            "x": 1806,
+            "y": 27,
+            "width": 18,
+            "height": 18
+          },
+          "file": "media/export-26085-101.png",
+          "alt": "Vector"
+        },
+        {
+          "id": "image-71",
+          "type": "image",
+          "frame": {
+            "x": 1828,
+            "y": 27,
+            "width": 13,
+            "height": 18
+          },
+          "file": "media/export-26085-102.png",
+          "alt": "Vector"
+        },
+        {
+          "id": "text-72",
+          "type": "text",
+          "frame": {
+            "x": 1477,
+            "y": 27,
+            "width": 293
+          },
+          "text-style": "body",
+          "font-size": 24,
+          "font-weight": 700,
+          "auto-size": "height",
+          "padding-top": 0
+        },
+        {
+          "id": "line-73",
+          "type": "line",
+          "start": {
+            "x": 1477,
+            "y": 61
+          },
+          "end": {
+            "x": 1840,
+            "y": 61
+          },
+          "stroke": "#FF0000",
+          "stroke-weight": 2
+        },
+        {
+          "id": "image-74",
+          "type": "image",
+          "frame": {
+            "x": 212,
+            "y": 80,
+            "width": 736,
+            "height": 920
+          },
+          "file": "media/img-5545153e8a.jpg",
+          "alt": "aigaksu_designdeadline 1"
+        },
+        {
+          "id": "text-75",
+          "type": "text",
+          "frame": {
+            "x": 972,
+            "y": 361,
+            "width": 868
+          },
+          "text-style": "body",
+          "font-size": 70,
+          "font-weight": 700,
+          "auto-size": "height",
+          "padding-top": 0
+        }
+      ]
+    },
+    "how-might-we-create-permission": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "text-76",
+          "type": "text",
+          "frame": {
+            "x": 80,
+            "y": 410,
+            "width": 1760
+          },
+          "text-style": "body",
+          "font-size": 96,
+          "font-weight": 700,
+          "auto-size": "height",
+          "padding-top": 0
+        },
+        {
+          "id": "text-77",
+          "type": "text",
+          "frame": {
+            "x": 757,
+            "y": 274,
+            "width": 406
+          },
+          "text-style": "body",
+          "font-size": 24,
+          "font-weight": 700,
+          "auto-size": "height",
+          "padding-top": 0
+        },
+        {
+          "id": "image-78",
+          "type": "image",
+          "frame": {
+            "x": 935,
+            "y": 237,
+            "width": 5,
+            "height": 18
+          },
+          "file": "media/export-26085-111.png",
+          "alt": "Vector"
+        },
+        {
+          "id": "image-79",
+          "type": "image",
+          "frame": {
+            "x": 942,
+            "y": 237,
+            "width": 5,
+            "height": 18
+          },
+          "file": "media/export-26085-112.png",
+          "alt": "Vector"
+        },
+        {
+          "id": "image-80",
+          "type": "image",
+          "frame": {
+            "x": 951,
+            "y": 237,
+            "width": 18,
+            "height": 18
+          },
+          "file": "media/export-26085-113.png",
+          "alt": "Vector"
+        },
+        {
+          "id": "image-81",
+          "type": "image",
+          "frame": {
+            "x": 973,
+            "y": 237,
+            "width": 13,
+            "height": 18
+          },
+          "file": "media/export-26085-114.png",
+          "alt": "Vector"
+        },
+        {
+          "id": "line-82",
+          "type": "line",
+          "start": {
+            "x": 1195,
+            "y": 283
+          },
+          "end": {
+            "x": 1617,
+            "y": 283
+          },
+          "stroke": "#FF0000",
+          "stroke-weight": 1
+        },
+        {
+          "id": "line-83",
+          "type": "line",
+          "start": {
+            "x": 303,
+            "y": 283
+          },
+          "end": {
+            "x": 725,
+            "y": 283
+          },
+          "stroke": "#FF0000",
+          "stroke-weight": 1
+        }
+      ]
+    },
+    "pause-play-is-a-film": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "text-84",
+          "type": "text",
+          "frame": {
+            "x": 80,
+            "y": 395,
+            "width": 1760
+          },
+          "text-style": "body",
+          "font-size": 96,
+          "font-weight": 300,
+          "auto-size": "height",
+          "padding-top": 0
+        },
+        {
+          "id": "text-85",
+          "type": "text",
+          "frame": {
+            "x": 876,
+            "y": 274,
+            "width": 169
+          },
+          "text-style": "body",
+          "font-size": 24,
+          "font-weight": 700,
+          "auto-size": "height",
+          "padding-top": 0
+        },
+        {
+          "id": "image-86",
+          "type": "image",
+          "frame": {
+            "x": 935,
+            "y": 237,
+            "width": 5,
+            "height": 18
+          },
+          "file": "media/export-26085-121.png",
+          "alt": "Vector"
+        },
+        {
+          "id": "image-87",
+          "type": "image",
+          "frame": {
+            "x": 942,
+            "y": 237,
+            "width": 5,
+            "height": 18
+          },
+          "file": "media/export-26085-122.png",
+          "alt": "Vector"
+        },
+        {
+          "id": "image-88",
+          "type": "image",
+          "frame": {
+            "x": 951,
+            "y": 237,
+            "width": 18,
+            "height": 18
+          },
+          "file": "media/export-26085-123.png",
+          "alt": "Vector"
+        },
+        {
+          "id": "image-89",
+          "type": "image",
+          "frame": {
+            "x": 973,
+            "y": 237,
+            "width": 13,
+            "height": 18
+          },
+          "file": "media/export-26085-124.png",
+          "alt": "Vector"
+        },
+        {
+          "id": "line-90",
+          "type": "line",
+          "start": {
+            "x": 1090,
+            "y": 283
+          },
+          "end": {
+            "x": 1617,
+            "y": 283
+          },
+          "stroke": "#FF0000",
+          "stroke-weight": 1
+        },
+        {
+          "id": "line-91",
+          "type": "line",
+          "start": {
+            "x": 303,
+            "y": 283
+          },
+          "end": {
+            "x": 835,
+            "y": 283
+          },
+          "stroke": "#FF0000",
+          "stroke-weight": 1
+        }
+      ]
+    },
+    "visual-research": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "image-92",
+          "type": "image",
+          "frame": {
+            "x": 80,
+            "y": 80,
+            "width": 803,
+            "height": 911
+          },
+          "file": "media/img-d48641bb54.jpg",
+          "alt": "Pauseplay.excalidraw 2"
+        },
+        {
+          "id": "image-93",
+          "type": "image",
+          "frame": {
+            "x": 968,
+            "y": 80,
+            "width": 648,
+            "height": 291
+          },
+          "file": "media/img-9360773fdb.jpg",
+          "alt": "Attach0 1"
+        },
+        {
+          "id": "image-94",
+          "type": "image",
+          "frame": {
+            "x": 1790,
+            "y": 27,
+            "width": 5,
+            "height": 18
+          },
+          "file": "media/export-26085-131.png",
+          "alt": "Vector"
+        },
+        {
+          "id": "image-95",
+          "type": "image",
+          "frame": {
+            "x": 1797,
+            "y": 27,
+            "width": 5,
+            "height": 18
+          },
+          "file": "media/export-26085-132.png",
+          "alt": "Vector"
+        },
+        {
+          "id": "image-96",
+          "type": "image",
+          "frame": {
+            "x": 1806,
+            "y": 27,
+            "width": 18,
+            "height": 18
+          },
+          "file": "media/export-26085-133.png",
+          "alt": "Vector"
+        },
+        {
+          "id": "image-97",
+          "type": "image",
+          "frame": {
+            "x": 1828,
+            "y": 27,
+            "width": 13,
+            "height": 18
+          },
+          "file": "media/export-26085-134.png",
+          "alt": "Vector"
+        },
+        {
+          "id": "text-98",
+          "type": "text",
+          "frame": {
+            "x": 1477,
+            "y": 27,
+            "width": 261
+          },
+          "text-style": "body",
+          "font-size": 24,
+          "font-weight": 700,
+          "auto-size": "height",
+          "padding-top": 0
+        },
+        {
+          "id": "line-99",
+          "type": "line",
+          "start": {
+            "x": 1477,
+            "y": 61
+          },
+          "end": {
+            "x": 1840,
+            "y": 61
+          },
+          "stroke": "#FF0000",
+          "stroke-weight": 2
+        },
+        {
+          "id": "image-100",
+          "type": "image",
+          "frame": {
+            "x": 1415,
+            "y": 398,
+            "width": 419,
+            "height": 593
+          },
+          "file": "media/img-66f343523a.jpg",
+          "alt": "IMG_20261112_110445 1"
+        },
+        {
+          "id": "image-101",
+          "type": "image",
+          "frame": {
+            "x": 966,
+            "y": 398,
+            "width": 424,
+            "height": 602
+          },
+          "file": "media/img-b5c50ada51.jpg",
+          "alt": "Attach0 (1) 1"
+        }
+      ]
+    },
+    "slide-49": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "image-102",
+          "type": "image",
+          "frame": {
+            "x": 743,
+            "y": 400,
+            "width": 47,
+            "height": 156
+          },
+          "file": "media/export-26085-141.png",
+          "alt": "Vector"
+        },
+        {
+          "id": "image-103",
+          "type": "image",
+          "frame": {
+            "x": 805,
+            "y": 400,
+            "width": 47,
+            "height": 156
+          },
+          "file": "media/export-26085-142.png",
+          "alt": "Vector"
+        },
+        {
+          "id": "image-104",
+          "type": "image",
+          "frame": {
+            "x": 882,
+            "y": 400,
+            "width": 155,
+            "height": 156
+          },
+          "file": "media/export-26085-143.png",
+          "alt": "Vector"
+        },
+        {
+          "id": "image-105",
+          "type": "image",
+          "frame": {
+            "x": 1069,
+            "y": 400,
+            "width": 109,
+            "height": 156
+          },
+          "file": "media/export-26085-144.png",
+          "alt": "Vector"
+        },
+        {
+          "id": "image-106",
+          "type": "image",
+          "frame": {
+            "x": 741,
+            "y": 578,
+            "width": 441,
+            "height": 67
+          },
+          "file": "media/export-26085-145.png",
+          "alt": "Vector"
+        },
+        {
+          "id": "image-107",
+          "type": "image",
+          "frame": {
+            "x": 822,
+            "y": 650,
+            "width": 270,
+            "height": 27
+          },
+          "file": "media/export-26085-146.png",
+          "alt": "Vector"
+        }
+      ]
+    },
+    "solution": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "image-108",
+          "type": "image",
+          "frame": {
+            "x": 155,
+            "y": 3,
+            "width": 1610,
+            "height": 1074
+          },
+          "file": "media/img-a4daf9f7d6.jpg",
+          "alt": "pauseplay-poster2 1"
+        },
+        {
+          "id": "image-109",
+          "type": "image",
+          "frame": {
+            "x": 1790,
+            "y": 27,
+            "width": 5,
+            "height": 18
+          },
+          "file": "media/export-26085-150.png",
+          "alt": "Vector"
+        },
+        {
+          "id": "image-110",
+          "type": "image",
+          "frame": {
+            "x": 1797,
+            "y": 27,
+            "width": 5,
+            "height": 18
+          },
+          "file": "media/export-26085-151.png",
+          "alt": "Vector"
+        },
+        {
+          "id": "image-111",
+          "type": "image",
+          "frame": {
+            "x": 1806,
+            "y": 27,
+            "width": 18,
+            "height": 18
+          },
+          "file": "media/export-26085-152.png",
+          "alt": "Vector"
+        },
+        {
+          "id": "image-112",
+          "type": "image",
+          "frame": {
+            "x": 1828,
+            "y": 27,
+            "width": 13,
+            "height": 18
+          },
+          "file": "media/export-26085-153.png",
+          "alt": "Vector"
+        },
+        {
+          "id": "text-113",
+          "type": "text",
+          "frame": {
+            "x": 1630,
+            "y": 27,
+            "width": 141
+          },
+          "text-style": "body",
+          "font-size": 24,
+          "font-weight": 700,
+          "auto-size": "height",
+          "padding-top": 0,
+          "color": "#000000"
+        },
+        {
+          "id": "line-114",
+          "type": "line",
+          "start": {
+            "x": 1630,
+            "y": 61
+          },
+          "end": {
+            "x": 1840,
+            "y": 61
+          },
+          "stroke": "#FF0000",
+          "stroke-weight": 2
+        }
+      ],
+      "background": {
+        "fill": "#DEDEDE"
+      }
+    },
+    "solution-2": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "image-115",
+          "type": "image",
+          "frame": {
+            "x": 164,
+            "y": 0,
+            "width": 1620,
+            "height": 1080
+          },
+          "file": "media/img-c2d75af76b.jpg",
+          "alt": "pauseplay-poster 1"
+        },
+        {
+          "id": "image-116",
+          "type": "image",
+          "frame": {
+            "x": 1790,
+            "y": 27,
+            "width": 5,
+            "height": 18
+          },
+          "file": "media/export-26085-159.png",
+          "alt": "Vector"
+        },
+        {
+          "id": "image-117",
+          "type": "image",
+          "frame": {
+            "x": 1797,
+            "y": 27,
+            "width": 5,
+            "height": 18
+          },
+          "file": "media/export-26085-160.png",
+          "alt": "Vector"
+        },
+        {
+          "id": "image-118",
+          "type": "image",
+          "frame": {
+            "x": 1806,
+            "y": 27,
+            "width": 18,
+            "height": 18
+          },
+          "file": "media/export-26085-161.png",
+          "alt": "Vector"
+        },
+        {
+          "id": "image-119",
+          "type": "image",
+          "frame": {
+            "x": 1828,
+            "y": 27,
+            "width": 13,
+            "height": 18
+          },
+          "file": "media/export-26085-162.png",
+          "alt": "Vector"
+        },
+        {
+          "id": "text-120",
+          "type": "text",
+          "frame": {
+            "x": 1630,
+            "y": 27,
+            "width": 141
+          },
+          "text-style": "body",
+          "font-size": 24,
+          "font-weight": 700,
+          "auto-size": "height",
+          "padding-top": 0,
+          "color": "#000000"
+        },
+        {
+          "id": "line-121",
+          "type": "line",
+          "start": {
+            "x": 1630,
+            "y": 61
+          },
+          "end": {
+            "x": 1840,
+            "y": 61
+          },
+          "stroke": "#FF0000",
+          "stroke-weight": 2
+        }
+      ],
+      "background": {
+        "fill": "#DEDEDE"
+      }
+    },
+    "solution-3": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "image-122",
+          "type": "image",
+          "frame": {
+            "x": -10,
+            "y": -3,
+            "width": 1939,
+            "height": 1084
+          },
+          "file": "media/img-2ad54c39e7.jpg",
+          "alt": "Free Laptop Mockup 1"
+        },
+        {
+          "id": "image-123",
+          "type": "image",
+          "frame": {
+            "x": 1790,
+            "y": 27,
+            "width": 5,
+            "height": 18
+          },
+          "file": "media/export-26085-168.png",
+          "alt": "Vector"
+        },
+        {
+          "id": "image-124",
+          "type": "image",
+          "frame": {
+            "x": 1797,
+            "y": 27,
+            "width": 5,
+            "height": 18
+          },
+          "file": "media/export-26085-169.png",
+          "alt": "Vector"
+        },
+        {
+          "id": "image-125",
+          "type": "image",
+          "frame": {
+            "x": 1806,
+            "y": 27,
+            "width": 18,
+            "height": 18
+          },
+          "file": "media/export-26085-170.png",
+          "alt": "Vector"
+        },
+        {
+          "id": "image-126",
+          "type": "image",
+          "frame": {
+            "x": 1828,
+            "y": 27,
+            "width": 13,
+            "height": 18
+          },
+          "file": "media/export-26085-171.png",
+          "alt": "Vector"
+        },
+        {
+          "id": "text-127",
+          "type": "text",
+          "frame": {
+            "x": 1630,
+            "y": 27,
+            "width": 141
+          },
+          "text-style": "body",
+          "font-size": 24,
+          "font-weight": 700,
+          "auto-size": "height",
+          "padding-top": 0
+        },
+        {
+          "id": "line-128",
+          "type": "line",
+          "start": {
+            "x": 1630,
+            "y": 61
+          },
+          "end": {
+            "x": 1840,
+            "y": 61
+          },
+          "stroke": "#FF0000",
+          "stroke-weight": 2
+        }
+      ],
+      "background": {
+        "fill": "#ECECEC"
+      }
+    },
+    "solution-4": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "image-129",
+          "type": "image",
+          "frame": {
+            "x": 688,
+            "y": 1,
+            "width": 1436,
+            "height": 1078
+          },
+          "file": "media/img-64db064028.jpg",
+          "alt": "phone_mockup 1"
+        },
+        {
+          "id": "shape-130",
+          "type": "shape",
+          "shape-type": "rectangle",
+          "frame": {
+            "x": 1224,
+            "y": 177,
+            "width": 360,
+            "height": 766
+          },
+          "fill": "#000000",
+          "corner-radius": 55
+        },
+        {
+          "id": "image-131",
+          "type": "image",
+          "frame": {
+            "x": 1224,
+            "y": 239,
+            "width": 360,
+            "height": 641
+          },
+          "file": "media/poster-6a9989bba2.png",
+          "alt": "master-motion-poster 1"
+        },
+        {
+          "id": "image-132",
+          "type": "image",
+          "frame": {
+            "x": -77,
+            "y": 1,
+            "width": 913,
+            "height": 1078
+          },
+          "file": "media/img-64db064028.jpg",
+          "alt": "phone_mockup 1"
+        },
+        {
+          "id": "shape-133",
+          "type": "shape",
+          "shape-type": "rectangle",
+          "frame": {
+            "x": 459,
+            "y": 177,
+            "width": 360,
+            "height": 766
+          },
+          "fill": "#FFFFFF",
+          "corner-radius": 55
+        },
+        {
+          "id": "image-134",
+          "type": "image",
+          "frame": {
+            "x": 459,
+            "y": 239,
+            "width": 360,
+            "height": 641
+          },
+          "file": "media/poster-3af891b185.jpg",
+          "alt": "master-motion-poster 1"
+        },
+        {
+          "id": "image-135",
+          "type": "image",
+          "frame": {
+            "x": 1790,
+            "y": 27,
+            "width": 5,
+            "height": 18
+          },
+          "file": "media/export-26085-184.png",
+          "alt": "Vector"
+        },
+        {
+          "id": "image-136",
+          "type": "image",
+          "frame": {
+            "x": 1797,
+            "y": 27,
+            "width": 5,
+            "height": 18
+          },
+          "file": "media/export-26085-185.png",
+          "alt": "Vector"
+        },
+        {
+          "id": "image-137",
+          "type": "image",
+          "frame": {
+            "x": 1806,
+            "y": 27,
+            "width": 18,
+            "height": 18
+          },
+          "file": "media/export-26085-186.png",
+          "alt": "Vector"
+        },
+        {
+          "id": "image-138",
+          "type": "image",
+          "frame": {
+            "x": 1828,
+            "y": 27,
+            "width": 13,
+            "height": 18
+          },
+          "file": "media/export-26085-187.png",
+          "alt": "Vector"
+        },
+        {
+          "id": "text-139",
+          "type": "text",
+          "frame": {
+            "x": 1630,
+            "y": 27,
+            "width": 141
+          },
+          "text-style": "body",
+          "font-size": 24,
+          "font-weight": 700,
+          "auto-size": "height",
+          "padding-top": 0,
+          "color": "#000000"
+        },
+        {
+          "id": "line-140",
+          "type": "line",
+          "start": {
+            "x": 1630,
+            "y": 61
+          },
+          "end": {
+            "x": 1840,
+            "y": 61
+          },
+          "stroke": "#FF0000",
+          "stroke-weight": 2
+        }
+      ],
+      "background": {
+        "fill": "#ECECEC"
+      }
+    },
+    "see-you-there": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "image-141",
+          "type": "image",
+          "frame": {
+            "x": 742,
+            "y": 462,
+            "width": 47,
+            "height": 156
+          },
+          "file": "media/export-26085-192.png",
+          "alt": "Vector"
+        },
+        {
+          "id": "image-142",
+          "type": "image",
+          "frame": {
+            "x": 804,
+            "y": 462,
+            "width": 47,
+            "height": 156
+          },
+          "file": "media/export-26085-193.png",
+          "alt": "Vector"
+        },
+        {
+          "id": "image-143",
+          "type": "image",
+          "frame": {
+            "x": 882,
+            "y": 462,
+            "width": 156,
+            "height": 156
+          },
+          "file": "media/export-26085-194.png",
+          "alt": "Vector"
+        },
+        {
+          "id": "image-144",
+          "type": "image",
+          "frame": {
+            "x": 1070,
+            "y": 462,
+            "width": 109,
+            "height": 156
+          },
+          "file": "media/export-26085-195.png",
+          "alt": "Vector"
+        },
+        {
+          "id": "text-145",
+          "type": "text",
+          "frame": {
+            "x": 832,
+            "y": 657,
+            "width": 256
+          },
+          "text-style": "body",
+          "font-size": 40,
+          "font-weight": 400,
+          "auto-size": "height",
+          "padding-top": 0
+        }
+      ]
+    }
+  }
+}

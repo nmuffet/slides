@@ -74,7 +74,7 @@
           },
           "file": "media/vid-f8d25fdd5f.mp4",
           "start-on": "slide",
-          "loop": true
+          "loop": "repeat"
         }
       ]
     },
@@ -224,7 +224,7 @@
           },
           "file": "media/vid-12e0476ff4.mp4",
           "start-on": "slide",
-          "loop": true
+          "loop": "repeat"
         },
         {
           "id": "text-12",
@@ -271,7 +271,7 @@
           },
           "file": "media/vid-d1fafd9d7e.mp4",
           "start-on": "slide",
-          "loop": true
+          "loop": "repeat"
         },
         {
           "id": "text-15",
@@ -318,7 +318,7 @@
           },
           "file": "media/vid-01bbeb66bc.mp4",
           "start-on": "slide",
-          "loop": true
+          "loop": "repeat"
         },
         {
           "id": "text-18",
@@ -365,7 +365,7 @@
           },
           "file": "media/vid-f8d25fdd5f.mp4",
           "start-on": "slide",
-          "loop": true
+          "loop": "repeat"
         },
         {
           "id": "text-21",
@@ -412,7 +412,7 @@
           },
           "file": "media/vid-ae5c51c130.mp4",
           "start-on": "slide",
-          "loop": true
+          "loop": "repeat"
         },
         {
           "id": "text-24",
@@ -459,7 +459,7 @@
           },
           "file": "media/vid-a071dca9da.mp4",
           "start-on": "slide",
-          "loop": true
+          "loop": "repeat"
         },
         {
           "id": "text-27",
@@ -506,7 +506,7 @@
           },
           "file": "media/vid-ef00ca3e3b.mp4",
           "start-on": "slide",
-          "loop": true
+          "loop": "repeat"
         },
         {
           "id": "text-30",
@@ -553,7 +553,7 @@
           },
           "file": "media/vid-50654b38b6.mp4",
           "start-on": "slide",
-          "loop": true
+          "loop": "repeat"
         },
         {
           "id": "text-33",
@@ -600,7 +600,7 @@
           },
           "file": "media/vid-97f5aab6db.mp4",
           "start-on": "slide",
-          "loop": true
+          "loop": "repeat"
         },
         {
           "id": "text-36",
@@ -664,7 +664,7 @@
           },
           "file": "media/vid-db61512221.mp4",
           "start-on": "slide",
-          "loop": true
+          "loop": "repeat"
         }
       ]
     },
@@ -751,7 +751,7 @@
           },
           "file": "media/vid-465ef2f561.mp4",
           "start-on": "slide",
-          "loop": true
+          "loop": "repeat"
         }
       ]
     },
@@ -1264,7 +1264,7 @@
           },
           "file": "media/vid-465ef2f561.mp4",
           "start-on": "slide",
-          "loop": true
+          "loop": "repeat"
         },
         {
           "id": "shape-82",

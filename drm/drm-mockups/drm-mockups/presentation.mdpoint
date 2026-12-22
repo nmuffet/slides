@@ -1,0 +1,1054 @@
+{
+  "markdownpoint": "1.0",
+  "type": "presentation",
+  "id": "b3d029f2-ed3f-4d27-aa28-e43ba8a9230b",
+  "theme": "super-slides",
+  "transition": {
+    "type": "none"
+  },
+  "slides": {
+    "slide-1": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "image-1",
+          "type": "image",
+          "frame": {
+            "x": -27,
+            "y": -90,
+            "width": 2033,
+            "height": 1356
+          },
+          "file": "media/img-f5e0397fdd.jpg",
+          "alt": "PPF-Billboard-Template-A 1"
+        }
+      ],
+      "background": {
+        "fill": "accent"
+      }
+    },
+    "slide-2": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "image-2",
+          "type": "image",
+          "frame": {
+            "x": -27,
+            "y": -90,
+            "width": 2033,
+            "height": 1356
+          },
+          "file": "media/img-f5e0397fdd.jpg",
+          "alt": "PPF-Billboard-Template-A 1"
+        },
+        {
+          "id": "image-3",
+          "type": "image",
+          "frame": {
+            "x": -27,
+            "y": -90,
+            "width": 2033,
+            "height": 1356
+          },
+          "file": "media/img-8228e4f532.jpg",
+          "alt": "PPF-Billboard-Template-A2 1"
+        }
+      ],
+      "background": {
+        "fill": "accent"
+      }
+    },
+    "mockups": {
+      "layout": "blank-copy"
+    },
+    "mockups-composite-your-design-into": {
+      "layout": "text-only-copy-3"
+    },
+    "slide-5": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "image-4",
+          "type": "image",
+          "frame": {
+            "x": 786,
+            "y": 40,
+            "width": 348,
+            "height": 1000
+          },
+          "file": "media/img-6c2b0cc54f.png",
+          "alt": "phone-screen-design 1"
+        }
+      ]
+    },
+    "slide-6": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "image-5",
+          "type": "image",
+          "frame": {
+            "x": 123,
+            "y": -2,
+            "width": 1674,
+            "height": 1084
+          },
+          "file": "media/img-546aa3756e.jpg",
+          "alt": "phone-screen-design-mockup 1"
+        }
+      ],
+      "background": {
+        "fill": "#C1CDC3"
+      }
+    },
+    "solution": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "image-6",
+          "type": "image",
+          "frame": {
+            "x": 155,
+            "y": 3,
+            "width": 1610,
+            "height": 1074
+          },
+          "file": "media/img-a4daf9f7d6.jpg",
+          "alt": "pauseplay-poster2 1"
+        },
+        {
+          "id": "image-7",
+          "type": "image",
+          "frame": {
+            "x": 1790,
+            "y": 27,
+            "width": 5,
+            "height": 18
+          },
+          "file": "media/export-22098-26.png",
+          "alt": "Vector"
+        },
+        {
+          "id": "image-8",
+          "type": "image",
+          "frame": {
+            "x": 1797,
+            "y": 27,
+            "width": 5,
+            "height": 18
+          },
+          "file": "media/export-22098-27.png",
+          "alt": "Vector"
+        },
+        {
+          "id": "image-9",
+          "type": "image",
+          "frame": {
+            "x": 1806,
+            "y": 27,
+            "width": 18,
+            "height": 18
+          },
+          "file": "media/export-22098-28.png",
+          "alt": "Vector"
+        },
+        {
+          "id": "image-10",
+          "type": "image",
+          "frame": {
+            "x": 1828,
+            "y": 27,
+            "width": 13,
+            "height": 18
+          },
+          "file": "media/export-22098-29.png",
+          "alt": "Vector"
+        },
+        {
+          "id": "text-11",
+          "type": "text",
+          "frame": {
+            "x": 1630,
+            "y": 27,
+            "width": 141
+          },
+          "text-style": "body",
+          "font-size": 24,
+          "font-weight": 700,
+          "auto-size": "height",
+          "padding-top": 0,
+          "color": "#000000"
+        },
+        {
+          "id": "line-12",
+          "type": "line",
+          "start": {
+            "x": 1630,
+            "y": 61
+          },
+          "end": {
+            "x": 1840,
+            "y": 61
+          },
+          "stroke": "#FF0000",
+          "stroke-weight": 2
+        }
+      ],
+      "background": {
+        "fill": "#DEDEDE"
+      }
+    },
+    "solution-2": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "image-13",
+          "type": "image",
+          "frame": {
+            "x": 164,
+            "y": 0,
+            "width": 1620,
+            "height": 1080
+          },
+          "file": "media/img-c2d75af76b.jpg",
+          "alt": "pauseplay-poster 1"
+        },
+        {
+          "id": "image-14",
+          "type": "image",
+          "frame": {
+            "x": 1790,
+            "y": 27,
+            "width": 5,
+            "height": 18
+          },
+          "file": "media/export-22098-35.png",
+          "alt": "Vector"
+        },
+        {
+          "id": "image-15",
+          "type": "image",
+          "frame": {
+            "x": 1797,
+            "y": 27,
+            "width": 5,
+            "height": 18
+          },
+          "file": "media/export-22098-36.png",
+          "alt": "Vector"
+        },
+        {
+          "id": "image-16",
+          "type": "image",
+          "frame": {
+            "x": 1806,
+            "y": 27,
+            "width": 18,
+            "height": 18
+          },
+          "file": "media/export-22098-37.png",
+          "alt": "Vector"
+        },
+        {
+          "id": "image-17",
+          "type": "image",
+          "frame": {
+            "x": 1828,
+            "y": 27,
+            "width": 13,
+            "height": 18
+          },
+          "file": "media/export-22098-38.png",
+          "alt": "Vector"
+        },
+        {
+          "id": "text-18",
+          "type": "text",
+          "frame": {
+            "x": 1630,
+            "y": 27,
+            "width": 141
+          },
+          "text-style": "body",
+          "font-size": 24,
+          "font-weight": 700,
+          "auto-size": "height",
+          "padding-top": 0,
+          "color": "#000000"
+        },
+        {
+          "id": "line-19",
+          "type": "line",
+          "start": {
+            "x": 1630,
+            "y": 61
+          },
+          "end": {
+            "x": 1840,
+            "y": 61
+          },
+          "stroke": "#FF0000",
+          "stroke-weight": 2
+        }
+      ],
+      "background": {
+        "fill": "#DEDEDE"
+      }
+    },
+    "solution-3": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "image-20",
+          "type": "image",
+          "frame": {
+            "x": -10,
+            "y": -3,
+            "width": 1939,
+            "height": 1084
+          },
+          "file": "media/img-2ad54c39e7.jpg",
+          "alt": "Free Laptop Mockup 1"
+        },
+        {
+          "id": "image-21",
+          "type": "image",
+          "frame": {
+            "x": 1790,
+            "y": 27,
+            "width": 5,
+            "height": 18
+          },
+          "file": "media/export-22098-44.png",
+          "alt": "Vector"
+        },
+        {
+          "id": "image-22",
+          "type": "image",
+          "frame": {
+            "x": 1797,
+            "y": 27,
+            "width": 5,
+            "height": 18
+          },
+          "file": "media/export-22098-45.png",
+          "alt": "Vector"
+        },
+        {
+          "id": "image-23",
+          "type": "image",
+          "frame": {
+            "x": 1806,
+            "y": 27,
+            "width": 18,
+            "height": 18
+          },
+          "file": "media/export-22098-46.png",
+          "alt": "Vector"
+        },
+        {
+          "id": "image-24",
+          "type": "image",
+          "frame": {
+            "x": 1828,
+            "y": 27,
+            "width": 13,
+            "height": 18
+          },
+          "file": "media/export-22098-47.png",
+          "alt": "Vector"
+        },
+        {
+          "id": "text-25",
+          "type": "text",
+          "frame": {
+            "x": 1630,
+            "y": 27,
+            "width": 141
+          },
+          "text-style": "body",
+          "font-size": 24,
+          "font-weight": 700,
+          "auto-size": "height",
+          "padding-top": 0
+        },
+        {
+          "id": "line-26",
+          "type": "line",
+          "start": {
+            "x": 1630,
+            "y": 61
+          },
+          "end": {
+            "x": 1840,
+            "y": 61
+          },
+          "stroke": "#FF0000",
+          "stroke-weight": 2
+        }
+      ],
+      "background": {
+        "fill": "#ECECEC"
+      }
+    },
+    "solution-4": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "image-27",
+          "type": "image",
+          "frame": {
+            "x": 688,
+            "y": 1,
+            "width": 1436,
+            "height": 1078
+          },
+          "file": "media/img-64db064028.jpg",
+          "alt": "phone_mockup 1"
+        },
+        {
+          "id": "shape-28",
+          "type": "shape",
+          "shape-type": "rectangle",
+          "frame": {
+            "x": 1224,
+            "y": 177,
+            "width": 360,
+            "height": 766
+          },
+          "fill": "#000000",
+          "corner-radius": 55
+        },
+        {
+          "id": "image-29",
+          "type": "image",
+          "frame": {
+            "x": 1224,
+            "y": 239,
+            "width": 360,
+            "height": 641
+          },
+          "file": "media/poster-6a9989bba2.png",
+          "alt": "master-motion-poster 1"
+        },
+        {
+          "id": "image-30",
+          "type": "image",
+          "frame": {
+            "x": -77,
+            "y": 1,
+            "width": 913,
+            "height": 1078
+          },
+          "file": "media/img-64db064028.jpg",
+          "alt": "phone_mockup 1"
+        },
+        {
+          "id": "shape-31",
+          "type": "shape",
+          "shape-type": "rectangle",
+          "frame": {
+            "x": 459,
+            "y": 177,
+            "width": 360,
+            "height": 766
+          },
+          "fill": "#FFFFFF",
+          "corner-radius": 55
+        },
+        {
+          "id": "image-32",
+          "type": "image",
+          "frame": {
+            "x": 459,
+            "y": 239,
+            "width": 360,
+            "height": 641
+          },
+          "file": "media/poster-3af891b185.jpg",
+          "alt": "master-motion-poster 1"
+        },
+        {
+          "id": "image-33",
+          "type": "image",
+          "frame": {
+            "x": 1790,
+            "y": 27,
+            "width": 5,
+            "height": 18
+          },
+          "file": "media/export-22098-60.png",
+          "alt": "Vector"
+        },
+        {
+          "id": "image-34",
+          "type": "image",
+          "frame": {
+            "x": 1797,
+            "y": 27,
+            "width": 5,
+            "height": 18
+          },
+          "file": "media/export-22098-61.png",
+          "alt": "Vector"
+        },
+        {
+          "id": "image-35",
+          "type": "image",
+          "frame": {
+            "x": 1806,
+            "y": 27,
+            "width": 18,
+            "height": 18
+          },
+          "file": "media/export-22098-62.png",
+          "alt": "Vector"
+        },
+        {
+          "id": "image-36",
+          "type": "image",
+          "frame": {
+            "x": 1828,
+            "y": 27,
+            "width": 13,
+            "height": 18
+          },
+          "file": "media/export-22098-63.png",
+          "alt": "Vector"
+        },
+        {
+          "id": "text-37",
+          "type": "text",
+          "frame": {
+            "x": 1630,
+            "y": 27,
+            "width": 141
+          },
+          "text-style": "body",
+          "font-size": 24,
+          "font-weight": 700,
+          "auto-size": "height",
+          "padding-top": 0,
+          "color": "#000000"
+        },
+        {
+          "id": "line-38",
+          "type": "line",
+          "start": {
+            "x": 1630,
+            "y": 61
+          },
+          "end": {
+            "x": 1840,
+            "y": 61
+          },
+          "stroke": "#FF0000",
+          "stroke-weight": 2
+        }
+      ],
+      "background": {
+        "fill": "#ECECEC"
+      }
+    },
+    "slide-11": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "image-39",
+          "type": "image",
+          "frame": {
+            "x": 186,
+            "y": 0,
+            "width": 1547,
+            "height": 1079
+          },
+          "file": "media/img-8e9c4d5637.jpg",
+          "alt": "image 5"
+        }
+      ],
+      "background": {
+        "fill": "#9B9DCD"
+      }
+    },
+    "slide-12": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "image-40",
+          "type": "image",
+          "frame": {
+            "x": 240,
+            "y": 0,
+            "width": 1440,
+            "height": 1080
+          },
+          "file": "media/img-ab859c3888.jpg",
+          "alt": "image 1"
+        }
+      ],
+      "background": {
+        "fill": "#FFFFFF"
+      }
+    },
+    "slide-13": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "image-41",
+          "type": "image",
+          "frame": {
+            "x": 136,
+            "y": 0,
+            "width": 1621,
+            "height": 1081
+          },
+          "file": "media/img-1afbe4f53a.jpg",
+          "alt": "image 4"
+        }
+      ],
+      "background": {
+        "fill": "#FFFFFF"
+      }
+    },
+    "slide-14": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "image-42",
+          "type": "image",
+          "frame": {
+            "x": 0,
+            "y": 0,
+            "width": 1920,
+            "height": 1080
+          },
+          "file": "media/img-3f206342c3.jpg",
+          "alt": "m10_LRI-Impact_draft4 1"
+        }
+      ]
+    },
+    "slide-15": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "image-43",
+          "type": "image",
+          "frame": {
+            "x": 6,
+            "y": 0,
+            "width": 1914,
+            "height": 1077
+          },
+          "file": "media/img-a6d0e53269.jpg",
+          "alt": "image 2"
+        }
+      ]
+    },
+    "slide-16": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "image-44",
+          "type": "image",
+          "frame": {
+            "x": 6,
+            "y": 0,
+            "width": 1914,
+            "height": 1077
+          },
+          "file": "media/img-9fd938b23c.jpg",
+          "alt": "image 3"
+        }
+      ]
+    },
+    "good-mockups": {
+      "layout": "blank-copy-2"
+    },
+    "bad-mockups": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "text-45",
+          "type": "text",
+          "frame": {
+            "x": 669,
+            "y": 506,
+            "width": 582
+          },
+          "text-style": "body",
+          "font-size": 96,
+          "font-weight": 700,
+          "auto-size": "height",
+          "padding-top": 0
+        }
+      ]
+    },
+    "slide-19": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "image-46",
+          "type": "image",
+          "frame": {
+            "x": 185,
+            "y": 297,
+            "width": 649,
+            "height": 486
+          },
+          "file": "media/img-0b440e457e.png",
+          "alt": "image 7"
+        },
+        {
+          "id": "image-47",
+          "type": "image",
+          "frame": {
+            "x": 970,
+            "y": 297,
+            "width": 738,
+            "height": 493
+          },
+          "file": "media/img-c5b5ff112e.png",
+          "alt": "image 8"
+        }
+      ]
+    },
+    "slide-20": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "image-48",
+          "type": "image",
+          "frame": {
+            "x": 185,
+            "y": 298,
+            "width": 647,
+            "height": 485
+          },
+          "file": "media/img-d48082fea2.jpg",
+          "alt": "image 9"
+        },
+        {
+          "id": "image-49",
+          "type": "image",
+          "frame": {
+            "x": 970,
+            "y": 297,
+            "width": 738,
+            "height": 493
+          },
+          "file": "media/img-7074c06a89.jpg",
+          "alt": "image 8"
+        }
+      ]
+    },
+    "slide-21": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "image-50",
+          "type": "image",
+          "frame": {
+            "x": 185,
+            "y": 298,
+            "width": 647,
+            "height": 485
+          },
+          "file": "media/img-502a52ccd9.png",
+          "alt": "image 9"
+        },
+        {
+          "id": "image-51",
+          "type": "image",
+          "frame": {
+            "x": 970,
+            "y": 297,
+            "width": 738,
+            "height": 493
+          },
+          "file": "media/img-037d14cd2c.jpg",
+          "alt": "image 8"
+        }
+      ]
+    },
+    "ai-mockups": {
+      "layout": "blank-copy",
+      "overrides": {
+        "body-3": {
+          "visible": false
+        }
+      }
+    },
+    "dedicated-mockup-tools-and-general": {
+      "layout": "text-only-copy-3"
+    },
+    "original-design-unsplash-photo": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "image-52",
+          "type": "image",
+          "frame": {
+            "x": 190,
+            "y": 17,
+            "width": 707,
+            "height": 1000
+          },
+          "file": "media/img-2f9adc66d0.jpg",
+          "alt": "tffmo-2 1"
+        },
+        {
+          "id": "image-53",
+          "type": "image",
+          "frame": {
+            "x": 979,
+            "y": 17,
+            "width": 750,
+            "height": 1000
+          },
+          "file": "media/img-0c04a05cb4.jpg",
+          "alt": "poster-context 1"
+        },
+        {
+          "id": "text-54",
+          "type": "text",
+          "frame": {
+            "x": 1490,
+            "y": 1039,
+            "width": 239
+          },
+          "text-style": "body",
+          "font-size": 18,
+          "font-weight": 400,
+          "auto-size": "height",
+          "padding-top": 0
+        }
+      ]
+    },
+    "slide-25": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "image-55",
+          "type": "image",
+          "frame": {
+            "x": 0,
+            "y": 71,
+            "width": 1920,
+            "height": 969
+          },
+          "file": "media/poster-24cca8a7d1.png",
+          "alt": "Kapture 2026-11-03 at 11.55.41 1"
+        }
+      ]
+    },
+    "gemini-output": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "image-56",
+          "type": "image",
+          "frame": {
+            "x": 585,
+            "y": 40,
+            "width": 750,
+            "height": 1000
+          },
+          "file": "media/img-919d242a06.jpg",
+          "alt": "image 6"
+        },
+        {
+          "id": "text-57",
+          "type": "text",
+          "frame": {
+            "x": 1490,
+            "y": 1039,
+            "width": 107
+          },
+          "text-style": "body",
+          "font-size": 18,
+          "font-weight": 400,
+          "auto-size": "height",
+          "padding-top": 0
+        }
+      ]
+    },
+    "photoshop-generative-expand": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "image-58",
+          "type": "image",
+          "frame": {
+            "x": 0,
+            "y": 0,
+            "width": 1920,
+            "height": 1080
+          },
+          "file": "media/img-1cbddd8dc4.jpg",
+          "alt": "generative-expand 1"
+        },
+        {
+          "id": "text-59",
+          "type": "text",
+          "frame": {
+            "x": 1663,
+            "y": 1039,
+            "width": 217
+          },
+          "text-style": "body",
+          "font-size": 18,
+          "font-weight": 400,
+          "auto-size": "height",
+          "padding-top": 0,
+          "color": "#111111"
+        }
+      ]
+    },
+    "lost-resolution-and-clarity-in": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "image-60",
+          "type": "image",
+          "frame": {
+            "x": -12,
+            "y": 0,
+            "width": 750,
+            "height": 1080
+          },
+          "file": "media/img-1cbddd8dc4.jpg",
+          "alt": "generative-expand 1"
+        },
+        {
+          "id": "text-61",
+          "type": "text",
+          "frame": {
+            "x": 1663,
+            "y": 1039,
+            "width": 217
+          },
+          "text-style": "body",
+          "font-size": 18,
+          "font-weight": 400,
+          "auto-size": "height",
+          "padding-top": 0,
+          "color": "#111111"
+        },
+        {
+          "id": "image-62",
+          "type": "image",
+          "frame": {
+            "x": 635,
+            "y": 379,
+            "width": 264,
+            "height": 58
+          },
+          "file": "media/export-22072-91.png",
+          "alt": "Arrow 1"
+        },
+        {
+          "id": "text-63",
+          "type": "text",
+          "frame": {
+            "x": 910,
+            "y": 391,
+            "width": 874
+          },
+          "text-style": "body",
+          "font-size": 48,
+          "font-weight": 400,
+          "auto-size": "height",
+          "padding-top": 0
+        }
+      ]
+    },
+    "what-are-the-ethical-implications": {
+      "layout": "big-text-copy"
+    },
+    "working-with-mockup-files": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "text-64",
+          "type": "text",
+          "frame": {
+            "x": 369,
+            "y": 507,
+            "width": 1182
+          },
+          "text-style": "body",
+          "font-size": 96,
+          "font-weight": 700,
+          "auto-size": "height",
+          "padding-top": 0
+        }
+      ]
+    },
+    "where-to-find-mockups": {
+      "layout": "blank-copy-2"
+    },
+    "mockups-demo": {
+      "layout": "blank-copy",
+      "overrides": {
+        "body-3": {
+          "visible": false
+        }
+      }
+    },
+    "slide-33": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "image-65",
+          "type": "image",
+          "frame": {
+            "x": 786,
+            "y": 40,
+            "width": 348,
+            "height": 1000
+          },
+          "file": "media/img-6c2b0cc54f.png",
+          "alt": "phone-screen-design 1"
+        }
+      ]
+    },
+    "slide-34": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "image-66",
+          "type": "image",
+          "frame": {
+            "x": 123,
+            "y": -2,
+            "width": 1674,
+            "height": 1084
+          },
+          "file": "media/img-546aa3756e.jpg",
+          "alt": "phone-screen-design-mockup 1"
+        }
+      ],
+      "background": {
+        "fill": "#C1CDC3"
+      }
+    },
+    "slide-35": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "image-67",
+          "type": "image",
+          "frame": {
+            "x": 0,
+            "y": 0,
+            "width": 1920,
+            "height": 1080
+          },
+          "file": "media/export-22076-10.png",
+          "alt": "Video poster"
+        }
+      ]
+    }
+  }
+}

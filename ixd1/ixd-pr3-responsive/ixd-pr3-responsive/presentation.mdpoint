@@ -8,10 +8,22 @@
   },
   "slides": {
     "responsive-site": {
-      "layout": "blank-copy"
+      "layout": "blank-copy",
+      "overrides": {
+        "title-2-copy-id-rc85nd": {
+          "font-weight": 400
+        }
+      }
     },
     "in-this-project-you-will": {
-      "layout": "text-only-copy-3"
+      "layout": "text-only-copy-3",
+      "overrides": {
+        "body": {
+          "frame": {
+            "y": 270.5
+          }
+        }
+      }
     },
     "slide-3": {
       "layout": "blank",
@@ -47,7 +59,7 @@
           },
           "file": "media/vid-20172138ee.mp4",
           "start-on": "slide",
-          "loop": true
+          "loop": "repeat"
         }
       ],
       "background": {

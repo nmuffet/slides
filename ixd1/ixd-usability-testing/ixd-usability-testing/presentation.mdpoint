@@ -1,7 +1,7 @@
 {
   "markdownpoint": "1.0",
   "type": "presentation",
-  "id": "5720004d-bcca-4e7d-a7dc-bf360cf0aebe",
+  "id": "9ffc4017-d9c5-4a41-a5d3-b20451b793dd",
   "theme": "super-slides",
   "transition": {
     "type": "none"
@@ -126,16 +126,16 @@
       "layout": "blank",
       "objects": [
         {
-          "id": "image-6",
-          "type": "image",
+          "id": "web-video-6",
+          "type": "web-video",
+          "url": "https://www.youtube.com/watch?v=nYCJTea1AUQ",
           "frame": {
             "x": 0,
             "y": 0,
             "width": 1920,
             "height": 1080
           },
-          "file": "media/export-16073-70.png",
-          "alt": "Video poster"
+          "start-on": "slide"
         }
       ]
     },

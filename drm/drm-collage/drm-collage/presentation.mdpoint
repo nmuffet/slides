@@ -1,0 +1,1022 @@
+{
+  "markdownpoint": "1.0",
+  "type": "presentation",
+  "id": "c257dc26-eec0-4f20-a7ac-130fe4fb5bd6",
+  "theme": "super-slides",
+  "transition": {
+    "type": "none"
+  },
+  "slides": {
+    "collage": {
+      "layout": "blank-copy"
+    },
+    "enter-presentation-mode-in-the": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "image-1",
+          "type": "image",
+          "frame": {
+            "x": 156,
+            "y": 360,
+            "width": 1608,
+            "height": 535
+          },
+          "file": "media/export-18090-11.png",
+          "alt": "Video poster"
+        },
+        {
+          "id": "text-2",
+          "type": "text",
+          "frame": {
+            "x": 235,
+            "y": 133,
+            "width": 1450
+          },
+          "text-style": "body",
+          "font-size": 96,
+          "font-weight": 700,
+          "auto-size": "height",
+          "padding-top": 0,
+          "align": "center"
+        }
+      ]
+    },
+    "collage-comes-from-a-french": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "text-3",
+          "type": "text",
+          "frame": {
+            "x": 35,
+            "y": 154,
+            "width": 799
+          },
+          "text-style": "body",
+          "font-size": 48,
+          "font-weight": 400,
+          "auto-size": "height",
+          "padding-top": 0
+        },
+        {
+          "id": "image-4",
+          "type": "image",
+          "frame": {
+            "x": 895,
+            "y": 0,
+            "width": 1025,
+            "height": 1080
+          },
+          "file": "media/img-8b302516ab.jpg",
+          "alt": "DRM_workshop_digital collage_Page_03 1"
+        }
+      ]
+    },
+    "lauren-jeffries": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "image-5",
+          "type": "image",
+          "frame": {
+            "x": 3,
+            "y": 0,
+            "width": 1917,
+            "height": 1077
+          },
+          "file": "media/poster-1a384c5919.jpg",
+          "alt": "Kapture 2026-10-29 at 09.38.29 1"
+        },
+        {
+          "id": "text-6",
+          "type": "text",
+          "frame": {
+            "x": 1140,
+            "y": 1040,
+            "width": 740
+          },
+          "text-style": "body",
+          "font-size": 18,
+          "font-weight": 400,
+          "auto-size": "height",
+          "padding-top": 0,
+          "align": "right"
+        }
+      ]
+    },
+    "slide-5": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "image-7",
+          "type": "image",
+          "frame": {
+            "x": 6,
+            "y": 0,
+            "width": 1920,
+            "height": 1080
+          },
+          "file": "media/img-17b5746561.jpg",
+          "alt": "DRM_workshop_digital collage_Page_02 1"
+        }
+      ]
+    },
+    "slide-6": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "image-8",
+          "type": "image",
+          "frame": {
+            "x": 0,
+            "y": 0,
+            "width": 1920,
+            "height": 1080
+          },
+          "file": "media/img-63c812b028.jpg",
+          "alt": "DRM_workshop_digital collage_Page_04 1"
+        }
+      ]
+    },
+    "advantages-of-collage": {
+      "layout": "blank-copy-2"
+    },
+    "advantages-of-collage-2": {
+      "layout": "blank-copy-2"
+    },
+    "printed-materials-social-media-merchandi": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "image-9",
+          "type": "image",
+          "frame": {
+            "x": 6,
+            "y": 312,
+            "width": 1920,
+            "height": 768
+          },
+          "file": "media/img-be3728964d.jpg",
+          "alt": "DRM_workshop_digital collage_Page_11 1"
+        },
+        {
+          "id": "text-10",
+          "type": "text",
+          "frame": {
+            "x": 104,
+            "y": 76,
+            "width": 1724
+          },
+          "text-style": "body",
+          "font-size": 48,
+          "font-weight": 400,
+          "auto-size": "height",
+          "padding-top": 0
+        }
+      ]
+    },
+    "one-of-my-favorite-uses": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "text-11",
+          "type": "text",
+          "frame": {
+            "x": 42,
+            "y": 210,
+            "width": 910
+          },
+          "text-style": "body",
+          "font-size": 48,
+          "font-weight": 400,
+          "auto-size": "height",
+          "padding-top": 0
+        },
+        {
+          "id": "image-12",
+          "type": "image",
+          "frame": {
+            "x": 1056,
+            "y": 0,
+            "width": 824,
+            "height": 1030
+          },
+          "file": "media/img-79ff7ac111.jpg",
+          "alt": "image 67"
+        },
+        {
+          "id": "text-13",
+          "type": "text",
+          "frame": {
+            "x": 1140,
+            "y": 1040,
+            "width": 740
+          },
+          "text-style": "body",
+          "font-size": 18,
+          "font-weight": 400,
+          "auto-size": "height",
+          "padding-top": 0,
+          "align": "right"
+        }
+      ]
+    },
+    "one-of-my-favorite-uses-2": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "text-14",
+          "type": "text",
+          "frame": {
+            "x": 42,
+            "y": 210,
+            "width": 910
+          },
+          "text-style": "body",
+          "font-size": 48,
+          "font-weight": 400,
+          "auto-size": "height",
+          "padding-top": 0
+        },
+        {
+          "id": "image-15",
+          "type": "image",
+          "frame": {
+            "x": 1086,
+            "y": 40,
+            "width": 794,
+            "height": 993
+          },
+          "file": "media/img-4d79be8d59.png",
+          "alt": "image 68"
+        },
+        {
+          "id": "text-16",
+          "type": "text",
+          "frame": {
+            "x": 1140,
+            "y": 1040,
+            "width": 740
+          },
+          "text-style": "body",
+          "font-size": 18,
+          "font-weight": 400,
+          "auto-size": "height",
+          "padding-top": 0,
+          "align": "right"
+        }
+      ]
+    },
+    "propublica": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "image-17",
+          "type": "image",
+          "frame": {
+            "x": 210,
+            "y": 40,
+            "width": 1499,
+            "height": 1000
+          },
+          "file": "media/img-3114cce1db.jpg",
+          "alt": "image 72"
+        },
+        {
+          "id": "text-18",
+          "type": "text",
+          "frame": {
+            "x": 1140,
+            "y": 1040,
+            "width": 740
+          },
+          "text-style": "body",
+          "font-size": 18,
+          "font-weight": 400,
+          "auto-size": "height",
+          "padding-top": 0,
+          "color": "#111111",
+          "align": "right"
+        }
+      ],
+      "background": {
+        "fill": "#FFFFFF"
+      }
+    },
+    "propublica-2": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "image-19",
+          "type": "image",
+          "frame": {
+            "x": 473,
+            "y": 40,
+            "width": 942,
+            "height": 1000
+          },
+          "file": "media/img-816657b1ad.jpg",
+          "alt": "image 69"
+        },
+        {
+          "id": "text-20",
+          "type": "text",
+          "frame": {
+            "x": 1140,
+            "y": 1040,
+            "width": 740
+          },
+          "text-style": "body",
+          "font-size": 18,
+          "font-weight": 400,
+          "auto-size": "height",
+          "padding-top": 0,
+          "color": "#111111",
+          "align": "right"
+        }
+      ],
+      "background": {
+        "fill": "#FFFFFF"
+      }
+    },
+    "the-atlantic": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "image-21",
+          "type": "image",
+          "frame": {
+            "x": 880,
+            "y": 40,
+            "width": 1000,
+            "height": 1000
+          },
+          "file": "media/img-a0953a17fe.jpg",
+          "alt": "image 73"
+        },
+        {
+          "id": "image-22",
+          "type": "image",
+          "frame": {
+            "x": 40,
+            "y": 40,
+            "width": 800,
+            "height": 1000
+          },
+          "file": "media/img-d1e014d451.jpg",
+          "alt": "image 74"
+        },
+        {
+          "id": "text-23",
+          "type": "text",
+          "frame": {
+            "x": 1140,
+            "y": 1040,
+            "width": 740
+          },
+          "text-style": "body",
+          "font-size": 18,
+          "font-weight": 400,
+          "auto-size": "height",
+          "padding-top": 0,
+          "color": "#111111",
+          "align": "right"
+        }
+      ],
+      "background": {
+        "fill": "#FFFFFF"
+      }
+    },
+    "slate": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "image-24",
+          "type": "image",
+          "frame": {
+            "x": 210,
+            "y": 40,
+            "width": 1499,
+            "height": 999
+          },
+          "file": "media/img-31eb7af62e.jpg",
+          "alt": "image 66"
+        },
+        {
+          "id": "text-25",
+          "type": "text",
+          "frame": {
+            "x": 1140,
+            "y": 1040,
+            "width": 740
+          },
+          "text-style": "body",
+          "font-size": 18,
+          "font-weight": 400,
+          "auto-size": "height",
+          "padding-top": 0,
+          "color": "#111111",
+          "align": "right"
+        }
+      ],
+      "background": {
+        "fill": "#FFFFFF"
+      }
+    },
+    "ny-times": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "image-26",
+          "type": "image",
+          "frame": {
+            "x": 454,
+            "y": 147,
+            "width": 532,
+            "height": 743
+          },
+          "file": "media/img-9a164b6d22.jpg",
+          "alt": "image 71"
+        },
+        {
+          "id": "image-27",
+          "type": "image",
+          "frame": {
+            "x": 1048,
+            "y": 147,
+            "width": 483,
+            "height": 739
+          },
+          "file": "media/img-16613da700.jpg",
+          "alt": "image 70"
+        },
+        {
+          "id": "text-28",
+          "type": "text",
+          "frame": {
+            "x": 1140,
+            "y": 1040,
+            "width": 740
+          },
+          "text-style": "body",
+          "font-size": 18,
+          "font-weight": 400,
+          "auto-size": "height",
+          "padding-top": 0,
+          "color": "#111111",
+          "align": "right"
+        }
+      ],
+      "background": {
+        "fill": "#FFFFFF"
+      }
+    },
+    "ny-times-2": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "image-29",
+          "type": "image",
+          "frame": {
+            "x": 40,
+            "y": 161,
+            "width": 1839,
+            "height": 879
+          },
+          "file": "media/img-8c10bc9f60.jpg",
+          "alt": "image 75"
+        },
+        {
+          "id": "text-30",
+          "type": "text",
+          "frame": {
+            "x": 1140,
+            "y": 1040,
+            "width": 740
+          },
+          "text-style": "body",
+          "font-size": 18,
+          "font-weight": 400,
+          "auto-size": "height",
+          "padding-top": 0,
+          "color": "#111111",
+          "align": "right"
+        }
+      ],
+      "background": {
+        "fill": "#FFFFFF"
+      }
+    },
+    "slide-18": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "image-31",
+          "type": "image",
+          "frame": {
+            "x": 229,
+            "y": 56,
+            "width": 1462,
+            "height": 969
+          },
+          "file": "media/img-4198fd7701.jpg",
+          "alt": "460915343130677744 1"
+        }
+      ],
+      "background": {
+        "fill": "#FFFFFF"
+      }
+    },
+    "kellen-mcallister-anna-ostroski-for": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "image-32",
+          "type": "image",
+          "frame": {
+            "x": 1025,
+            "y": 40,
+            "width": 800,
+            "height": 1000
+          },
+          "file": "media/img-c85f42bc14.jpg",
+          "alt": "image 76"
+        },
+        {
+          "id": "image-33",
+          "type": "image",
+          "frame": {
+            "x": 95,
+            "y": 40,
+            "width": 800,
+            "height": 1000
+          },
+          "file": "media/img-650f09db0a.jpg",
+          "alt": "image 77"
+        },
+        {
+          "id": "text-34",
+          "type": "text",
+          "frame": {
+            "x": 1086,
+            "y": 1040,
+            "width": 740
+          },
+          "text-style": "body",
+          "font-size": 18,
+          "font-weight": 400,
+          "auto-size": "height",
+          "padding-top": 0,
+          "color": "#111111",
+          "align": "right"
+        }
+      ],
+      "background": {
+        "fill": "#FFFFFF"
+      }
+    },
+    "collage-can-also-be-more": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "text-35",
+          "type": "text",
+          "frame": {
+            "x": 42,
+            "y": 210,
+            "width": 910
+          },
+          "text-style": "body",
+          "font-size": 48,
+          "font-weight": 400,
+          "auto-size": "height",
+          "padding-top": 0
+        },
+        {
+          "id": "image-36",
+          "type": "image",
+          "frame": {
+            "x": 510,
+            "y": 543,
+            "width": 344,
+            "height": 493
+          },
+          "file": "media/img-e6274baba8.jpg",
+          "alt": "460915343119803517 1"
+        },
+        {
+          "id": "image-37",
+          "type": "image",
+          "frame": {
+            "x": 42,
+            "y": 530,
+            "width": 358,
+            "height": 506
+          },
+          "file": "media/img-4335acbec6.jpg",
+          "alt": "460915343119803538 1"
+        },
+        {
+          "id": "image-38",
+          "type": "image",
+          "frame": {
+            "x": 1183,
+            "y": 40,
+            "width": 691,
+            "height": 996
+          },
+          "file": "media/img-d255701496.jpg",
+          "alt": "460915343119803505 1"
+        }
+      ]
+    },
+    "slide-21": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "image-39",
+          "type": "image",
+          "frame": {
+            "x": 156,
+            "y": 40,
+            "width": 660,
+            "height": 976
+          },
+          "file": "media/img-3ab091e40f.jpg",
+          "alt": "460915343119803565 1"
+        },
+        {
+          "id": "image-40",
+          "type": "image",
+          "frame": {
+            "x": 1090,
+            "y": 40,
+            "width": 674,
+            "height": 976
+          },
+          "file": "media/img-294411a716.jpg",
+          "alt": "460915343119803526 1"
+        }
+      ]
+    },
+    "david-carson": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "image-41",
+          "type": "image",
+          "frame": {
+            "x": 70,
+            "y": 128,
+            "width": 441,
+            "height": 762
+          },
+          "file": "media/img-d540287565.jpg",
+          "alt": "460915343119803544 1"
+        },
+        {
+          "id": "image-42",
+          "type": "image",
+          "frame": {
+            "x": 960,
+            "y": 540,
+            "width": 1,
+            "height": 1
+          },
+          "file": "media/img-272cc05961.gif",
+          "alt": "14_tumblr_ovkbl4yydp1vwzf97o1_1280-gif 2"
+        },
+        {
+          "id": "image-43",
+          "type": "image",
+          "frame": {
+            "x": 960,
+            "y": 540,
+            "width": 1,
+            "height": 1
+          },
+          "file": "media/img-272cc05961.gif",
+          "alt": "14_tumblr_ovkbl4yydp1vwzf97o1_1280-gif 3"
+        },
+        {
+          "id": "image-44",
+          "type": "image",
+          "frame": {
+            "x": 546,
+            "y": 124,
+            "width": 1303,
+            "height": 766
+          },
+          "file": "media/img-66f23afc07.png",
+          "alt": "image 78"
+        },
+        {
+          "id": "text-45",
+          "type": "text",
+          "frame": {
+            "x": 1086,
+            "y": 1040,
+            "width": 740
+          },
+          "text-style": "body",
+          "font-size": 18,
+          "font-weight": 400,
+          "auto-size": "height",
+          "padding-top": 0,
+          "align": "right"
+        }
+      ]
+    },
+    "tiffanie-lynette-sage": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "image-46",
+          "type": "image",
+          "frame": {
+            "x": 472,
+            "y": 47,
+            "width": 970,
+            "height": 993
+          },
+          "file": "media/img-7666a2f016.jpg",
+          "alt": "Lower res #1 2"
+        },
+        {
+          "id": "text-47",
+          "type": "text",
+          "frame": {
+            "x": 1086,
+            "y": 1040,
+            "width": 740
+          },
+          "text-style": "body",
+          "font-size": 18,
+          "font-weight": 400,
+          "auto-size": "height",
+          "padding-top": 0,
+          "align": "right"
+        }
+      ]
+    },
+    "tiffanie-lynette-sage-2": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "image-48",
+          "type": "image",
+          "frame": {
+            "x": 965,
+            "y": 40,
+            "width": 925,
+            "height": 936
+          },
+          "file": "media/img-89c08c8d82.jpg",
+          "alt": "Lower res #1 9"
+        },
+        {
+          "id": "text-49",
+          "type": "text",
+          "frame": {
+            "x": 1140,
+            "y": 1040,
+            "width": 740
+          },
+          "text-style": "body",
+          "font-size": 18,
+          "font-weight": 400,
+          "auto-size": "height",
+          "padding-top": 0,
+          "align": "right"
+        },
+        {
+          "id": "image-50",
+          "type": "image",
+          "frame": {
+            "x": 43,
+            "y": 41,
+            "width": 901,
+            "height": 935
+          },
+          "file": "media/img-880fb73032.jpg",
+          "alt": "Lower res #1 5"
+        }
+      ]
+    },
+    "tiffanie-lynette-sage-3": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "image-51",
+          "type": "image",
+          "frame": {
+            "x": 967,
+            "y": 40,
+            "width": 907,
+            "height": 907
+          },
+          "file": "media/img-2f94b7aaa7.jpg",
+          "alt": "Lower res #1 7"
+        },
+        {
+          "id": "image-52",
+          "type": "image",
+          "frame": {
+            "x": 40,
+            "y": 40,
+            "width": 907,
+            "height": 916
+          },
+          "file": "media/img-a6ba17911d.jpg",
+          "alt": "Lower res #1 8"
+        },
+        {
+          "id": "text-53",
+          "type": "text",
+          "frame": {
+            "x": 1140,
+            "y": 1040,
+            "width": 740
+          },
+          "text-style": "body",
+          "font-size": 18,
+          "font-weight": 400,
+          "auto-size": "height",
+          "padding-top": 0,
+          "align": "right"
+        }
+      ]
+    },
+    "tiffanie-lynette-sage-4": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "image-54",
+          "type": "image",
+          "frame": {
+            "x": 969,
+            "y": 40,
+            "width": 910,
+            "height": 904
+          },
+          "file": "media/img-74d76d1b23.jpg",
+          "alt": "Lower res #1 4"
+        },
+        {
+          "id": "image-55",
+          "type": "image",
+          "frame": {
+            "x": 40,
+            "y": 40,
+            "width": 908,
+            "height": 906
+          },
+          "file": "media/img-23b84942b4.jpg",
+          "alt": "Lower res #1 6"
+        },
+        {
+          "id": "text-56",
+          "type": "text",
+          "frame": {
+            "x": 1139,
+            "y": 1040,
+            "width": 740
+          },
+          "text-style": "body",
+          "font-size": 18,
+          "font-weight": 400,
+          "auto-size": "height",
+          "padding-top": 0,
+          "align": "right"
+        }
+      ]
+    },
+    "slide-27": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "image-57",
+          "type": "image",
+          "frame": {
+            "x": 949,
+            "y": 34,
+            "width": 928,
+            "height": 932
+          },
+          "file": "media/img-387aa7ca6a.jpg",
+          "alt": "Lower res #1 10"
+        },
+        {
+          "id": "image-58",
+          "type": "image",
+          "frame": {
+            "x": 23,
+            "y": 34,
+            "width": 926,
+            "height": 936
+          },
+          "file": "media/img-7c56cfe334.jpg",
+          "alt": "Lower res #1 1"
+        }
+      ]
+    },
+    "tiffanie-lynette-sage-5": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "image-59",
+          "type": "image",
+          "frame": {
+            "x": 972,
+            "y": 37,
+            "width": 904,
+            "height": 910
+          },
+          "file": "media/img-9aced193ef.png",
+          "alt": "Lower res #1 4"
+        },
+        {
+          "id": "image-60",
+          "type": "image",
+          "frame": {
+            "x": 40,
+            "y": 40,
+            "width": 908,
+            "height": 906
+          },
+          "file": "media/img-f509892924.png",
+          "alt": "Lower res #1 6"
+        },
+        {
+          "id": "text-61",
+          "type": "text",
+          "frame": {
+            "x": 1139,
+            "y": 1040,
+            "width": 740
+          },
+          "text-style": "body",
+          "font-size": 18,
+          "font-weight": 400,
+          "auto-size": "height",
+          "padding-top": 0,
+          "align": "right"
+        }
+      ]
+    },
+    "no-matter-how-complicated-andtimeconsumi": {
+      "layout": "text-only-copy-3"
+    },
+    "rememberhierarchycontrastspacial-interva": {
+      "layout": "blank-copy-2"
+    },
+    "determine-your-contentthis-will-drive": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "text-62",
+          "type": "text",
+          "frame": {
+            "x": 92,
+            "y": 105,
+            "width": 1737
+          },
+          "text-style": "body",
+          "font-size": 70,
+          "font-weight": 400,
+          "auto-size": "height",
+          "padding-top": 0
+        }
+      ]
+    },
+    "resources": {
+      "layout": "blank-copy-2"
+    },
+    "photoshop-demo": {
+      "layout": "blank-copy",
+      "overrides": {
+        "body-3": {
+          "visible": false
+        }
+      }
+    },
+    "slide-34": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "image-63",
+          "type": "image",
+          "frame": {
+            "x": 0,
+            "y": 0,
+            "width": 1920,
+            "height": 1080
+          },
+          "file": "media/export-18087-14.jpg",
+          "alt": "Video poster"
+        }
+      ]
+    }
+  }
+}

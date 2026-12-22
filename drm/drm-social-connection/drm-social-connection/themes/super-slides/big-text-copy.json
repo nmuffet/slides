@@ -1,0 +1,37 @@
+{
+  "markdownpoint": "1.0",
+  "type": "layout",
+  "name": "Question",
+  "objects": [
+    {
+      "id": "body",
+      "type": "text",
+      "placeholder": true,
+      "frame": {
+        "x": 242.71,
+        "y": 376,
+        "width": 1434.58
+      },
+      "text-style": "body",
+      "font-size": 70,
+      "auto-size": "height",
+      "padding-top": 0
+    },
+
+    {
+      "id": "image-id-ah0nyf",
+      "type": "image",
+      "file": "media/chat-dots (1).svg",
+      "frame": {
+        "x": 1765,
+        "y": 18,
+        "width": 59,
+        "height": 59
+      },
+      "color": "text"
+    }
+  ],
+  "text": {
+    "body": "**Content**"
+  }
+}
