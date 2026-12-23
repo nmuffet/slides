@@ -8,19 +8,52 @@
   },
   "slides": {
     "interaction-design-i": {
-      "layout": "blank-copy"
-    },
-    "take-out-a-piece-of": {
-      "layout": "text-only-copy-3"
-    },
-    "take-out-a-piece-of-2": {
-      "layout": "text-only-copy-3"
-    },
-    "take-out-a-piece-of-3": {
-      "layout": "text-only-copy-3"
+      "layout": "blank-copy",
+      "overrides": {
+        "title-2-copy-id-rc85nd": {
+          "font-weight": 400
+        }
+      }
     },
     "take-out-a-piece-of-4": {
-      "layout": "text-only-copy-3"
+      "layout": "text-only-copy-3",
+      "overrides": {
+        "body": {
+          "frame": {
+            "y": 134
+          }
+        }
+      }
+    },
+    "take-out-a-piece-of-4-copy-id-eq3qnh": {
+      "layout": "text-only-copy-3",
+      "overrides": {
+        "body": {
+          "frame": {
+            "y": 134
+          }
+        }
+      }
+    },
+    "take-out-a-piece-of-4-copy-id-rtufjz": {
+      "layout": "text-only-copy-3",
+      "overrides": {
+        "body": {
+          "frame": {
+            "y": 134
+          }
+        }
+      }
+    },
+    "take-out-a-piece-of-4-copy-id-zzjy7t": {
+      "layout": "text-only-copy-3",
+      "overrides": {
+        "body": {
+          "frame": {
+            "y": 134
+          }
+        }
+      }
     },
     "nick-muffetassistant-professornmuffetken": {
       "layout": "blank",
@@ -73,7 +106,7 @@
           "type": "text",
           "frame": {
             "x": 98,
-            "y": 477,
+            "y": 396.5,
             "width": 1724
           },
           "text-style": "body",
@@ -97,7 +130,14 @@
       ]
     },
     "dynamic-content-and-easily-updatedvery": {
-      "layout": "text-only-copy-3"
+      "layout": "text-only-copy-3",
+      "overrides": {
+        "body": {
+          "frame": {
+            "y": 306
+          }
+        }
+      }
     },
     "view-your-screen-time-data": {
       "layout": "blank",
@@ -140,7 +180,7 @@
           "type": "text",
           "frame": {
             "x": 98,
-            "y": 477,
+            "y": 396.5,
             "width": 1724
           },
           "text-style": "body",
@@ -235,7 +275,7 @@
           "type": "text",
           "frame": {
             "x": 61,
-            "y": 155,
+            "y": 143,
             "width": 399
           },
           "text-style": "body",
@@ -262,7 +302,7 @@
           "type": "text",
           "frame": {
             "x": 512,
-            "y": 155,
+            "y": 143,
             "width": 399
           },
           "text-style": "body",
@@ -289,7 +329,7 @@
           "type": "text",
           "frame": {
             "x": 963,
-            "y": 155,
+            "y": 143,
             "width": 422
           },
           "text-style": "body",
@@ -316,7 +356,7 @@
           "type": "text",
           "frame": {
             "x": 1437,
-            "y": 155,
+            "y": 143,
             "width": 417
           },
           "text-style": "body",
@@ -878,7 +918,14 @@
       ]
     },
     "what-to-expect": {
-      "layout": "blank-copy-2"
+      "layout": "blank-copy-2",
+      "overrides": {
+        "body": {
+          "frame": {
+            "y": 326
+          }
+        }
+      }
     },
     "this-class-will-use-specification": {
       "layout": "text-only-copy-3"
@@ -906,7 +953,7 @@
           "type": "text",
           "frame": {
             "x": 350,
-            "y": 509,
+            "y": 489,
             "width": 155
           },
           "text-style": "body",
@@ -981,7 +1028,7 @@
           "type": "text",
           "frame": {
             "x": 1415,
-            "y": 509,
+            "y": 489,
             "width": 120
           },
           "text-style": "body",
@@ -1155,7 +1202,7 @@
           "type": "text",
           "frame": {
             "x": 52,
-            "y": 310,
+            "y": 300,
             "width": 555
           },
           "text-style": "body",
@@ -1184,7 +1231,7 @@
           "type": "text",
           "frame": {
             "x": 631,
-            "y": 310,
+            "y": 300,
             "width": 1237
           },
           "text-style": "body",
@@ -1194,20 +1241,7 @@
           "padding-top": 0,
           "color": "#0D0D0D"
         },
-        {
-          "id": "shape-79",
-          "type": "shape",
-          "shape-type": "rectangle",
-          "frame": {
-            "x": 40,
-            "y": 388,
-            "width": 565,
-            "height": 112
-          },
-          "fill": "#FFFFFF",
-          "stroke": "#E4E4E7",
-          "stroke-weight": 1
-        },
+
         {
           "id": "text-80",
           "type": "text",
@@ -1222,20 +1256,7 @@
           "auto-size": "height",
           "padding-top": 0
         },
-        {
-          "id": "shape-81",
-          "type": "shape",
-          "shape-type": "rectangle",
-          "frame": {
-            "x": 605,
-            "y": 388,
-            "width": 1275,
-            "height": 112
-          },
-          "fill": "#FFFFFF",
-          "stroke": "#E4E4E7",
-          "stroke-weight": 1
-        },
+
         {
           "id": "text-82",
           "type": "text",
@@ -1264,20 +1285,7 @@
           "stroke": "#FFFFFF",
           "stroke-weight": 4
         },
-        {
-          "id": "shape-84",
-          "type": "shape",
-          "shape-type": "rectangle",
-          "frame": {
-            "x": 40,
-            "y": 564,
-            "width": 579,
-            "height": 112
-          },
-          "fill": "#FFFFFF",
-          "stroke": "#E4E4E7",
-          "stroke-weight": 1
-        },
+
         {
           "id": "text-85",
           "type": "text",
@@ -1356,9 +1364,9 @@
           "id": "text-90",
           "type": "text",
           "frame": {
-            "x": 821,
-            "y": 90,
-            "width": 307
+            "x": 797,
+            "y": 66,
+            "width": 355
           },
           "text-style": "body",
           "font-size": 96,
@@ -1403,6 +1411,17 @@
       "overrides": {
         "body-3": {
           "visible": false
+        },
+        "title-2": {
+          "frame": {
+            "y": 315
+          }
+        },
+        "title-2-copy-id-rc85nd": {
+          "frame": {
+            "y": 655.6
+          },
+          "font-weight": 400
         }
       }
     }

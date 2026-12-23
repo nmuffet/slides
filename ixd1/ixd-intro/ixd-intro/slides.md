@@ -17,25 +17,27 @@ VCD 33101
 <!-- text: title-2-copy-id-rc85nd -->
 *Introduction*
 
-<!-- slide: take-out-a-piece-of -->
+<!-- slide: take-out-a-piece-of-4 -->
 
 <!-- text: body -->
 1. Take out a piece of paper and a drawing utensil.
 
-<!-- slide: take-out-a-piece-of-2 -->
+<!-- slide: take-out-a-piece-of-4-copy-id-zzjy7t -->
 
 <!-- text: body -->
 1. Take out a piece of paper and a drawing utensil.
 2. Draw a duck (you have 60 seconds).
 
-<!-- slide: take-out-a-piece-of-3 -->
+<br>
+
+<!-- slide: take-out-a-piece-of-4-copy-id-rtufjz -->
 
 <!-- text: body -->
 1. Take out a piece of paper and a drawing utensil.
 2. Draw a duck (you have 60 seconds).
 3. Name your duck.
 
-<!-- slide: take-out-a-piece-of-4 -->
+<!-- slide: take-out-a-piece-of-4-copy-id-eq3qnh -->
 
 <!-- text: body -->
 1. Take out a piece of paper and a drawing utensil.
@@ -77,7 +79,7 @@ Discuss in groups. Share.
 <!-- text: text-6 -->
 View your screen time data on your phone. Take a look at the top three apps used today or this week. Discuss with your neighbors.
 
-Then, in Canvas under Week 1, join me in the  [[Day 1 Figjam](https://www.figma.com/board/cNNdDEBBfRghcT5yUK7fBE/Day-1?node-id=0-1&t=DnZFtky9Y2MIlBld-1)]{color=accent} document.
+Then, in Canvas under Week 1, join me in the  [Day 1 Figjam]{color=accent} document.
 
 <!-- text: text-7 -->
 **On iPhone:** Settings→Screen Time→See All Activity \
@@ -111,7 +113,7 @@ Type of Work
 % Growth
 
 <!-- text: text-18 -->
-# Current Pos.
+Current Pos.
 
 <!-- text: text-20 -->
 Median Pay
@@ -231,12 +233,13 @@ What to Expect
 - Projects (3)
 - Exercises (3–7ish)
 - Lectures & Demos (sorry, will try to keep short)
-- *Some* readings  If you want to be a real one, you should absolutely pick up the recommended books in the syllabus. Both are like $5 used. You will sound very smart and impress everyone. You will look very sophisticated reading them in public.
+- *Some* readings &#8232;
+  - *If you want to be a real one, you should absolutely pick up the recommended books in the syllabus. Both are like $5 used. You will sound very smart and impress everyone. You will look very sophisticated reading them in public.*
 
 <!-- slide: this-class-will-use-specification -->
 
 <!-- text: body -->
-This class will use *specification grading.*  Canvas *hates* this.
+This class will use *specification grading.* <br> Canvas *hates* this.
 
 <!-- slide: most-assignments-are-passfail -->
 

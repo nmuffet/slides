@@ -198,39 +198,41 @@
       "layout": "blank",
       "objects": [
         {
-          "id": "image-11",
-          "type": "image",
+          "id": "web-video-id-dhh9xq",
+          "type": "web-video",
+          "url": "https://www.youtube.com/watch?v=Cmenm1vSnfM",
           "frame": {
             "x": 0,
             "y": 0,
             "width": 1920,
             "height": 1080
           },
-          "file": "media/export-14224-25.png",
-          "alt": "Video poster"
+          "alt": "Design responsive layouts that work on every screen"
+        }
+      ],
+      "steps": [
+        {
+          "id": "web-video-id-dhh9xq-id-pxa28s",
+          "min-duration": 0.5,
+          "cues": {
+            "cue-id-gphtzc": {"time":0,"type":"play","object":"web-video-id-dhh9xq"}
+          }
         }
       ]
     },
     "use-a-grid": {
-      "layout": "blank-copy-2"
+      "layout": "blank-copy-2",
+      "overrides": {
+        "body": {
+          "frame": {
+            "y": 316
+          }
+        }
+      }
     },
     "use-a-grid-2": {
       "layout": "blank",
       "objects": [
-        {
-          "id": "text-12",
-          "type": "text",
-          "frame": {
-            "x": 98,
-            "y": 105,
-            "width": 1724
-          },
-          "text-style": "body",
-          "font-size": 96,
-          "font-weight": 700,
-          "auto-size": "height",
-          "padding-top": 0
-        },
         {
           "id": "shape-13",
           "type": "shape",
@@ -426,6 +428,20 @@
           "font-weight": 400,
           "auto-size": "height",
           "padding-top": 0
+        },
+
+        {
+          "id": "title-copy-id-xxhndb",
+          "type": "text",
+          "frame": {
+            "x": 96,
+            "y": 95.6,
+            "width": 1536
+          },
+          "text-style": "title",
+          "font-size": 56,
+          "tracking": -0.04,
+          "auto-size": "height"
         }
       ]
     },
@@ -1985,7 +2001,7 @@
           "frame": {
             "x": 1016,
             "y": 312,
-            "width": 73
+            "width": 103
           },
           "text-style": "body",
           "font-size": 40,
@@ -2011,11 +2027,11 @@
           "id": "line-143",
           "type": "line",
           "start": {
-            "x": 1028,
+            "x": 1030,
             "y": 543
           },
           "end": {
-            "x": 1080,
+            "x": 1082,
             "y": 595
           },
           "stroke": "#F90000",
@@ -2025,11 +2041,11 @@
           "id": "line-144",
           "type": "line",
           "start": {
-            "x": 1032,
+            "x": 1082,
             "y": 543
           },
           "end": {
-            "x": 1084,
+            "x": 1030,
             "y": 595
           },
           "stroke": "#F90000",
