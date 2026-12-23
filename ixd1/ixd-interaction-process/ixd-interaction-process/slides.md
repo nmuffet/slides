@@ -34,16 +34,16 @@ Buildable
 <!-- slide: in-our-class-well-follow -->
 
 <!-- text: body -->
-In our class, we’ll follow the method of **goal directed design.** We’ll talk more about finding these when we review research.
+In our class, we’ll follow the method of [**goal directed design.**]{color=accent} We’ll talk more about finding these when we review research.
 
 For today, keep in mind that interaction design is always about helping a user accomplish something.
 
 <!-- slide: goal-expected-end-conditiontask-intermed -->
 
 <!-- text: body -->
-**Goal** → Expected end condition
+[**Goal**]{color=accent} → Expected end condition
 
-**Task** → Intermediate steps to complete goals
+[**Task**]{color=accent} → Intermediate steps to complete goals
 
 <!-- slide: types-of-goals -->
 
@@ -51,9 +51,9 @@ For today, keep in mind that interaction design is always about helping a user a
 Types of Goals
 
 <!-- text: body -->
-- **Life goals** → Personal aspirations that go beyond the product being used.
-- **End goals** → What they want to accomplish in the short term—Why did they begin the task?
-- **Experience goals** → How people want to feel using something.
+- [**Life goals** ]{color=accent}→ Personal aspirations that go beyond the product being used.
+- [**End goals**]{color=accent} → What they want to accomplish in the short term—Why did they begin the task?
+- [**Experience goals**]{color=accent} → How people want to feel using something.
 
 <!-- slide: empathize -->
 
@@ -200,7 +200,7 @@ Style Tiles
 <!-- text: body -->
 **Prototype**
 
-**Style tiles** bridge the gap between moodboards and prototypes. It links visual language to actual components of a layout and includes **elements you’ve designed.**
+[==Style tiles==]{color=accent} bridge the gap between moodboards and prototypes. It links visual language to actual components of a layout and includes **elements you’ve designed.**
 
 They’re meant to be quick and make excellent early deliverables for clients before you get too far into your work. They don’t just have to be for interactive design.
 
@@ -212,8 +212,9 @@ Style Tiles
 <!-- text: body -->
 **Prototype**
 
-**Include what makes sense** \
-Typographic treatment
+**Include what makes sense** 
+
+- Typographic treatment
 - Colors
 - Descriptive adjectives
 - A few components (Buttons? Form fields? Cards?)
