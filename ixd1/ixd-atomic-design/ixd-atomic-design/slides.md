@@ -77,8 +77,9 @@ Sometimes the names change, and the lines between levels are blurry, but the con
 <!-- slide: design-systems-help-us-designfastermore -->
 
 <!-- text: body -->
-Design systems help us design: \
-Faster
+Design systems help us design: 
+
+- Faster
 - More consistently
 - With a team
 - Across disciplines
@@ -92,11 +93,12 @@ Faster
 <!-- slide: identify-reusable-pieces-of-designs -->
 
 <!-- text: body -->
-Identify reusable pieces of designs early instead of working to retrofit. \
-Sketch.
-1. Do rough digital iterations to define style.
-2. Create components.
-3. Build designs with components.
+Identify reusable pieces of designs early instead of working to retrofit. 
+
+1. Sketch.
+2. Do rough digital iterations to define style.
+3. Create components.
+4. Build designs with components.
 
 <!-- slide: can-you-identifyatomsmoleculesorganisms -->
 
@@ -123,9 +125,5 @@ Can you identify \
 atoms→molecules→organisms?
 
 <!-- slide: can-you-identifyatomsmoleculesorganisms-5 -->
-
-<!-- text: text-36 -->
-Can you identify \
-atoms→molecules→ organisms?
 
 <!-- slide: slide-23 -->

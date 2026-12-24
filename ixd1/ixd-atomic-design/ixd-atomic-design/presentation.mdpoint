@@ -389,7 +389,15 @@
       }
     },
     "design-systems-help-us-designfastermore": {
-      "layout": "text-only-copy-3"
+      "layout": "blank-copy-2",
+      "overrides": {
+        "body": {
+          "font-size": 40,
+          "tracking": 0
+        },
+
+        "title": null
+      }
     },
     "slide-14": {
       "layout": "blank",
@@ -405,18 +413,6 @@
           },
           "file": "media/img-097d905ec8.jpg",
           "alt": "image 36"
-        },
-        {
-          "id": "image-22",
-          "type": "image",
-          "frame": {
-            "x": 309,
-            "y": 655,
-            "width": 146,
-            "height": 70
-          },
-          "file": "media/export-16072-37.png",
-          "alt": "Line 1"
         }
       ]
     },
@@ -434,18 +430,6 @@
           },
           "file": "media/img-afe505fade.jpg",
           "alt": "image 36"
-        },
-        {
-          "id": "image-24",
-          "type": "image",
-          "frame": {
-            "x": 168,
-            "y": 350,
-            "width": 146,
-            "height": 70
-          },
-          "file": "media/export-16072-69.png",
-          "alt": "Line 1"
         }
       ]
     },
@@ -463,35 +447,14 @@
           },
           "file": "media/img-0a259be86c.jpg",
           "alt": "image 36"
-        },
-        {
-          "id": "image-26",
-          "type": "image",
-          "frame": {
-            "x": 366,
-            "y": 742,
-            "width": 146,
-            "height": 47
-          },
-          "file": "media/export-16072-73.png",
-          "alt": "Line 1"
-        },
-        {
-          "id": "image-27",
-          "type": "image",
-          "frame": {
-            "x": 441,
-            "y": 854,
-            "width": 146,
-            "height": 47
-          },
-          "file": "media/export-16072-75.png",
-          "alt": "Line 2"
         }
       ]
     },
     "identify-reusable-pieces-of-designs": {
-      "layout": "text-only-copy-3"
+      "layout": "blank-copy-2",
+      "overrides": {
+        "title": null
+      }
     },
     "can-you-identifyatomsmoleculesorganisms": {
       "layout": "blank",
@@ -500,9 +463,9 @@
           "id": "text-28",
           "type": "text",
           "frame": {
-            "x": 40,
+            "x": 96,
             "y": 439,
-            "width": 1026
+            "width": 1140
           },
           "text-style": "body",
           "font-size": 70,
@@ -543,7 +506,7 @@
           "id": "text-31",
           "type": "text",
           "frame": {
-            "x": 40,
+            "x": 96,
             "y": 439,
             "width": 1026
           },
@@ -562,7 +525,7 @@
           "id": "text-32",
           "type": "text",
           "frame": {
-            "x": 40,
+            "x": 99,
             "y": 439,
             "width": 1026
           },
@@ -576,11 +539,12 @@
           "id": "image-33",
           "type": "image",
           "frame": {
-            "x": 1054,
+            "x": 1126.96,
             "y": 0,
-            "width": 866,
+            "width": 793.04,
             "height": 1081
           },
+          "crop": {"scale":1.00072,"focal-point":{"x":0.542125,"y":0.5}},
           "file": "media/img-40a91661d3.jpg",
           "alt": "image 37"
         }
@@ -593,7 +557,7 @@
           "id": "text-34",
           "type": "text",
           "frame": {
-            "x": 40,
+            "x": 99,
             "y": 439,
             "width": 1026
           },
@@ -607,10 +571,10 @@
           "id": "image-35",
           "type": "image",
           "frame": {
-            "x": 1084,
+            "x": 1125,
             "y": 0,
-            "width": 836,
-            "height": 1040
+            "width": 856,
+            "height": 1076
           },
           "file": "media/img-ddaec4576d.jpg",
           "alt": "image 39"
@@ -621,25 +585,11 @@
       "layout": "blank",
       "objects": [
         {
-          "id": "text-36",
-          "type": "text",
-          "frame": {
-            "x": 40,
-            "y": 439,
-            "width": 1026
-          },
-          "text-style": "body",
-          "font-size": 70,
-          "font-weight": 400,
-          "auto-size": "height",
-          "padding-top": 0
-        },
-        {
           "id": "image-37",
           "type": "image",
           "frame": {
-            "x": 855,
-            "y": 15,
+            "x": 409.5,
+            "y": 14,
             "width": 1065,
             "height": 1066
           },
