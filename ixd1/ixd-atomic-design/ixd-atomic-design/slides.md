@@ -125,5 +125,3 @@ Can you identify \
 atoms→molecules→organisms?
 
 <!-- slide: can-you-identifyatomsmoleculesorganisms-5 -->
-
-<!-- slide: slide-23 -->

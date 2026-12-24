@@ -597,26 +597,6 @@
           "alt": "image 37"
         }
       ]
-    },
-    "slide-23": {
-      "layout": "blank",
-      "objects": [
-        {
-          "id": "image-38",
-          "type": "image",
-          "frame": {
-            "x": 0,
-            "y": 0,
-            "width": 1920,
-            "height": 1006
-          },
-          "file": "media/img-248a174e74.jpg",
-          "alt": "image 38"
-        }
-      ],
-      "background": {
-        "fill": "#F5F5F5"
-      }
     }
   }
 }
