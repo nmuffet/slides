@@ -8,7 +8,22 @@
   },
   "slides": {
     "atomic-design": {
-      "layout": "blank-copy"
+      "layout": "blank-copy",
+      "overrides": {
+        "body-3": {
+          "frame": {
+            "y": 446
+          }
+        },
+
+        "title-2": {
+          "frame": {
+            "y": 491.5
+          }
+        },
+
+        "title-2-copy-id-rc85nd": null
+      }
     },
     "original-concept-examples-here-by": {
       "layout": "blank",
@@ -29,14 +44,13 @@
           "id": "text-2",
           "type": "text",
           "frame": {
-            "x": 1530,
-            "y": 1040,
-            "width": 350
+            "x": 1880,
+            "y": 1040
           },
           "text-style": "body",
           "font-size": 18,
           "font-weight": 400,
-          "auto-size": "height",
+          "auto-size": "both",
           "padding-top": 0,
           "color": "#111111",
           "align": "right"
@@ -65,14 +79,13 @@
           "id": "text-4",
           "type": "text",
           "frame": {
-            "x": 1530,
-            "y": 1040,
-            "width": 350
+            "x": 1880,
+            "y": 1040
           },
           "text-style": "body",
           "font-size": 18,
           "font-weight": 400,
-          "auto-size": "height",
+          "auto-size": "both",
           "padding-top": 0,
           "color": "#111111",
           "align": "right"
@@ -101,14 +114,13 @@
           "id": "text-6",
           "type": "text",
           "frame": {
-            "x": 1530,
-            "y": 1040,
-            "width": 350
+            "x": 1880,
+            "y": 1040
           },
           "text-style": "body",
           "font-size": 18,
           "font-weight": 400,
-          "auto-size": "height",
+          "auto-size": "both",
           "padding-top": 0,
           "color": "#111111",
           "align": "right"
@@ -137,14 +149,13 @@
           "id": "text-8",
           "type": "text",
           "frame": {
-            "x": 1530,
-            "y": 1040,
-            "width": 350
+            "x": 1880,
+            "y": 1040
           },
           "text-style": "body",
           "font-size": 18,
           "font-weight": 400,
-          "auto-size": "height",
+          "auto-size": "both",
           "padding-top": 0,
           "color": "#111111",
           "align": "right"
@@ -173,14 +184,13 @@
           "id": "text-10",
           "type": "text",
           "frame": {
-            "x": 1530,
-            "y": 1040,
-            "width": 350
+            "x": 1880,
+            "y": 1040
           },
           "text-style": "body",
           "font-size": 18,
           "font-weight": 400,
-          "auto-size": "height",
+          "auto-size": "both",
           "padding-top": 0,
           "color": "#111111",
           "align": "right"
@@ -209,14 +219,13 @@
           "id": "text-12",
           "type": "text",
           "frame": {
-            "x": 1530,
-            "y": 1040,
-            "width": 350
+            "x": 1880,
+            "y": 1040
           },
           "text-style": "body",
           "font-size": 18,
           "font-weight": 400,
-          "auto-size": "height",
+          "auto-size": "both",
           "padding-top": 0,
           "color": "#111111",
           "align": "right"
@@ -245,14 +254,13 @@
           "id": "text-14",
           "type": "text",
           "frame": {
-            "x": 1530,
-            "y": 1040,
-            "width": 350
+            "x": 1880,
+            "y": 1040
           },
           "text-style": "body",
           "font-size": 18,
           "font-weight": 400,
-          "auto-size": "height",
+          "auto-size": "both",
           "padding-top": 0,
           "color": "#111111",
           "align": "right"
@@ -281,14 +289,13 @@
           "id": "text-16",
           "type": "text",
           "frame": {
-            "x": 1530,
-            "y": 1040,
-            "width": 350
+            "x": 1880,
+            "y": 1040
           },
           "text-style": "body",
           "font-size": 18,
           "font-weight": 400,
-          "auto-size": "height",
+          "auto-size": "both",
           "padding-top": 0,
           "color": "#111111",
           "align": "right"
@@ -317,14 +324,13 @@
           "id": "text-18",
           "type": "text",
           "frame": {
-            "x": 1530,
-            "y": 1040,
-            "width": 350
+            "x": 1880,
+            "y": 1040
           },
           "text-style": "body",
           "font-size": 18,
           "font-weight": 400,
-          "auto-size": "height",
+          "auto-size": "both",
           "padding-top": 0,
           "color": "#111111",
           "align": "right"
@@ -353,14 +359,13 @@
           "id": "text-20",
           "type": "text",
           "frame": {
-            "x": 1530,
-            "y": 1040,
-            "width": 350
+            "x": 1880,
+            "y": 1040
           },
           "text-style": "body",
           "font-size": 18,
           "font-weight": 400,
-          "auto-size": "height",
+          "auto-size": "both",
           "padding-top": 0,
           "color": "#111111",
           "align": "right"
@@ -371,7 +376,17 @@
       }
     },
     "when-merged-with-development-and": {
-      "layout": "text-only-copy-3"
+      "layout": "text-only-copy-3",
+      "overrides": {
+        "body": {
+          "frame": {
+            "x": 537.3,
+            "width": 845.4
+          },
+          "font-size": 40,
+          "tracking": 0
+        }
+      }
     },
     "design-systems-help-us-designfastermore": {
       "layout": "text-only-copy-3"

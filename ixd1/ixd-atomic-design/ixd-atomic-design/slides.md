@@ -12,7 +12,7 @@ id: bace1f0e-8518-48f9-9eae-b8569a12e310
 Atomic Design
 
 <!-- text: body-3 -->
-Interaction Design I
+Interaction Design
 
 <!-- text: title-2-copy-id-rc85nd -->
 
