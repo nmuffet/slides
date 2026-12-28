@@ -170,6 +170,11 @@ The top example here prioritizes density of information. The bottom example prio
 
 Your values are what you should critique your design against.
 
+<!-- slide: id-pdtxs4 -->
+
+<!-- text: text-id-iv60wv -->
+These two pages share the same *==functional==* pattern (article organization) but have quite different *==aesthetic==* patterns. Where do their values differ?
+
 <!-- slide: identify-reusable-pieces-of-designs -->
 
 <!-- text: body -->
