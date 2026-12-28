@@ -215,7 +215,13 @@ Patterns by volume.
 <!-- text: body-copy-id-e6ynva -->
 Explore other design systems
 
+<!-- notes -->
+https://designsystemsrepo.com/design-systems/
+
 <!-- slide: id-reid4m -->
 
 <!-- text: body-copy-id-e6ynva -->
 Explore other design systems
+
+<!-- notes -->
+https://www.designsystems.com/open-design-systems/
