@@ -209,34 +209,3 @@ Patterns by function.
 
 <!-- text: body-copy-id-km26z6 -->
 Patterns by volume.
-
-<!-- section: section-id-xm5xx4 -->
-# EX1
-
-<!-- slide: atomic-design-copy-id-caq7ue -->
-
-<!-- text: title-2 -->
-Exercise 1
-
-<!-- slide: id-eqm8tv -->
-
-<!-- text: body -->
-As a precursor to Project 1, you will form groups to research a specific service or industry
-
-<!-- slide: id-xbm2jj -->
-
-<!-- text: title -->
-Project 1: Design Systems for Product Design
-
-<!-- text: body -->
-Your group can select the focus of your project. You may create a new company or choose to redesign an existing organization, but you must choose from these industries/services.
-
-<!-- text: body-copy-id-h0s6af -->
-- Healthcare
-- Financial (Bank/Investment/Wealth Management)
-- Insurance
-- Manufacturing (Auto, Appliance, etc.)
-- Tech (Multi-Product/Multi-Modal)
-- Engineering
-- eCommerce
-- Experience  (Museum, Zoo, Exhibition Spaces, etc.)

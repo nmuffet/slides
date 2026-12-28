@@ -25,22 +25,6 @@
         "title-2-copy-id-rc85nd": null
       }
     },
-    "atomic-design-copy-id-caq7ue": {
-      "layout": "blank-copy",
-      "background": {"fill":"background"},
-      "overrides": {
-        "body-3": null,
-
-        "title-2": {
-          "frame": {
-            "y": 445.6
-          },
-          "color": "text"
-        },
-
-        "title-2-copy-id-rc85nd": null
-      }
-    },
     "atomic-design-copy-id-t25iqi": {
       "layout": "blank-copy",
       "background": {"fill":"background"},
@@ -267,18 +251,6 @@
         "title": null
       }
     },
-    "id-eqm8tv": {
-      "layout": "blank-copy-2",
-      "overrides": {
-        "body": {
-          "frame": {
-            "y": 302
-          }
-        },
-
-        "title": null
-      }
-    },
     "id-hyzpgv": {
       "layout": "text-only-copy",
       "overrides": {
@@ -450,32 +422,6 @@
     },
     "id-wb42c2": {
       "layout": "blank-copy-2"
-    },
-    "id-xbm2jj": {
-      "layout": "blank-copy-2",
-      "overrides": {
-        "body": {
-          "frame": {
-            "y": 306
-          },
-          "font-size": 40
-        }
-      },
-      "objects": [
-        {
-          "id": "body-copy-id-h0s6af",
-          "type": "text",
-          "frame": {
-            "x": 537,
-            "y": 543,
-            "width": 846
-          },
-          "text-style": "body",
-          "font-size": 32,
-          "auto-size": "height",
-          "padding-top": 0
-        }
-      ]
     },
     "identify-reusable-pieces-of-designs": {
       "layout": "blank-copy-2",
