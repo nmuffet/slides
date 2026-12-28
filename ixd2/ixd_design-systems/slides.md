@@ -211,24 +211,17 @@ Patterns by function.
 Patterns by volume.
 
 <!-- section: section-id-xm5xx4 -->
-# PR1
+# EX1
 
 <!-- slide: atomic-design-copy-id-caq7ue -->
 
 <!-- text: title-2 -->
-Project 1
+Exercise 1
 
 <!-- slide: id-eqm8tv -->
 
-<!-- text: title -->
-Project 1: Design Systems for Product Design
-
 <!-- text: body -->
-In this project, you will work in groups to ideate and ==design a cohesive, shared, and scalable design system== for interaction and prototyping. 
-
-You will use this shared library to prototype a multimodal experience across formats and platforms. 
-
-Each student will be responsible for a different key task flow in one of these instances. ==Each student should select a different instance or platform.==
+As a precursor to Project 1, you will form groups to research a specific service or industry
 
 <!-- slide: id-xbm2jj -->
 

@@ -268,7 +268,16 @@
       }
     },
     "id-eqm8tv": {
-      "layout": "blank-copy-2"
+      "layout": "blank-copy-2",
+      "overrides": {
+        "body": {
+          "frame": {
+            "y": 302
+          }
+        },
+
+        "title": null
+      }
     },
     "id-hyzpgv": {
       "layout": "text-only-copy",
