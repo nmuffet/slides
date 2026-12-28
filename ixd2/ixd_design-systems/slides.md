@@ -14,6 +14,9 @@ Design Systems
 <!-- text: body-3 -->
 Interaction Design
 
+<!-- section: section-id-uzn6ax -->
+# Atomic Design
+
 <!-- slide: atomic-design-copy-id-zbxt8s -->
 
 <!-- text: title-2 -->
@@ -71,6 +74,9 @@ Original concept & examples here by Brad Frost
 
 <!-- text: text-20 -->
 Original concept & examples here by Brad Frost
+
+<!-- section: section-id-vgx2tr -->
+# Design Systems
 
 <!-- slide: atomic-design-copy-id-t25iqi -->
 
@@ -203,3 +209,41 @@ Patterns by function.
 
 <!-- text: body-copy-id-km26z6 -->
 Patterns by volume.
+
+<!-- section: section-id-xm5xx4 -->
+# PR1
+
+<!-- slide: atomic-design-copy-id-caq7ue -->
+
+<!-- text: title-2 -->
+Project 1
+
+<!-- slide: id-eqm8tv -->
+
+<!-- text: title -->
+Project 1: Design Systems for Product Design
+
+<!-- text: body -->
+In this project, you will work in groups to ideate and ==design a cohesive, shared, and scalable design system== for interaction and prototyping. 
+
+You will use this shared library to prototype a multimodal experience across formats and platforms. 
+
+Each student will be responsible for a different key task flow in one of these instances. ==Each student should select a different instance or platform.==
+
+<!-- slide: id-xbm2jj -->
+
+<!-- text: title -->
+Project 1: Design Systems for Product Design
+
+<!-- text: body -->
+Your group can select the focus of your project. You may create a new company or choose to redesign an existing organization, but you must choose from these industries/services.
+
+<!-- text: body-copy-id-h0s6af -->
+- Healthcare
+- Financial (Bank/Investment/Wealth Management)
+- Insurance
+- Manufacturing (Auto, Appliance, etc.)
+- Tech (Multi-Product/Multi-Modal)
+- Engineering
+- eCommerce
+- Experience  (Museum, Zoo, Exhibition Spaces, etc.)
