@@ -1,5 +1,5 @@
 {
-  "markdownpoint": "1.0",
+  "markdownpoint": "1.1",
   "type": "presentation",
   "id": "b4811f2a-b7f2-4bf6-baf9-b994f8cf9c7c",
   "theme": "super-slides",
@@ -251,6 +251,50 @@
         "title": null
       }
     },
+    "id-gf1tt7": {
+      "layout": "text-only-copy",
+      "overrides": {
+        "body-copy-id-ec6eoc": null,
+
+        "body-copy-id-zj5jc9": null,
+
+        "image-copy-id-ixln6g": null,
+
+        "title": null
+      },
+      "objects": [
+        {
+          "id": "web-page-id-jh4pl1",
+          "type": "web-page",
+          "url": "https://designsystemsrepo.com/design-systems/",
+          "frame": {
+            "x": 96,
+            "y": 73,
+            "width": 1728,
+            "height": 933
+          },
+          "alt": "Design Systems Repo | A Collection of Design System Resources",
+          "poster": "generated/web-page-id-jh4pl1-40094e.png"
+        },
+
+        {
+          "id": "body-copy-id-e6ynva",
+          "type": "text",
+          "frame": {
+            "x": 1049.96875,
+            "y": 1048,
+            "width": 774.03125
+          },
+          "text-style": "meta",
+          "font-size": 18,
+          "color": "muted",
+          "align": "right",
+          "auto-size": "height",
+          "padding-top": 0,
+          "padding-bottom": 10
+        }
+      ]
+    },
     "id-hyzpgv": {
       "layout": "text-only-copy",
       "overrides": {
@@ -362,6 +406,50 @@
           },
           "text-style": "body",
           "auto-size": "height"
+        }
+      ]
+    },
+    "id-reid4m": {
+      "layout": "text-only-copy",
+      "overrides": {
+        "body-copy-id-ec6eoc": null,
+
+        "body-copy-id-zj5jc9": null,
+
+        "image-copy-id-ixln6g": null,
+
+        "title": null
+      },
+      "objects": [
+        {
+          "id": "web-page-id-jh4pl1",
+          "type": "web-page",
+          "url": "https://www.designsystems.com/open-design-systems/",
+          "frame": {
+            "x": 96,
+            "y": 73,
+            "width": 1728,
+            "height": 933
+          },
+          "alt": "Open design systems from the Figma Community",
+          "poster": "generated/web-page-id-jh4pl1-c0d0df.png"
+        },
+
+        {
+          "id": "body-copy-id-e6ynva",
+          "type": "text",
+          "frame": {
+            "x": 1049.96875,
+            "y": 1048,
+            "width": 774.03125
+          },
+          "text-style": "meta",
+          "font-size": 18,
+          "color": "muted",
+          "align": "right",
+          "auto-size": "height",
+          "padding-top": 0,
+          "padding-bottom": 10
         }
       ]
     },

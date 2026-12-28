@@ -209,3 +209,13 @@ Patterns by function.
 
 <!-- text: body-copy-id-km26z6 -->
 Patterns by volume.
+
+<!-- slide: id-gf1tt7 -->
+
+<!-- text: body-copy-id-e6ynva -->
+Explore other design systems
+
+<!-- slide: id-reid4m -->
+
+<!-- text: body-copy-id-e6ynva -->
+Explore other design systems
