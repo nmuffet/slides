@@ -1,0 +1,62 @@
+{
+  "markdownpoint": "1.0",
+  "type": "layout",
+  "name": "Title",
+  "background": {"fill":"accent"},
+  "objects": [
+    {
+      "id": "title-2",
+      "type": "text",
+      "placeholder": true,
+      "frame": {
+        "x": 192,
+        "y": 455,
+        "width": 1536,
+        "height": 140.4
+      },
+      "text-style": "title",
+      "color": "background",
+      "align": "center",
+      "tracking": -0.06
+    },
+
+    {
+      "id": "body-3",
+      "type": "text",
+      "placeholder": true,
+      "frame": {
+        "x": 960,
+        "y": 409.5
+      },
+      "fill": "background",
+      "inset": 10,
+      "text-style": "body",
+      "font-size": 24,
+      "font-weight": 700,
+      "align": "center",
+      "auto-size": "both",
+      "padding-top": 0
+    },
+
+    {
+      "id": "title-2-copy-id-rc85nd",
+      "type": "text",
+      "placeholder": true,
+      "frame": {
+        "x": 192,
+        "y": 595.4,
+        "width": 1536,
+        "height": 140.4
+      },
+      "text-style": "title",
+      "font-size": 64,
+      "color": "background",
+      "align": "center"
+    }
+  ],
+  "text": {
+    "title-2": "Title",
+    "body-3": "Course",
+    "title-2-copy-id-rc85nd": "[*Title*]{font-weight=200}"
+  }
+}
