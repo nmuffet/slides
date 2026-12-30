@@ -71,6 +71,20 @@
           "auto-size": "height",
           "padding-top": 0,
           "align": "center"
+        },
+
+        {
+          "id": "path-id-uda6ct",
+          "type": "path",
+          "frame": {
+            "x": 153.98,
+            "y": 675.04,
+            "width": 471.58,
+            "height": 146.76
+          },
+          "geometry": "M0 0.016353 L0 0.983647 L1 1 L1 0",
+          "stroke": "accent",
+          "stroke-weight": 4
         }
       ]
     },
@@ -844,7 +858,14 @@
       "layout": "blank-copy"
     },
     "literature-review-2": {
-      "layout": "blank-copy-2"
+      "layout": "blank-copy-2",
+      "overrides": {
+        "body": {
+          "frame": {
+            "y": 278
+          }
+        }
+      }
     },
     "interviews": {
       "layout": "blank-copy"

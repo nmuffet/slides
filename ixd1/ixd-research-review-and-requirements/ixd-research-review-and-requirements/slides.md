@@ -224,12 +224,13 @@ How Interviews Change
 Questions
 
 <!-- text: body -->
-- Draft questions (but be prepared to pivot) You should have a clear goal for each question—either confirming an assumption or discovering something new.
+Draft questions (but be prepared to pivot) You should have a clear goal for each question—either confirming an assumption or discovering something new.
 
 Keep questions open-ended and ask for stories
+
 - Can you tell me about a time...
-  - You mentioned \[blank\], can you give me an example or tell me more about that?
-  - Include follow-ups
+- You mentioned [blank], can you give me an example or tell me more about that?
+- Include follow-ups
 
 <!-- slide: general-tips -->
 
