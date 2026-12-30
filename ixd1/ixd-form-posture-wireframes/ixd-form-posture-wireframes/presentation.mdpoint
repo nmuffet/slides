@@ -8,7 +8,27 @@
   },
   "slides": {
     "form-posture-wireframes": {
-      "layout": "blank-copy"
+      "layout": "blank-copy",
+      "overrides": {
+        "body-3": {
+          "frame": {
+            "y": 339.1
+          }
+        },
+
+        "title-2": {
+          "frame": {
+            "y": 384.6
+          }
+        },
+
+        "title-2-copy-id-rc85nd": {
+          "frame": {
+            "y": 725.6
+          },
+          "font-weight": 400
+        }
+      }
     },
     "in-interaction-design-wireframes-are": {
       "layout": "blank",
