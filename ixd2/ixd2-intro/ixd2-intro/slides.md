@@ -4,7 +4,7 @@ id: 4f0d8c98-0348-43c6-a6ea-a0fa7308a137
 ---
 
 <!-- section: interaction-design-i -->
-# Interaction Design I
+# Interaction Design II
 
 <!-- slide: interaction-design-i -->
 
