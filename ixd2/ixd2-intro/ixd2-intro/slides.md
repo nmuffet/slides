@@ -90,9 +90,9 @@ How can we develop and expand a cohesive visual language?
 <!-- slide: before-discussing-what-our-class -->
 
 <!-- text: body -->
-My hope is prior cInteraction Design I should have introduced you to nearly all of the concepts we'll talk about in this class. Our focus will be on
+My hope is prior courses have introduced you to nearly all of the concepts we'll talk about in this class. Our focus will be on
 
-1. Spending more time on each project and having higher expectations of outcomes.
+1. Spending more time on each project and having higher expectations of user research and outcomes.
 2. Learning to work on products in teams.
 3. Placing more emphasis on validation, user testing, and practical implications of day-to-day product development.
 
@@ -102,16 +102,14 @@ My hope is prior cInteraction Design I should have introduced you to nearly all 
 What to Expect
 
 <!-- text: body -->
-- Projects (3)
-- Exercises (3–7ish)
-- Lectures & Demos (sorry, will try to keep short)
-- *Some* readings &#8232;
-  - *If you want to be a real one, you should absolutely pick up the recommended books in the syllabus. Both are like $5 used. You will sound very smart and impress everyone. You will look very sophisticated reading them in public.*
+- Projects (2)
+- Exercises (2)
+- Lectures & Demos (as-needed, will try to keep short)
 
 <!-- slide: this-class-will-use-specification -->
 
 <!-- text: body -->
-This class will use *specification grading.* <br> Canvas *hates* this.
+This class will use ==specification grading.== <br> Canvas *hates* this.
 
 <!-- slide: most-assignments-are-passfail -->
 
