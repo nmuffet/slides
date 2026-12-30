@@ -106,36 +106,38 @@ Our Class
 <!-- text: title-2-copy-id-rc85nd -->
 
 
+
+<!-- slide: id-r1uaxv -->
+
+<!-- text: text-1 -->
+**Guiding Questions**
+
+<!-- text: text-2 -->
+1
+
+<!-- text: text-4 -->
+2
+
+<!-- text: text-6 -->
+3
+
+<!-- text: text-3 -->
+How can designers create scalable solutions in product design?
+
+<!-- text: text-5 -->
+How do product teams *actually* work together on teams and across disciplines? 
+
+<!-- text: text-7 -->
+How can we develop and expand a cohesive visual language?
+
 <!-- slide: before-discussing-what-our-class -->
 
 <!-- text: body -->
-Before discussing what our class will look like, take a few minutes and fill out the [[Pre-assessment Survey](https://forms.gle/rfpNEWbWAYKQLczz9)]{color=accent} in Canvas under Week 1.
+Interaction Design I should have introduced you to nearly all of the concepts we'll talk about in this class. Our focus will be on
 
-<!-- slide: how-to-design-and-prototype -->
-
-<!-- text: text-47 -->
-[1]{color=accent}
-
-<!-- text: text-48 -->
-How to design and prototype web pages and apps (Figma. Maybe Framer / code)
-
-<!-- text: text-50 -->
-[2]{color=accent}
-
-<!-- text: text-51 -->
-Principles of user experience design in interactive systems
-
-<!-- text: text-53 -->
-[3]{color=accent}
-
-<!-- text: text-54 -->
-User journeys, context scenarios, & key screen flows
-
-<!-- text: text-56 -->
-[4]{color=accent}
-
-<!-- text: text-57 -->
-Usability testing
+1. Spending more time on each project and having higher expectations of outcomes.
+2. Learning to work on products in teams.
+3. Placing more emphasis on validation, user testing, and practical implications of day-to-day product development.
 
 <!-- slide: what-to-expect -->
 
