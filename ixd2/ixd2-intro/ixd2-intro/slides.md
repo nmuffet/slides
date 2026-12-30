@@ -17,22 +17,6 @@ VCD 43101
 <!-- text: title-2-copy-id-rc85nd -->
 *Introduction*
 
-<!-- slide: take-out-a-piece-of-4 -->
-
-<!-- text: body -->
-[icebreaker]
-
-<!-- slide: nick-muffetassistant-professornmuffetken -->
-
-<!-- text: text-3 -->
-[**Nick Muffet**]{color=accent} <br>Assistant Professor <br>nmuffet@kent.edu
-
-<!-- text: text-3-copy-id-rowki9 -->
-Marketing → Design/Web → Teaching <br>[Climbing, Healthcare, Travel ind. ]{font-weight=300}
-
-<!-- text: text-3-copy-id-wpm6kg -->
-*Loves coffee & houseplants*
-
 <!-- slide: what-do-appsscreens-provide-why -->
 
 <!-- text: text-4 -->
@@ -60,6 +44,17 @@ Marketing → Design/Web → Teaching <br>[Climbing, Healthcare, Travel ind. ]{f
    1. Gather your notes into one cluster
    2. Introduce yourselves and explain why you chose your emoji.
    3. **Underneath your group, discuss and document what creates an effective classroom culture for you. ==One item per note.==**&#32;
+
+<!-- slide: nick-muffetassistant-professornmuffetken -->
+
+<!-- text: text-3 -->
+[**Nick Muffet**]{color=accent} <br>Assistant Professor <br>nmuffet@kent.edu
+
+<!-- text: text-3-copy-id-rowki9 -->
+Marketing → Design/Web → Teaching <br>[Climbing, Healthcare, Travel ind. ]{font-weight=300}
+
+<!-- text: text-3-copy-id-wpm6kg -->
+*Loves coffee & houseplants*
 
 <!-- slide: dynamic-content-and-easily-updatedvery -->
 

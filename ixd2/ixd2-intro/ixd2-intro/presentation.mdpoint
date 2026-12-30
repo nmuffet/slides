@@ -15,25 +15,28 @@
         }
       }
     },
-    "take-out-a-piece-of-4": {
-      "layout": "text-only-copy-3",
-      "overrides": {
-        "body": {
-          "frame": {
-            "y": 134
-          }
-        }
-      }
-    },
     "nick-muffetassistant-professornmuffetken": {
       "layout": "blank",
       "objects": [
         {
+          "id": "image-id-emrnh6",
+          "type": "image",
+          "file": "media/Day 1 Figjam.png",
+          "frame": {
+            "x": 1139.5,
+            "y": 229.830924,
+            "width": 301,
+            "height": 366.838151
+          },
+          "crop": {"scale":1.998813,"focal-point":{"x":0.5,"y":0.479049}}
+        },
+
+        {
           "id": "image-1",
           "type": "image",
           "frame": {
-            "x": 1448,
-            "y": 290.875,
+            "x": 1322.5,
+            "y": 344.669075,
             "width": 376,
             "height": 457.5
           },
