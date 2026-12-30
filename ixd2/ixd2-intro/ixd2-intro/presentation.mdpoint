@@ -295,6 +295,11 @@
     "before-discussing-what-our-class": {
       "layout": "blank-copy-2",
       "overrides": {
+        "body": {
+          "frame": {
+            "y": 258
+          }
+        },
         "title": null
       }
     },
@@ -570,7 +575,7 @@
           "shape-type": "rectangle",
           "frame": {
             "x": 40,
-            "y": 298,
+            "y": 236,
             "width": 579,
             "height": 58
           },
@@ -583,7 +588,7 @@
           "type": "text",
           "frame": {
             "x": 52,
-            "y": 300,
+            "y": 238,
             "width": 555
           },
           "text-style": "body",
@@ -599,7 +604,7 @@
           "shape-type": "rectangle",
           "frame": {
             "x": 619,
-            "y": 298,
+            "y": 236,
             "width": 1261,
             "height": 58
           },
@@ -612,7 +617,7 @@
           "type": "text",
           "frame": {
             "x": 631,
-            "y": 300,
+            "y": 238,
             "width": 1237
           },
           "text-style": "body",
@@ -628,7 +633,7 @@
           "type": "text",
           "frame": {
             "x": 52,
-            "y": 422,
+            "y": 360,
             "width": 541
           },
           "text-style": "body",
@@ -643,7 +648,7 @@
           "type": "text",
           "frame": {
             "x": 617,
-            "y": 388,
+            "y": 326,
             "width": 1267
           },
           "text-style": "body",
@@ -657,11 +662,11 @@
           "type": "line",
           "start": {
             "x": 40,
-            "y": 532
+            "y": 618
           },
           "end": {
             "x": 1880,
-            "y": 532
+            "y": 618
           },
           "stroke": "#FFFFFF",
           "stroke-weight": 4
@@ -672,7 +677,7 @@
           "type": "text",
           "frame": {
             "x": 52,
-            "y": 598,
+            "y": 684,
             "width": 555
           },
           "text-style": "body",
@@ -686,7 +691,7 @@
           "type": "text",
           "frame": {
             "x": 619,
-            "y": 564,
+            "y": 645,
             "width": 1234
           },
           "text-style": "body",
@@ -700,11 +705,11 @@
           "type": "line",
           "start": {
             "x": 40,
-            "y": 708
+            "y": 858
           },
           "end": {
             "x": 1880,
-            "y": 708
+            "y": 858
           },
           "stroke": "#FFFFFF",
           "stroke-weight": 4
@@ -714,8 +719,8 @@
           "type": "text",
           "frame": {
             "x": 40,
-            "y": 883,
-            "width": 912
+            "y": 896,
+            "width": 1049
           },
           "text-style": "body",
           "font-size": 40,
@@ -727,65 +732,14 @@
       ]
     },
     "tokens": {
-      "layout": "blank",
-      "objects": [
-        {
-          "id": "shape-89",
-          "type": "shape",
-          "shape-type": "rectangle",
+      "layout": "blank-copy-2",
+      "overrides": {
+        "body": {
           "frame": {
-            "x": 797,
-            "y": 66,
-            "width": 355,
-            "height": 115
-          },
-          "fill": "#FFB700"
-        },
-        {
-          "id": "text-90",
-          "type": "text",
-          "frame": {
-            "x": 797,
-            "y": 66,
-            "width": 355
-          },
-          "text-style": "body",
-          "font-size": 96,
-          "font-weight": 700,
-          "auto-size": "height",
-          "padding-top": 0,
-          "color": "#000000",
-          "align": "center"
-        },
-        {
-          "id": "text-91",
-          "type": "text",
-          "frame": {
-            "x": 156,
-            "y": 264,
-            "width": 1608
-          },
-          "text-style": "body",
-          "font-size": 70,
-          "font-weight": 400,
-          "auto-size": "height",
-          "padding-top": 0
-        },
-        {
-          "id": "text-92",
-          "type": "text",
-          "frame": {
-            "x": 156,
-            "y": 550,
-            "width": 1608
-          },
-          "text-style": "body",
-          "font-size": 48,
-          "font-weight": 400,
-          "auto-size": "height",
-          "padding-top": 0
+            "y": 166
+          }
         }
-      ]
+      }
     },
     "canvas-setup-syllabus": {
       "layout": "blank-copy",

@@ -93,8 +93,9 @@ How can we develop and expand a cohesive visual language?
 My hope is prior courses have introduced you to nearly all of the concepts we'll talk about in this class. Our focus will be on
 
 1. Spending more time on each project and having higher expectations of user research and outcomes.
-2. Learning to work on products in teams.
-3. Placing more emphasis on validation, user testing, and practical implications of day-to-day product development.
+2. Repetition of UI production & exploration.
+3. Learning to work on products in teams.
+4. Placing more emphasis on validation, user testing, and practical implications of day-to-day product development.
 
 <!-- slide: what-to-expect -->
 
@@ -104,7 +105,8 @@ What to Expect
 <!-- text: body -->
 - Projects (2)
 - Exercises (2)
-- Lectures & Demos (as-needed, will try to keep short)
+- Weekly UI experiments
+- Lectures & Demos <br>(as-needed, will try to keep short)
 
 <!-- slide: this-class-will-use-specification -->
 
@@ -146,31 +148,33 @@ Requirements
 A
 
 <!-- text: text-82 -->
-- Earn “Excellent” on 2 out of 3 projects
-- Pass all 3 projects
+- Earn “Excellent” on 1 projects
+- Pass both projects
+- Pass both exercises
+- Submit 12 out of 14 Weekly UI Challenges
 
 <!-- text: text-85 -->
 B
 
 <!-- text: text-86 -->
-- Earn “Excellent” on 1 out of 3 projects
-- Pass all 3 projects
+- Pass both projects
+- Pass both exercises
+- Submit 10 out of 14 Weekly UI Challenges
 
 <!-- text: text-88 -->
 **We’ll look at all the bundles when we get to the syllabus!*
 
 <!-- slide: tokens -->
 
-<!-- text: text-90 -->
+<!-- text: title -->
 Tokens
 
-<!-- text: text-91 -->
-All students begin the course with **3 tokens.** Tokens can be exchanged for any of the following and can be redeemed by submitting a form.
+<!-- text: body -->
+All students begin the course with **==2 tokens.==** Tokens can be exchanged for any of the following and can be redeemed by submitting a form. Additional tokens are earned by attending **all** required group critiques during a project with work prepared, and offering feedback during sessions.
 
-<!-- text: text-92 -->
-- Resubmitting an assignment within one week of receiving graded feedback prior to the final week of class. *Your assignment must be submitted by the deadline.* (This means final projects cannot be resubmitted, sorry.)
-- Extending an assignment deadline one week.
-- Missing a critique without penalty.
+- ==Resubmitting an assignment== within one week of receiving graded feedback. Your assignment *must* be submitted by the deadline.
+- ==Extending an assignment deadline== one week. *(Final project deadline cannot be extended past Wednesday of Finals Week.)*
+- ==Missing a Weekly UI Challenge==
 
 <!-- section: canvas-setup-syllabus -->
 # Canvas Setup & Syllabus
