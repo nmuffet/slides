@@ -20,7 +20,7 @@ Interaction Design I
 <!-- slide: goal-directed-design-assumes-if -->
 
 <!-- text: body -->
-**Goal directed design** assumes if we design and develop digital products in such a way that the people who use them can easily achieve their goals, they will be satisfied, effective, and happy.
+**==Goal directed design== assumes if we design and develop digital products in such a way that the people who use them can easily achieve their goals, they will be satisfied, effective, and happy.**
 
 <!-- slide: goal-directed-design-process -->
 
@@ -83,9 +83,9 @@ Goal Directed Design Process
 <!-- slide: goal-expected-end-conditiontask-intermed -->
 
 <!-- text: body -->
-**Goal** → Expected end condition
+**==Goal== → Expected end condition**
 
-**Task** → Intermediate steps to complete goals
+**==Task==** → Intermediate steps to complete goals
 
 <!-- slide: types-of-goals -->
 
@@ -93,9 +93,9 @@ Goal Directed Design Process
 Types of Goals
 
 <!-- text: body -->
-- **Life goals** → Personal aspirations that go beyond the product being used.
-- **End goals** → What they want to accomplish in the short term—Why did they begin the task?
-- **Experience goals** → How people want to feel using something.
+- **==Life goals== → Personal aspirations that go beyond the product being used.**
+- **==End goals==** → What they want to accomplish in the short term—Why did they begin the task?
+- **==Experience goals==** → How people want to feel using something.
 
 <!-- slide: triangulation -->
 
@@ -128,23 +128,20 @@ Book on Subject
 <!-- text: text-50 -->
 Research Paper
 
-<!-- text: text-51 -->
-Truth
-
 <!-- text: text-54 -->
 Article on Subject
-
-<!-- text: text-56 -->
-Triangulation
 
 <!-- text: text-57 -->
 *Literature Review*
 
-<!-- text: text-58 -->
-We do *within* methods via sources, and *between* methods.
-
 <!-- text: text-59 -->
 A Designer’s Research Manual | Visocky O’Grady
+
+<!-- text: text-43 -->
+Triangulation
+
+<!-- text: text-45 -->
+We do *within* methods via sources, and *between* methods.
 
 <!-- section: literature-review -->
 # Literature Review
@@ -198,9 +195,9 @@ You cannot find interesting answers without first asking interesting questions.
 Interview Types
 
 <!-- text: body -->
-- Structured vs. Unstructured
-- Formal vs. Informal
-- Contextual vs. Non-contextual Depending on the project, contextual interviews can start to look like observations, shadowing, or user testing. When semi-structured interviews are conducted in this way, it is called **contextual inquiry.**
+- ==Structured== vs. ==Unstructured==
+- ==Formal== vs. ==Informal==
+- ==Contextua==l vs. ==Non-contextual== <br>Depending on the project, contextual interviews can start to look like observations, shadowing, or user testing. When semi-structured interviews are conducted in this way, it is called **==contextual inquiry.==**
 
 <!-- notes -->
 - always ask for permission to record or share direct quotes if there's a chance you may include them in reports or documents.
@@ -260,7 +257,7 @@ Modeling
 <!-- slide: personas-are-composite-archetypes-based -->
 
 <!-- text: body -->
-**Personas** are *composite archetypes* based on *behavior patterns* uncovered during the course of our research.
+==Personas== are *composite archetypes* based on *behavior patterns* uncovered during the course of our research.
 
 <!-- slide: its-tempting-to-try-and -->
 
@@ -381,7 +378,7 @@ Modeling
 <!-- slide: context-scenarios-are-high-level -->
 
 <!-- text: body -->
-**Context scenarios** are high level, written story that helps describe how the product meets the needs of human activities (goals).
+**==Context scenarios==** are high level, written story that helps describe how the product meets the needs of human activities (goals).
 
 <!-- slide: context-scenario-example -->
 
@@ -425,7 +422,7 @@ Don’t forget about it!
 
 <!-- slide: your-persona-may-be-fictional -->
 
-<!-- text: text-96 -->
+<!-- text: body -->
 Your persona may be fictional for this project. In actuality, when feasible, they should be based on research.
 
 [**You are required to write a context scenario for this project.**]{color=accent}
@@ -435,6 +432,6 @@ From this, you can identify **design requirements** and the key UI flows you wil
 <!-- slide: design-requirements-are-something-like -->
 
 <!-- text: body -->
-**Design requirements** are something like *tasks* or *features* of your design. A good framework is an *action* to perform on a specific *object* in a certain *context*.
+**==Design requirements== are something like *tasks* or *features* of your design. A good framework is an *action* to perform on a specific *object* in a certain *context*.**
 
-*Call* [*(action)*]{color=accent} *a person* [*(object)*]{color=accent} *directly from an appointment* [*(context)*]{color=accent}*.*
+***Call*** [***(action)***]{color=accent} ***a person*** [***(object)***]{color=accent} ***directly from an appointment*** [***(context)***]{color=accent}***.***
