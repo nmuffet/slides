@@ -903,12 +903,12 @@
           "id": "image-60",
           "type": "image",
           "frame": {
-            "x": 398,
-            "y": -207.82,
-            "width": 1124,
-            "height": 1216.09466
+            "x": 243,
+            "y": 87,
+            "width": 1387,
+            "height": 677
           },
-          "crop": {"focal-point":{"x":0.5,"y":0.507873}},
+          "crop": {"scale":1.014561,"focal-point":{"x":0.5,"y":0.771821}},
           "file": "media/img-2b31532b40.jpg",
           "alt": "image 36"
         },
