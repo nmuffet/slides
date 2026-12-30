@@ -118,6 +118,18 @@ My hope is prior courses have introduced you to nearly all of the concepts we'll
 3. Learning to work on products in teams.
 4. Placing more emphasis on validation, user testing, and practical implications of day-to-day product development.
 
+<!-- slide: id-lcpd3w -->
+
+<!-- text: body -->
+**Quick Checks.**
+
+<!-- notes -->
+1. How many would say they're comfortable working in Figma?
+   1. Comfortable with Auto Layout?
+   2. Interactive prototyping?
+   3. Creating reusable components
+2. If I asked you to make a user journey map, how many would know what to do?
+
 <!-- slide: what-to-expect -->
 
 <!-- text: title -->
