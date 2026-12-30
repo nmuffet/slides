@@ -25,36 +25,6 @@
         }
       }
     },
-    "take-out-a-piece-of-4-copy-id-eq3qnh": {
-      "layout": "text-only-copy-3",
-      "overrides": {
-        "body": {
-          "frame": {
-            "y": 134
-          }
-        }
-      }
-    },
-    "take-out-a-piece-of-4-copy-id-rtufjz": {
-      "layout": "text-only-copy-3",
-      "overrides": {
-        "body": {
-          "frame": {
-            "y": 134
-          }
-        }
-      }
-    },
-    "take-out-a-piece-of-4-copy-id-zzjy7t": {
-      "layout": "text-only-copy-3",
-      "overrides": {
-        "body": {
-          "frame": {
-            "y": 134
-          }
-        }
-      }
-    },
     "nick-muffetassistant-professornmuffetken": {
       "layout": "blank",
       "objects": [
@@ -62,32 +32,21 @@
           "id": "image-1",
           "type": "image",
           "frame": {
-            "x": 1039,
-            "y": 89,
+            "x": 1448,
+            "y": 236,
             "width": 376,
-            "height": 396
+            "height": 457.5
           },
           "file": "media/img-31ca15ae1d.jpg",
           "alt": "image 10"
         },
-        {
-          "id": "image-2",
-          "type": "image",
-          "frame": {
-            "x": 1393,
-            "y": 403,
-            "width": 487,
-            "height": 487
-          },
-          "file": "media/img-cc0da6874a.jpg",
-          "alt": "image 11"
-        },
+
         {
           "id": "text-3",
           "type": "text",
           "frame": {
-            "x": 156,
-            "y": 337,
+            "x": 96,
+            "y": 306,
             "width": 1259
           },
           "text-style": "body",
@@ -130,13 +89,15 @@
       ]
     },
     "dynamic-content-and-easily-updatedvery": {
-      "layout": "text-only-copy-3",
+      "layout": "blank-copy-2",
       "overrides": {
         "body": {
           "frame": {
-            "y": 306
+            "y": 376
           }
-        }
+        },
+
+        "title": null
       }
     },
     "id-r1uaxv": {
@@ -320,70 +281,6 @@
           "align": "left",
           "line-height": 1.25,
           "auto-size": "height"
-        }
-      ]
-    },
-    "view-your-screen-time-data": {
-      "layout": "blank",
-      "objects": [
-        {
-          "id": "text-6",
-          "type": "text",
-          "frame": {
-            "x": 98,
-            "y": 210,
-            "width": 1724
-          },
-          "text-style": "body",
-          "font-size": 70,
-          "font-weight": 400,
-          "auto-size": "height",
-          "padding-top": 0
-        },
-        {
-          "id": "text-7",
-          "type": "text",
-          "frame": {
-            "x": 72,
-            "y": 803,
-            "width": 1786
-          },
-          "text-style": "body",
-          "font-size": 48,
-          "font-weight": 400,
-          "auto-size": "height",
-          "padding-top": 0
-        }
-      ]
-    },
-    "what-role-do-digital-experiences": {
-      "layout": "blank",
-      "objects": [
-        {
-          "id": "text-8",
-          "type": "text",
-          "frame": {
-            "x": 98,
-            "y": 396.5,
-            "width": 1724
-          },
-          "text-style": "body",
-          "font-size": 70,
-          "font-weight": 400,
-          "auto-size": "height",
-          "padding-top": 0
-        },
-        {
-          "id": "image-9",
-          "type": "image",
-          "frame": {
-            "x": 1799,
-            "y": 57,
-            "width": 73,
-            "height": 67
-          },
-          "file": "media/export-10083-21.png",
-          "alt": "Vector"
         }
       ]
     },

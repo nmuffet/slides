@@ -20,32 +20,7 @@ VCD 43101
 <!-- slide: take-out-a-piece-of-4 -->
 
 <!-- text: body -->
-1. Take out a piece of paper and a drawing utensil.
-
-<!-- slide: take-out-a-piece-of-4-copy-id-zzjy7t -->
-
-<!-- text: body -->
-1. Take out a piece of paper and a drawing utensil.
-2. Draw a duck (you have 60 seconds).
-
-<br>
-
-<!-- slide: take-out-a-piece-of-4-copy-id-rtufjz -->
-
-<!-- text: body -->
-1. Take out a piece of paper and a drawing utensil.
-2. Draw a duck (you have 60 seconds).
-3. Name your duck.
-
-<!-- slide: take-out-a-piece-of-4-copy-id-eq3qnh -->
-
-<!-- text: body -->
-1. Take out a piece of paper and a drawing utensil.
-2. Draw a duck (you have 60 seconds).
-3. Name your duck.
-4. In groups of 4(ish), introduce yourselves and share your ducks. Decide who would win in a fight.
-
-Stay in your groups!
+[icebreaker]
 
 <!-- slide: nick-muffetassistant-professornmuffetken -->
 
@@ -73,24 +48,6 @@ I have full confidence that you’re all able to create novel, organized, and be
 But what problems occur between prototyping and development? How do product teams navigate team dynamics? How do you continue to refine a solution *after* it has launched?
 
 These are the types of questions we’ll be asking in this class.
-
-<!-- slide: view-your-screen-time-data -->
-
-<!-- text: text-6 -->
-View your screen time data on your phone. Take a look at the top three apps used today or this week. Discuss with your neighbors.
-
-Then, in Canvas under Week 1, join me in the  [Day 1 Figjam]{color=accent} document.
-
-<!-- text: text-7 -->
-**On iPhone:** Settings→Screen Time→See All Activity \
-**On Android:** Settings→Digital Wellbeing→View app activity details
-
-<!-- slide: what-role-do-digital-experiences -->
-
-<!-- text: text-8 -->
-What role do digital experiences play in your life right now?
-
-Discuss in groups. Share.
 
 <!-- section: our-class -->
 # Our Class
@@ -133,7 +90,7 @@ How can we develop and expand a cohesive visual language?
 <!-- slide: before-discussing-what-our-class -->
 
 <!-- text: body -->
-Interaction Design I should have introduced you to nearly all of the concepts we'll talk about in this class. Our focus will be on
+My hope is prior cInteraction Design I should have introduced you to nearly all of the concepts we'll talk about in this class. Our focus will be on
 
 1. Spending more time on each project and having higher expectations of outcomes.
 2. Learning to work on products in teams.
