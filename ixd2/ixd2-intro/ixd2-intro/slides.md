@@ -68,11 +68,11 @@ Discuss in groups. Share.
 <!-- slide: dynamic-content-and-easily-updatedvery -->
 
 <!-- text: body -->
-- Dynamic content and [*easily updated.*]{color=accent}
-- Very [*low cost*]{color=accent} of maintenance (no printing).
-- Source of audience [*data.*]{color=accent}
-- A storefront/conduct commerce.
-- For many, the [*interactive*]{color=accent} [*content is the product.*]{color=accent}
+I have full confidence that you’re all able to create novel, organized, and beautiful solutions for screen-based communications. 
+
+But what problems occur between prototyping and development? How do product teams navigate team dynamics? How do you continue to refine a solution *after* it has launched?
+
+These are the types of questions we’ll be asking in this class.
 
 <!-- slide: view-your-screen-time-data -->
 
