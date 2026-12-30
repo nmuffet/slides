@@ -25,12 +25,12 @@ VCD 43101
 <!-- slide: nick-muffetassistant-professornmuffetken -->
 
 <!-- text: text-3 -->
-[**Nick Muffet**]{color=accent} \
-Assistant Professor \
-nmuffet@kent.edu
+[**Nick Muffet**]{color=accent} <br>Assistant Professor <br>nmuffet@kent.edu
 
-Marketing → Design/Web → Teaching \
-Climbing, Healthcare, Travel ind. \
+<!-- text: text-3-copy-id-rowki9 -->
+Marketing → Design/Web → Teaching <br>[Climbing, Healthcare, Travel ind. ]{font-weight=300}
+
+<!-- text: text-3-copy-id-wpm6kg -->
 *Loves coffee & houseplants*
 
 <!-- slide: what-do-appsscreens-provide-why -->

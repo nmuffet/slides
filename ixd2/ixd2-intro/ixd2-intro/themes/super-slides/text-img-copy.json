@@ -19,6 +19,7 @@
     {
       "id": "body-copy-id-ec6eoc",
       "type": "text",
+      "placeholder": true,
       "frame": {
         "x": 167.96875,
         "y": 1048,
@@ -49,6 +50,7 @@
     {
       "id": "body-copy-id-dqy5ae",
       "type": "text",
+      "placeholder": true,
       "frame": {
         "x": 1113,
         "y": 1048,

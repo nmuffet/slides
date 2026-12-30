@@ -135,5 +135,28 @@
     "text-only-copy",
     "text-img-copy",
     "text-only-copy-2"
-  ]
+  ],
+  "objects": [
+    {
+      "id": "text-copy-id-udpwq5",
+      "type": "text",
+      "frame": {
+        "x": 96,
+        "y": 0,
+        "width": 496
+      },
+      "text-style": "body",
+      "font-family": "mono",
+      "font-size": 16,
+      "font-weight": 300,
+      "color": "accent",
+      "tracking": 0.3,
+      "case": "upper",
+      "auto-size": "height",
+      "padding-top": 24
+    }
+  ],
+  "text": {
+    "text-copy-id-udpwq5": "Introduction"
+  }
 }

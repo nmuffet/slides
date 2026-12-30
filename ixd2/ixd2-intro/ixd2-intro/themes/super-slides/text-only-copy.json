@@ -33,6 +33,7 @@
     {
       "id": "body-copy-id-zj5jc9",
       "type": "text",
+      "placeholder": true,
       "frame": {
         "x": 96,
         "y": 365,

@@ -33,7 +33,7 @@
           "type": "image",
           "frame": {
             "x": 1448,
-            "y": 236,
+            "y": 290.875,
             "width": 376,
             "height": 457.5
           },
@@ -42,16 +42,54 @@
         },
 
         {
+          "id": "group-id-qaf9e7",
+          "type": "group"
+        },
+
+        {
           "id": "text-3",
           "type": "text",
+          "parent": "group-id-qaf9e7",
           "frame": {
             "x": 96,
-            "y": 306,
+            "y": 290.875,
             "width": 1259
           },
           "text-style": "body",
           "font-size": 70,
           "font-weight": 400,
+          "auto-size": "height",
+          "padding-top": 0
+        },
+
+        {
+          "id": "text-3-copy-id-rowki9",
+          "type": "text",
+          "parent": "group-id-qaf9e7",
+          "frame": {
+            "x": 96,
+            "y": 592.25,
+            "width": 1259
+          },
+          "text-style": "body",
+          "font-size": 56,
+          "font-weight": 400,
+          "auto-size": "height",
+          "padding-top": 0
+        },
+
+        {
+          "id": "text-3-copy-id-wpm6kg",
+          "type": "text",
+          "parent": "group-id-qaf9e7",
+          "frame": {
+            "x": 96,
+            "y": 741.125,
+            "width": 1259
+          },
+          "text-style": "body",
+          "font-size": 40,
+          "font-weight": 300,
           "auto-size": "height",
           "padding-top": 0
         }
