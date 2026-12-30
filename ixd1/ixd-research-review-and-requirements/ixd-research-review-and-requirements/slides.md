@@ -342,8 +342,7 @@ Modeling
 <!-- slide: what-activities-might-be-in -->
 
 <!-- text: text-83 -->
-What activities might be in the 5es when traveling by air? \
-Excite → Enter → Engage→Exit→Extend
+What activities might be in the <br>5es when traveling by air? <br>Excite → Enter → Engage→Exit→Extend
 
 <!-- slide: slide-32 -->
 
@@ -415,14 +414,14 @@ Our persona is Vivien Strong, a real-estate agent in Indianapolis, whose goals a
 <!-- slide: the-day-goes-by-quickly -->
 
 <!-- text: text-94 -->
-1. The day goes by quickly, and eventually Vivien is running a bit late. As she heads toward the property she’ll be showing Frank, the phone alerts her that her appointment is in 15 minutes. When she flips open the phone, she sees not only the appointment, but also a list of all documents related to Frank, including e-mails, memos, phone messages, and call logs to Frank’s number. Vivien initiates a call, and the phone automatically connects to Frank because it knows her appointment with him is soon. She lets him know she’ll be there in 20 minutes.
-2. Vivien knows the address of the property but is unsure exactly where it is. She pulls over and taps the address she put into the appointment. The phone downloads directions along with a thumbnail map showing her location relative to the destination.
+5. The day goes by quickly, and eventually Vivien is running a bit late. As she heads toward the property she’ll be showing Frank, the phone alerts her that her appointment is in 15 minutes. When she flips open the phone, she sees not only the appointment, but also a list of all documents related to Frank, including e-mails, memos, phone messages, and call logs to Frank’s number. Vivien initiates a call, and the phone automatically connects to Frank because it knows her appointment with him is soon. She lets him know she’ll be there in 20 minutes.
+6. Vivien knows the address of the property but is unsure exactly where it is. She pulls over and taps the address she put into the appointment. The phone downloads directions along with a thumbnail map showing her location relative to the destination.
 
 <!-- slide: vivien-gets-to-the-property -->
 
 <!-- text: text-95 -->
-1. Vivien gets to the property on time and starts showing it to Frank. She hears the phone ring from her purse. Normally while she is in an appointment, **the phone automatically goes to voicemail, but Alice has a code she can press to get through.** The phone knows it’s Alice calling, so it **uses a distinctive ringtone.**
-2. Vivien takes the call. Alice missed the bus and needs to be picked up. Vivien calls her husband to see if he can do it. She gets his voicemail; he must be out of service range. She tells him she’s with a client and asks if he can get Alice. Five minutes later **the phone sounds a brief tone. Vivien recognizes it as her husband’s**; she sees he’s sent her an instant message: “I’ll get Alice; good luck on the deal!”
+7. Vivien gets to the property on time and starts showing it to Frank. She hears the phone ring from her purse. Normally while she is in an appointment, **the phone automatically goes to voicemail, but Alice has a code she can press to get through.** The phone knows it’s Alice calling, so it **uses a distinctive ringtone.**
+8. Vivien takes the call. Alice missed the bus and needs to be picked up. Vivien calls her husband to see if he can do it. She gets his voicemail; he must be out of service range. She tells him she’s with a client and asks if he can get Alice. Five minutes later **the phone sounds a brief tone. Vivien recognizes it as her husband’s**; she sees he’s sent her an instant message: “I’ll get Alice; good luck on the deal!”
 
 <!-- slide: notice-the-pros-and-cons -->
 

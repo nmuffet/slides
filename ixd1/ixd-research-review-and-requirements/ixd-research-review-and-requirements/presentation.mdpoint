@@ -904,10 +904,11 @@
           "type": "image",
           "frame": {
             "x": 398,
-            "y": 40,
+            "y": -207.82,
             "width": 1124,
-            "height": 701
+            "height": 1216.09466
           },
+          "crop": {"focal-point":{"x":0.5,"y":0.507873}},
           "file": "media/img-2b31532b40.jpg",
           "alt": "image 36"
         },
@@ -1262,10 +1263,11 @@
           "id": "text-83",
           "type": "text",
           "frame": {
-            "x": 273,
-            "y": 841,
-            "width": 1375
+            "x": 207,
+            "y": 796,
+            "width": 1441
           },
+          "fill": "background",
           "text-style": "body",
           "font-size": 70,
           "font-weight": 700,
@@ -1314,9 +1316,9 @@
           "id": "text-86",
           "type": "text",
           "frame": {
-            "x": 1804,
-            "y": 1040,
-            "width": 77
+            "x": 1693.5,
+            "y": 1037,
+            "width": 195
           },
           "text-style": "body",
           "font-size": 18,
@@ -1449,11 +1451,11 @@
           "type": "text",
           "frame": {
             "x": 98,
-            "y": 52,
+            "y": 204,
             "width": 1724
           },
           "text-style": "body",
-          "font-size": 48,
+          "font-size": 40,
           "font-weight": 400,
           "auto-size": "height",
           "padding-top": 0
@@ -1468,12 +1470,11 @@
           "type": "text",
           "frame": {
             "x": 98,
-            "y": 213,
+            "y": 296,
             "width": 1724
           },
           "text-style": "body",
-          "font-size": 48,
-          "font-weight": 700,
+          "font-size": 40,
           "auto-size": "height",
           "padding-top": 0
         }
@@ -1487,11 +1488,11 @@
           "type": "text",
           "frame": {
             "x": 98,
-            "y": 271,
+            "y": 344,
             "width": 1724
           },
           "text-style": "body",
-          "font-size": 48,
+          "font-size": 40,
           "font-weight": 400,
           "auto-size": "height",
           "padding-top": 0
@@ -1521,7 +1522,14 @@
       ]
     },
     "design-requirements-are-something-like": {
-      "layout": "text-only-copy-3"
+      "layout": "text-only-copy-3",
+      "overrides": {
+        "body": {
+          "frame": {
+            "y": 270.5
+          }
+        }
+      }
     }
   }
 }
