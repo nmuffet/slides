@@ -846,8 +846,27 @@
     "tokens-copy-id-kbg6pd": {
       "layout": "blank-copy-2",
       "overrides": {
-        "body": null
-      }
+        "body": null,
+
+        "title": {
+          "frame": {
+            "y": 65
+          }
+        }
+      },
+      "objects": [
+        {
+          "id": "image-id-z8g31i",
+          "type": "image",
+          "file": "media/Pasted image 20261230110625.png",
+          "frame": {
+            "x": 226.691176,
+            "y": 136.865934,
+            "width": 1502.617647,
+            "height": 898.268132
+          }
+        }
+      ]
     },
     "canvas-setup-syllabus": {
       "layout": "blank-copy",
