@@ -285,6 +285,9 @@ Cooper | About Face
 <!-- text: body -->
 “As an [\[individual\]]{color=accent}, I want to [\[do something\]]{color=accent} so that  [\[I can achieve something\]]{color=accent}.”
 
+<br>
+
+<!-- text: text-id-i42uqh -->
 Sheryl Cababa | Closing the Loop
 
 <!-- slide: slide-22 -->

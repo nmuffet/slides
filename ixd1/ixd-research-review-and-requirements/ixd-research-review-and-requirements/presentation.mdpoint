@@ -990,7 +990,30 @@
       ]
     },
     "as-an-individual-i-want": {
-      "layout": "text-only-copy-3"
+      "layout": "text-only-copy-2",
+      "overrides": {
+        "body": {
+          "frame": {
+            "y": 464
+          }
+        },
+
+        "image-copy-id-pa4m4d": null,
+
+        "text-id-i42uqh": {
+          "frame": {
+            "x": 684,
+            "y": 682,
+            "width": 535
+          }
+        },
+
+        "text-id-lwwor2": {
+          "frame": {
+            "y": 166
+          }
+        }
+      }
     },
     "slide-22": {
       "layout": "blank",
