@@ -36,9 +36,30 @@ Marketing → Design/Web → Teaching <br>[Climbing, Healthcare, Travel ind. ]{f
 <!-- slide: what-do-appsscreens-provide-why -->
 
 <!-- text: text-4 -->
-What do apps/screens provide? Why is design for them in demand compared to static layouts?
+1. **Open our course Canvas.**
+2. **Underneath Week 1, open the Day 1 Figjam link.**
 
-Discuss in groups. Share.
+<!-- slide: what-do-appsscreens-provide-why-copy-id-do8fb4 -->
+
+<!-- text: text-4 -->
+1. **Open our course Canvas.**
+2. **Underneath Week 1, open the Day 1 Figjam link.**
+3. **Create a sticky note with**
+   1. Your name & preferred pronouns
+   2. One emoji that represents you best.
+
+<!-- slide: what-do-appsscreens-provide-why-copy-id-ivli9f -->
+
+<!-- text: text-4 -->
+1. **Open our course Canvas.**
+2. **Underneath Week 1, open the Day 1 Figjam link.**
+3. **Create a sticky note with**
+   1. Your name & preferred pronouns
+   2. One emoji that represents you best.
+4. **In groups of 4(ish)**
+   1. Gather your notes into one cluster
+   2. Introduce yourselves and explain why you chose your emoji.
+   3. **Underneath your group, discuss and document what creates an effective classroom culture for you. ==One item per note.==**&#32;
 
 <!-- slide: dynamic-content-and-easily-updatedvery -->
 
@@ -175,6 +196,11 @@ All students begin the course with **==2 tokens.==** Tokens can be exchanged for
 - ==Resubmitting an assignment== within one week of receiving graded feedback. Your assignment *must* be submitted by the deadline.
 - ==Extending an assignment deadline== one week. *(Final project deadline cannot be extended past Wednesday of Finals Week.)*
 - ==Missing a Weekly UI Challenge==
+
+<!-- slide: tokens-copy-id-kbg6pd -->
+
+<!-- text: title -->
+Advice from former students
 
 <!-- section: canvas-setup-syllabus -->
 # Canvas Setup & Syllabus
