@@ -83,8 +83,8 @@
             "height": 146.76
           },
           "geometry": "M0 0.016353 L0 0.983647 L1 1 L1 0",
-          "stroke": "accent",
-          "stroke-weight": 4
+          "stroke": "#FFFFFF",
+          "stroke-weight": 15
         }
       ]
     },
