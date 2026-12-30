@@ -8,7 +8,21 @@
   },
   "slides": {
     "research-review-identifying-requirements": {
-      "layout": "blank-copy"
+      "layout": "blank-copy",
+      "overrides": {
+        "body-3": {
+          "frame": {
+            "y": 376
+          }
+        },
+
+        "title-2": {
+          "frame": {
+            "y": 455
+          },
+          "font-size": 124
+        }
+      }
     },
     "goal-directed-design-assumes-if": {
       "layout": "text-only-copy-3"
@@ -42,18 +56,7 @@
           "auto-size": "height",
           "padding-top": 0
         },
-        {
-          "id": "image-3",
-          "type": "image",
-          "frame": {
-            "x": 156,
-            "y": 676,
-            "width": 478,
-            "height": 184
-          },
-          "file": "media/export-16086-105.png",
-          "alt": "Vector 4"
-        },
+
         {
           "id": "text-4",
           "type": "text",
