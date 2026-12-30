@@ -542,22 +542,7 @@
           "padding-top": 0,
           "align": "center"
         },
-        {
-          "id": "text-38",
-          "type": "text",
-          "frame": {
-            "x": 1314,
-            "y": 291,
-            "width": 194
-          },
-          "text-style": "body",
-          "font-size": 32,
-          "font-weight": 700,
-          "auto-size": "height",
-          "padding-top": 0,
-          "color": "#111111",
-          "align": "center"
-        },
+
         {
           "id": "image-39",
           "type": "image",
@@ -598,18 +583,7 @@
           "color": "#111111",
           "align": "center"
         },
-        {
-          "id": "image-42",
-          "type": "image",
-          "frame": {
-            "x": 973,
-            "y": 403,
-            "width": 407,
-            "height": 202
-          },
-          "file": "media/export-16086-82.png",
-          "alt": "Vector 3"
-        },
+
         {
           "id": "text-43",
           "type": "text",
@@ -928,52 +902,6 @@
         },
         {
           "id": "text-62",
-          "type": "text",
-          "frame": {
-            "x": 1116,
-            "y": 1040,
-            "width": 762
-          },
-          "text-style": "body",
-          "font-size": 18,
-          "font-weight": 400,
-          "auto-size": "height",
-          "padding-top": 0,
-          "align": "right"
-        }
-      ]
-    },
-    "its-tempting-to-try-and-2": {
-      "layout": "blank",
-      "objects": [
-        {
-          "id": "image-63",
-          "type": "image",
-          "frame": {
-            "x": 398,
-            "y": 40,
-            "width": 1124,
-            "height": 701
-          },
-          "file": "media/img-2b31532b40.jpg",
-          "alt": "image 36"
-        },
-        {
-          "id": "text-64",
-          "type": "text",
-          "frame": {
-            "x": 156,
-            "y": 820,
-            "width": 1608
-          },
-          "text-style": "body",
-          "font-size": 48,
-          "font-weight": 400,
-          "auto-size": "height",
-          "padding-top": 0
-        },
-        {
-          "id": "text-65",
           "type": "text",
           "frame": {
             "x": 1116,

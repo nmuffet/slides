@@ -105,9 +105,6 @@ User  Interviews
 <!-- text: text-37 -->
 Literature on Subject
 
-<!-- text: text-38 -->
-Truth
-
 <!-- text: text-41 -->
 Ethnography & Observations
 
@@ -270,14 +267,6 @@ Modeling
 It’s tempting to try and design to accommodate a diverse range of users, but the best way to meet their needs is actually to design differentiated products that meet each type of user’s specific needs.
 
 <!-- text: text-62 -->
-Cooper | About Face
-
-<!-- slide: its-tempting-to-try-and-2 -->
-
-<!-- text: text-64 -->
-It’s tempting to try and design to accommodate a diverse range of users, but the best way to meet their needs is actually to design differentiated products that meet each type of user’s specific needs.
-
-<!-- text: text-65 -->
 Cooper | About Face
 
 <!-- slide: as-an-individual-i-want -->
