@@ -112,6 +112,30 @@
             "width": 808.431535,
             "height": 984
           }
+        },
+
+        {
+          "id": "image-id-fmaq1b",
+          "type": "image",
+          "file": "media/465ef2f5615cd56075204ec386ee3766727d1177.gif",
+          "frame": {
+            "x": 978.382541,
+            "y": 96,
+            "width": 515.234918,
+            "height": 342.222222
+          }
+        },
+
+        {
+          "id": "image-id-dpqgje",
+          "type": "image",
+          "file": "media/db6151222194b7f0ed2819cd1a60db2c31e91f45.gif",
+          "frame": {
+            "x": 977.664577,
+            "y": 537.241667,
+            "width": 405.335423,
+            "height": 538.758333
+          }
         }
       ]
     },
