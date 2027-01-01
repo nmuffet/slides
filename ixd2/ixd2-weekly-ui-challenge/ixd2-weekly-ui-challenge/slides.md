@@ -16,11 +16,9 @@ Interaction Design II
 
 <!-- slide: what-do-appsscreens-provide-why -->
 
-<!-- text: text-4 -->
-1. **Open our course Canvas.**
-2. **Underneath Week 1, open the Day 1 Figjam link.**
-
 <!-- text: body -->
 ==User Experience== ⟶ Wholistic experience. Transcends product interactions.
 
-\==
+==Interaction Design== ⟶ Dialogue between system and the user.
+
+==User Interface== ⟶ Visual (or other) elements that facilitate interactions.

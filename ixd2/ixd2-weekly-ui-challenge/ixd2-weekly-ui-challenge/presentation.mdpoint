@@ -22,23 +22,7 @@
       "layout": "blank-copy-2",
       "overrides": {
         "title": null
-      },
-      "objects": [
-        {
-          "id": "text-4",
-          "type": "text",
-          "frame": {
-            "x": 539,
-            "y": 166,
-            "width": 844
-          },
-          "text-style": "body",
-          "font-size": 40,
-          "font-weight": 400,
-          "auto-size": "height",
-          "padding-top": 0
-        }
-      ]
+      }
     }
   }
 }
