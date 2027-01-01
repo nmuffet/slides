@@ -217,6 +217,22 @@
         }
       ]
     },
+    "id-kreopf": {
+      "layout": "blank-copy-2",
+      "overrides": {
+        "title": null
+      }
+    },
+    "id-m0erdy": {
+      "layout": "blank-copy-2",
+      "overrides": {
+        "body": {
+          "frame": {
+            "y": 306
+          }
+        }
+      }
+    },
     "id-w0euex": {
       "layout": "blank",
       "objects": [

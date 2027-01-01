@@ -32,3 +32,17 @@ Interaction Design II
 <!-- slide: id-hsvyd4 -->
 
 <!-- slide: id-cosl40 -->
+
+<!-- slide: id-m0erdy -->
+
+<!-- text: body -->
+Each week, set aside 30–90 minutes to experiment with one UI element. You can create your own prompt or use the one provided.
+
+The purpose is *quantity* over *quality* with this assignment. By making lots of stuff, you can experiment, become more familiar with your tools, and explore lots of interface patterns.
+
+I will give feedback, but the point is to complete it.
+
+<!-- slide: id-kreopf -->
+
+<!-- text: body -->
+I recommend you use this as a quick break when you're feeling blocked on other assignments. It will let you still feel productive while getting your mind off the problem at hand. This should be fun—the point is to play!
