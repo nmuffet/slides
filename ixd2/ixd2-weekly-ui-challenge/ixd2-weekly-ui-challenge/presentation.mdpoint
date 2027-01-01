@@ -99,6 +99,166 @@
         }
       ]
     },
+    "id-cosl40": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "image-id-dk1dlv",
+          "type": "image",
+          "file": "media/460915343118806498.png",
+          "frame": {
+            "x": 96,
+            "y": 96,
+            "width": 808.431535,
+            "height": 984
+          }
+        }
+      ]
+    },
+    "id-hsvyd4": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "image-id-icun65",
+          "type": "image",
+          "file": "media/34_designerbriefs_1749212009_3648977022556382841_5.gif",
+          "frame": {
+            "x": 96,
+            "y": 96,
+            "width": 552,
+            "height": 552
+          }
+        },
+
+        {
+          "id": "image-id-dicu10",
+          "type": "image",
+          "file": "media/28_hero_animation-gif.gif",
+          "frame": {
+            "x": 91,
+            "y": 726.5,
+            "width": 699,
+            "height": 349.5
+          }
+        },
+
+        {
+          "id": "image-id-oqql7r",
+          "type": "image",
+          "file": "media/32_oem3-gif.gif",
+          "frame": {
+            "x": 687.5,
+            "y": 96,
+            "width": 548.5,
+            "height": 548.5
+          }
+        },
+
+        {
+          "id": "image-id-mdas7a",
+          "type": "image",
+          "file": "media/460915343130723175.jpg",
+          "frame": {
+            "x": 1272,
+            "y": 96,
+            "width": 401.5,
+            "height": 562.177778
+          },
+          "crop": {"focal-point":{"x":0.5,"y":0.393804}}
+        },
+
+        {
+          "id": "image-id-qb4g60",
+          "type": "image",
+          "file": "media/7_shot2-gif.gif",
+          "frame": {
+            "x": 831,
+            "y": 726,
+            "width": 552,
+            "height": 345.134089
+          },
+          "crop": {"focal-point":{"x":0.5,"y":0.416829}}
+        },
+
+        {
+          "id": "image-id-jckmt3",
+          "type": "image",
+          "file": "media/3_.png",
+          "frame": {
+            "x": 1419,
+            "y": 726,
+            "width": 501,
+            "height": 313.125
+          }
+        }
+      ]
+    },
+    "id-w0euex": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "image-id-whr1x1",
+          "type": "image",
+          "file": "media/30_soul-pop-up-notification.gif",
+          "frame": {
+            "x": 96,
+            "y": 100.843373,
+            "width": 405,
+            "height": 878.313253
+          }
+        },
+
+        {
+          "id": "image-id-u6lzpz",
+          "type": "image",
+          "file": "media/53_workmade-menu-gif.gif",
+          "frame": {
+            "x": 684,
+            "y": 96,
+            "width": 552,
+            "height": 552
+          }
+        },
+
+        {
+          "id": "image-id-q1t2l4",
+          "type": "image",
+          "file": "media/37_collect-ui-collectui.gif",
+          "frame": {
+            "x": 1272,
+            "y": 96,
+            "width": 552,
+            "height": 482.1375
+          }
+        },
+
+        {
+          "id": "image-id-g7eper",
+          "type": "image",
+          "file": "media/17_untitled.jpg",
+          "frame": {
+            "x": 684,
+            "y": 726,
+            "width": 405,
+            "height": 335.215104
+          },
+          "crop": {"scale":1.000159,"focal-point":{"x":0.5,"y":0.542087}}
+        },
+
+        {
+          "id": "image-id-ef5zz6",
+          "type": "image",
+          "file": "media/23_hitkaspxqaa9oxf.jpg",
+          "frame": {
+            "x": 1272,
+            "y": 656,
+            "width": 552,
+            "height": 424.385778
+          },
+          "crop": {"focal-point":{"x":0.5,"y":0.466333}}
+        }
+      ]
+    },
     "id-z36h6d": {
       "layout": "blank",
       "objects": [

@@ -26,3 +26,9 @@ Interaction Design II
 <!-- slide: id-bdjvi7 -->
 
 <!-- slide: id-z36h6d -->
+
+<!-- slide: id-w0euex -->
+
+<!-- slide: id-hsvyd4 -->
+
+<!-- slide: id-cosl40 -->
