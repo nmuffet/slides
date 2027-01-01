@@ -19,3 +19,8 @@ Interaction Design II
 <!-- text: text-4 -->
 1. **Open our course Canvas.**
 2. **Underneath Week 1, open the Day 1 Figjam link.**
+
+<!-- text: body -->
+==User Experience== ⟶ Wholistic experience. Transcends product interactions.
+
+\==

@@ -19,7 +19,10 @@
       }
     },
     "what-do-appsscreens-provide-why": {
-      "layout": "blank",
+      "layout": "blank-copy-2",
+      "overrides": {
+        "title": null
+      },
       "objects": [
         {
           "id": "text-4",
