@@ -7,6 +7,175 @@
     "type": "none"
   },
   "slides": {
+    "id-bdjvi7": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "image-id-ojy1sg",
+          "type": "image",
+          "file": "media/60_daniil-ch-daniildesigns.gif",
+          "frame": {
+            "x": 96,
+            "y": 100.314229,
+            "width": 699,
+            "height": 555.685771
+          },
+          "crop": {"scale":1.089908,"focal-point":{"x":0.458754,"y":0.5}}
+        },
+
+        {
+          "id": "image-id-sqoiyk",
+          "type": "image",
+          "file": "media/27_golf-watch-scorecard-stepper.png",
+          "frame": {
+            "x": 96,
+            "y": 656,
+            "width": 250.760331,
+            "height": 312
+          }
+        },
+
+        {
+          "id": "image-id-p7z1hw",
+          "type": "image",
+          "file": "media/14_floating-voice-recording-card.webp",
+          "frame": {
+            "x": 390,
+            "y": 656,
+            "width": 552,
+            "height": 383.727975
+          },
+          "crop": {"focal-point":{"x":0.5,"y":0.47124}}
+        },
+
+        {
+          "id": "image-id-dct2hw",
+          "type": "image",
+          "file": "media/33_withanimation-withanimationui.gif",
+          "frame": {
+            "x": 831,
+            "y": 166,
+            "width": 552,
+            "height": 423.82
+          },
+          "crop": {"focal-point":{"x":0.5,"y":0.616105}}
+        },
+
+        {
+          "id": "image-id-r9mw6q",
+          "type": "image",
+          "file": "media/ef00ca3e3baa730317f5739789b278545d181792.gif",
+          "frame": {
+            "x": 1419,
+            "y": 230.732628,
+            "width": 405,
+            "height": 355.267372
+          },
+          "crop": {"focal-point":{"x":0.427495,"y":0.5}}
+        },
+
+        {
+          "id": "image-id-b2n6m6",
+          "type": "image",
+          "file": "media/9_54247959_381932812630072_278688348625367021_n-j.jpg",
+          "frame": {
+            "x": 985.239669,
+            "y": 656,
+            "width": 544.760331,
+            "height": 306.348735
+          }
+        },
+
+        {
+          "id": "image-id-ew66c6",
+          "type": "image",
+          "file": "media/1_QxLjPbhn4NMjzDfCWQDCqw.gif",
+          "frame": {
+            "x": 1570.729181,
+            "y": 656,
+            "width": 250.760331,
+            "height": 249.595551
+          }
+        }
+      ]
+    },
+    "id-z36h6d": {
+      "layout": "blank",
+      "objects": [
+        {
+          "id": "image-id-gnavm8",
+          "type": "image",
+          "file": "media/41_rotate-on-hover.gif",
+          "frame": {
+            "x": 96,
+            "y": 166,
+            "width": 588,
+            "height": 423.36
+          }
+        },
+
+        {
+          "id": "image-id-ydv4gm",
+          "type": "image",
+          "file": "media/35_nitish-khagwal-nitishkmrk.gif",
+          "frame": {
+            "x": 795,
+            "y": 166,
+            "width": 441,
+            "height": 441
+          }
+        },
+
+        {
+          "id": "image-id-evbly6",
+          "type": "image",
+          "file": "media/45_bencho-dev-workflow-node-card.gif",
+          "frame": {
+            "x": 1272,
+            "y": 166,
+            "width": 550.068213,
+            "height": 420
+          }
+        },
+
+        {
+          "id": "image-id-cyn0ic",
+          "type": "image",
+          "file": "media/48_mobile-flight-app-mobile-ui-design-by-geex-arts.jpg",
+          "frame": {
+            "x": 97.931787,
+            "y": 726,
+            "width": 403.068213,
+            "height": 302.30116
+          }
+        },
+
+        {
+          "id": "image-id-y4ee1w",
+          "type": "image",
+          "file": "media/46_ssstwitter-com_1744653282822-gif.gif",
+          "frame": {
+            "x": 537,
+            "y": 726,
+            "width": 555.048797,
+            "height": 302.30116
+          }
+        },
+
+        {
+          "id": "image-id-voi162",
+          "type": "image",
+          "file": "media/16_privacy-first-web-analytics-dashboard.jpg",
+          "frame": {
+            "x": 1126.25334,
+            "y": 630,
+            "width": 697.74666,
+            "height": 416.46
+          },
+          "crop": {"scale":1.000521}
+        }
+      ]
+    },
     "interaction-design-i": {
       "layout": "blank-copy",
       "overrides": {

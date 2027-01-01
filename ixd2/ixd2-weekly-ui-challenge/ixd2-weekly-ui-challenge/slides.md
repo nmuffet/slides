@@ -22,3 +22,7 @@ Interaction Design II
 ==Interaction Design== ⟶ Dialogue between system and the user.
 
 ==User Interface== ⟶ Visual (or other) elements that facilitate interactions.
+
+<!-- slide: id-bdjvi7 -->
+
+<!-- slide: id-z36h6d -->
